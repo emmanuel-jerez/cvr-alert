@@ -1,0 +1,35 @@
+{
+  "answer": {
+    "summary": "The Meta traffic surge coincided with a lower conversion rate.",
+    "likely": [
+      {
+        "claim": "Scaling - EyeG - Bidcap brought 2,828 of 3,482 visitors, with 33 buyers. Its lower conversion rate coincides with the Meta traffic surge.",
+        "evidence": [
+          "t1",
+          "t2"
+        ],
+        "confidence": "medium"
+      }
+    ],
+    "undetermined": [
+      {
+        "question": "Did anything change in the ads, landing page or sales tracking at that time?",
+        "blocked_by": "Change history and platform access are not recorded."
+      }
+    ],
+    "actions": [
+      {
+        "owner": "media buyer",
+        "action": "Review campaign delivery and placements around 12pm PT.",
+        "why": "Understand the cause before changing ads."
+      }
+    ]
+  },
+  "transport_meta": {
+    "transport": "scripted",
+    "model": "scripted",
+    "effort": "none",
+    "checked_at": "2026-09-24T13:05:00-07:00"
+  },
+  "validation_problems": []
+}

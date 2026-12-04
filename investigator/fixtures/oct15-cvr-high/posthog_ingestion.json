@@ -1,0 +1,23 @@
+[
+  {
+    "args": {
+      "window": {
+        "start": "2026-10-15T14:00:00-07:00",
+        "end": "2026-10-15T17:00:00-07:00"
+      }
+    },
+    "result": {
+      "pageview_deliveries": 1105,
+      "purchase_deliveries": 26,
+      "cart_deliveries": 98,
+      "pageview_median_lag_seconds": 0.0,
+      "purchase_median_lag_seconds": 3.0,
+      "cart_median_lag_seconds": 2.0,
+      "observed_at": "2026-10-15T17:00:00-07:00",
+      "scope": "Trailing 15-minute deliveries at window.end, not the entire requested window.",
+      "status": "ok"
+    },
+    "recorded": true,
+    "source": "live read-only API"
+  }
+]

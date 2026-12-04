@@ -1,0 +1,1145 @@
+{
+  "loaded": {
+    "measurement": {
+      "version": 1,
+      "type": "Measurement",
+      "data": {
+        "parameters": {
+          "$adopted": {
+            "linkage_min": 0.7,
+            "linkage_buyers": 10,
+            "source_stale_minutes": 10,
+            "latency_min_deliveries": 5,
+            "pageview_expected_min": 200,
+            "capture_p1_orders": 20,
+            "recovery_ticks": 3,
+            "delivery_failure_minutes": 15,
+            "delivery_failure_attempts": 3,
+            "capture_rule": "wilson_upper",
+            "capture_confidence": 0.9,
+            "capture_floor": 0.75
+          }
+        },
+        "active": true,
+        "healthy_ticks": 0,
+        "severity": "P1",
+        "last_tick": 1790277300
+      }
+    },
+    "calibration": {
+      "version": 1,
+      "type": "Calibration",
+      "data": {
+        "bootstrap": true,
+        "phi": null,
+        "records": [
+          {
+            "$tuple": [
+              {
+                "$datetime": "2026-09-24T12:05:00-07:00",
+                "zone": "America/Los_Angeles",
+                "fold": 0
+              },
+              0.0
+            ]
+          }
+        ],
+        "freezes": [],
+        "bootstrap_used": false,
+        "regular_freeze_seen": false
+      }
+    },
+    "incidents": {
+      "version": 1,
+      "type": "Incidents",
+      "data": {
+        "mode": "strict",
+        "items": [
+          {
+            "id": "strict-001",
+            "mode": "strict",
+            "detector": "measurement",
+            "detectors": [
+              "measurement"
+            ],
+            "direction": null,
+            "start": 1790277000,
+            "last_breach": 1790277300,
+            "severity": "P1",
+            "state": "open",
+            "channel": "C0EXAMPLE01",
+            "breaches": [
+              {
+                "state": "alert",
+                "holds_cvr": true,
+                "severity": "P1",
+                "healthy_ticks": 0,
+                "reasons": [
+                  "event_ingestion_source_unavailable",
+                  "capture_unavailable_read"
+                ],
+                "ingestion": {
+                  "pageview_deliveries": 0,
+                  "pageview_median_lag_seconds": 0,
+                  "purchase_deliveries": 0,
+                  "purchase_median_lag_seconds": 0,
+                  "cart_deliveries": 0,
+                  "cart_median_lag_seconds": 0
+                },
+                "latency_evidence": {
+                  "pageview": {
+                    "state": "unavailable",
+                    "deliveries": 0,
+                    "median_lag_seconds": null
+                  },
+                  "purchase": {
+                    "state": "unavailable",
+                    "deliveries": 0,
+                    "median_lag_seconds": null
+                  },
+                  "cart": {
+                    "state": "unavailable",
+                    "deliveries": 0,
+                    "median_lag_seconds": null
+                  }
+                },
+                "capture": null,
+                "capture_state": "unavailable",
+                "orders_3h": 20,
+                "matched_orders_3h": 19,
+                "buyers_3h": 19,
+                "linkage": 1.0,
+                "pageviews_30m": 200,
+                "pageviews_expected": 200,
+                "source_health_provenance": "offline fake actual poll",
+                "read_failures": [],
+                "time": 1790277300,
+                "detector": "measurement"
+              }
+            ],
+            "lifecycle": []
+          }
+        ],
+        "events": [],
+        "last_traffic": {
+          "$tuple": [
+            1790276700,
+            {
+              "state": "ok",
+              "visitors": 200,
+              "expected": 200,
+              "ratio": 1.0,
+              "direction": null,
+              "reconstructed": false
+            },
+            {
+              "$datetime": "2026-09-24T12:05:00-07:00",
+              "zone": "America/Los_Angeles",
+              "fold": 0
+            }
+          ]
+        }
+      }
+    }
+  },
+  "outcomes": [
+    {
+      "state": "committed",
+      "tick": 1790277600,
+      "checks": [
+        [
+          1790277600,
+          "measurement",
+          {
+            "state": "held",
+            "holds_cvr": true,
+            "severity": "P1",
+            "healthy_ticks": 1,
+            "reasons": [],
+            "ingestion": {
+              "pageview_deliveries": 0,
+              "pageview_median_lag_seconds": 0,
+              "purchase_deliveries": 0,
+              "purchase_median_lag_seconds": 0,
+              "cart_deliveries": 0,
+              "cart_median_lag_seconds": 0
+            },
+            "latency_evidence": {
+              "pageview": {
+                "state": "unavailable",
+                "deliveries": 0,
+                "median_lag_seconds": null
+              },
+              "purchase": {
+                "state": "unavailable",
+                "deliveries": 0,
+                "median_lag_seconds": null
+              },
+              "cart": {
+                "state": "unavailable",
+                "deliveries": 0,
+                "median_lag_seconds": null
+              }
+            },
+            "capture": 0.95,
+            "capture_state": "available",
+            "orders_3h": 20,
+            "matched_orders_3h": 19,
+            "buyers_3h": 19,
+            "linkage": 1.0,
+            "pageviews_30m": 200,
+            "pageviews_expected": 200,
+            "source_health_provenance": "offline fake actual poll",
+            "capture_rule": "wilson_upper",
+            "capture_bound": 0.9849218034466162,
+            "capture_confidence": 0.9,
+            "capture_floor": 0.75,
+            "read_failures": [],
+            "failed_reads": []
+          }
+        ],
+        [
+          1790277600,
+          "order_outage",
+          {
+            "state": "ok",
+            "severity": null,
+            "cart_people_60m": 30,
+            "orders_60m": 5,
+            "definition": "cart-activity proxy; not confirmed checkout failure"
+          }
+        ],
+        [
+          1790277600,
+          "monitor_read",
+          {
+            "state": "held",
+            "severity": null,
+            "reasons": [],
+            "checks": 0,
+            "nontransient": false,
+            "held_hourly": 0,
+            "healthy_checks": 1,
+            "read_failures": [],
+            "failed_reads": [],
+            "visitor_events_normal": false
+          }
+        ]
+      ],
+      "notifications": 0
+    },
+    {
+      "state": "committed",
+      "tick": 1790277900,
+      "checks": [
+        [
+          1790277900,
+          "measurement",
+          {
+            "state": "held",
+            "holds_cvr": true,
+            "severity": "P1",
+            "healthy_ticks": 2,
+            "reasons": [],
+            "ingestion": {
+              "pageview_deliveries": 0,
+              "pageview_median_lag_seconds": 0,
+              "purchase_deliveries": 0,
+              "purchase_median_lag_seconds": 0,
+              "cart_deliveries": 0,
+              "cart_median_lag_seconds": 0
+            },
+            "latency_evidence": {
+              "pageview": {
+                "state": "unavailable",
+                "deliveries": 0,
+                "median_lag_seconds": null
+              },
+              "purchase": {
+                "state": "unavailable",
+                "deliveries": 0,
+                "median_lag_seconds": null
+              },
+              "cart": {
+                "state": "unavailable",
+                "deliveries": 0,
+                "median_lag_seconds": null
+              }
+            },
+            "capture": 0.95,
+            "capture_state": "available",
+            "orders_3h": 20,
+            "matched_orders_3h": 19,
+            "buyers_3h": 19,
+            "linkage": 1.0,
+            "pageviews_30m": 200,
+            "pageviews_expected": 200,
+            "source_health_provenance": "offline fake actual poll",
+            "capture_rule": "wilson_upper",
+            "capture_bound": 0.9849218034466162,
+            "capture_confidence": 0.9,
+            "capture_floor": 0.75,
+            "read_failures": [],
+            "failed_reads": []
+          }
+        ],
+        [
+          1790277900,
+          "order_outage",
+          {
+            "state": "ok",
+            "severity": null,
+            "cart_people_60m": 30,
+            "orders_60m": 5,
+            "definition": "cart-activity proxy; not confirmed checkout failure"
+          }
+        ],
+        [
+          1790277900,
+          "monitor_read",
+          {
+            "state": "held",
+            "severity": null,
+            "reasons": [],
+            "checks": 0,
+            "nontransient": false,
+            "held_hourly": 0,
+            "healthy_checks": 2,
+            "read_failures": [],
+            "failed_reads": [],
+            "visitor_events_normal": false
+          }
+        ]
+      ],
+      "notifications": 0
+    },
+    {
+      "state": "committed",
+      "tick": 1790278200,
+      "checks": [
+        [
+          1790278200,
+          "measurement",
+          {
+            "state": "ok",
+            "holds_cvr": false,
+            "severity": null,
+            "healthy_ticks": 3,
+            "reasons": [],
+            "ingestion": {
+              "pageview_deliveries": 0,
+              "pageview_median_lag_seconds": 0,
+              "purchase_deliveries": 0,
+              "purchase_median_lag_seconds": 0,
+              "cart_deliveries": 0,
+              "cart_median_lag_seconds": 0
+            },
+            "latency_evidence": {
+              "pageview": {
+                "state": "unavailable",
+                "deliveries": 0,
+                "median_lag_seconds": null
+              },
+              "purchase": {
+                "state": "unavailable",
+                "deliveries": 0,
+                "median_lag_seconds": null
+              },
+              "cart": {
+                "state": "unavailable",
+                "deliveries": 0,
+                "median_lag_seconds": null
+              }
+            },
+            "capture": 0.95,
+            "capture_state": "available",
+            "orders_3h": 20,
+            "matched_orders_3h": 19,
+            "buyers_3h": 19,
+            "linkage": 1.0,
+            "pageviews_30m": 200,
+            "pageviews_expected": 200,
+            "source_health_provenance": "offline fake actual poll",
+            "capture_rule": "wilson_upper",
+            "capture_bound": 0.9849218034466162,
+            "capture_confidence": 0.9,
+            "capture_floor": 0.75,
+            "read_failures": [],
+            "failed_reads": []
+          }
+        ],
+        [
+          1790278200,
+          "order_outage",
+          {
+            "state": "ok",
+            "severity": null,
+            "cart_people_60m": 30,
+            "orders_60m": 5,
+            "definition": "cart-activity proxy; not confirmed checkout failure"
+          }
+        ],
+        [
+          1790278200,
+          "monitor_read",
+          {
+            "state": "ok",
+            "severity": null,
+            "reasons": [],
+            "checks": 0,
+            "nontransient": false,
+            "held_hourly": 0,
+            "healthy_checks": 3,
+            "read_failures": [],
+            "failed_reads": [],
+            "visitor_events_normal": false
+          }
+        ]
+      ],
+      "notifications": 1
+    },
+    {
+      "state": "committed",
+      "tick": 1790278500,
+      "checks": [
+        [
+          1790278500,
+          "measurement",
+          {
+            "state": "held",
+            "severity": null,
+            "reasons": [],
+            "ingestion": {
+              "pageview_deliveries": 0,
+              "pageview_median_lag_seconds": 0,
+              "purchase_deliveries": 0,
+              "purchase_median_lag_seconds": 0,
+              "cart_deliveries": 0,
+              "cart_median_lag_seconds": 0
+            },
+            "latency_evidence": {
+              "pageview": {
+                "state": "unavailable",
+                "deliveries": 0,
+                "median_lag_seconds": null
+              },
+              "purchase": {
+                "state": "unavailable",
+                "deliveries": 0,
+                "median_lag_seconds": null
+              },
+              "cart": {
+                "state": "unavailable",
+                "deliveries": 0,
+                "median_lag_seconds": null
+              }
+            },
+            "capture_state": "unavailable",
+            "source_health_provenance": "failed or incomplete health read",
+            "holds_cvr": true,
+            "healthy_ticks": 0,
+            "notification_pending": true,
+            "source_failure_checks": 1,
+            "read_failures": [],
+            "failed_reads": [
+              "posthog:health"
+            ]
+          }
+        ],
+        [
+          1790278500,
+          "order_outage",
+          {
+            "state": "missing_data",
+            "reason": "source_not_complete_and_fresh"
+          }
+        ],
+        [
+          1790278500,
+          "monitor_read",
+          {
+            "state": "held",
+            "severity": null,
+            "reasons": [],
+            "checks": 1,
+            "nontransient": true,
+            "held_hourly": 0,
+            "healthy_checks": 0,
+            "read_failures": [],
+            "failed_reads": [
+              "posthog:health"
+            ],
+            "visitor_events_normal": false
+          }
+        ]
+      ],
+      "notifications": 0
+    },
+    {
+      "state": "committed",
+      "tick": 1790278800,
+      "checks": [
+        [
+          1790278800,
+          "measurement",
+          {
+            "state": "held",
+            "severity": null,
+            "reasons": [],
+            "ingestion": {
+              "pageview_deliveries": 0,
+              "pageview_median_lag_seconds": 0,
+              "purchase_deliveries": 0,
+              "purchase_median_lag_seconds": 0,
+              "cart_deliveries": 0,
+              "cart_median_lag_seconds": 0
+            },
+            "latency_evidence": {
+              "pageview": {
+                "state": "unavailable",
+                "deliveries": 0,
+                "median_lag_seconds": null
+              },
+              "purchase": {
+                "state": "unavailable",
+                "deliveries": 0,
+                "median_lag_seconds": null
+              },
+              "cart": {
+                "state": "unavailable",
+                "deliveries": 0,
+                "median_lag_seconds": null
+              }
+            },
+            "capture_state": "unavailable",
+            "source_health_provenance": "failed or incomplete health read",
+            "holds_cvr": true,
+            "healthy_ticks": 0,
+            "notification_pending": false,
+            "source_failure_checks": 2,
+            "read_failures": [],
+            "failed_reads": [
+              "posthog:health"
+            ]
+          }
+        ],
+        [
+          1790278800,
+          "order_outage",
+          {
+            "state": "missing_data",
+            "reason": "source_not_complete_and_fresh"
+          }
+        ],
+        [
+          1790278800,
+          "monitor_read",
+          {
+            "state": "alert",
+            "severity": null,
+            "reasons": [
+              "read_nontransient"
+            ],
+            "checks": 2,
+            "nontransient": true,
+            "held_hourly": 0,
+            "healthy_checks": 0,
+            "read_failures": [],
+            "failed_reads": [
+              "posthog:health"
+            ],
+            "visitor_events_normal": false
+          }
+        ]
+      ],
+      "notifications": 1
+    },
+    {
+      "state": "committed",
+      "tick": 1790279100,
+      "checks": [
+        [
+          1790279100,
+          "measurement",
+          {
+            "state": "held",
+            "holds_cvr": true,
+            "severity": null,
+            "healthy_ticks": 1,
+            "reasons": [],
+            "ingestion": {
+              "pageview_deliveries": 0,
+              "pageview_median_lag_seconds": 0,
+              "purchase_deliveries": 0,
+              "purchase_median_lag_seconds": 0,
+              "cart_deliveries": 0,
+              "cart_median_lag_seconds": 0
+            },
+            "latency_evidence": {
+              "pageview": {
+                "state": "unavailable",
+                "deliveries": 0,
+                "median_lag_seconds": null
+              },
+              "purchase": {
+                "state": "unavailable",
+                "deliveries": 0,
+                "median_lag_seconds": null
+              },
+              "cart": {
+                "state": "unavailable",
+                "deliveries": 0,
+                "median_lag_seconds": null
+              }
+            },
+            "capture": 0.95,
+            "capture_state": "available",
+            "orders_3h": 20,
+            "matched_orders_3h": 19,
+            "buyers_3h": 19,
+            "linkage": 1.0,
+            "pageviews_30m": 200,
+            "pageviews_expected": 200,
+            "source_health_provenance": "offline fake actual poll",
+            "capture_rule": "wilson_upper",
+            "capture_bound": 0.9849218034466162,
+            "capture_confidence": 0.9,
+            "capture_floor": 0.75,
+            "read_failures": [],
+            "failed_reads": []
+          }
+        ],
+        [
+          1790279100,
+          "order_outage",
+          {
+            "state": "ok",
+            "severity": null,
+            "cart_people_60m": 30,
+            "orders_60m": 5,
+            "definition": "cart-activity proxy; not confirmed checkout failure"
+          }
+        ],
+        [
+          1790279100,
+          "monitor_read",
+          {
+            "state": "held",
+            "severity": null,
+            "reasons": [
+              "read_nontransient"
+            ],
+            "checks": 0,
+            "nontransient": false,
+            "held_hourly": 0,
+            "healthy_checks": 1,
+            "read_failures": [],
+            "failed_reads": [],
+            "visitor_events_normal": false
+          }
+        ]
+      ],
+      "notifications": 0
+    },
+    {
+      "state": "committed",
+      "tick": 1790279400,
+      "checks": [
+        [
+          1790279400,
+          "measurement",
+          {
+            "state": "held",
+            "holds_cvr": true,
+            "severity": null,
+            "healthy_ticks": 2,
+            "reasons": [],
+            "ingestion": {
+              "pageview_deliveries": 0,
+              "pageview_median_lag_seconds": 0,
+              "purchase_deliveries": 0,
+              "purchase_median_lag_seconds": 0,
+              "cart_deliveries": 0,
+              "cart_median_lag_seconds": 0
+            },
+            "latency_evidence": {
+              "pageview": {
+                "state": "unavailable",
+                "deliveries": 0,
+                "median_lag_seconds": null
+              },
+              "purchase": {
+                "state": "unavailable",
+                "deliveries": 0,
+                "median_lag_seconds": null
+              },
+              "cart": {
+                "state": "unavailable",
+                "deliveries": 0,
+                "median_lag_seconds": null
+              }
+            },
+            "capture": 0.95,
+            "capture_state": "available",
+            "orders_3h": 20,
+            "matched_orders_3h": 19,
+            "buyers_3h": 19,
+            "linkage": 1.0,
+            "pageviews_30m": 200,
+            "pageviews_expected": 200,
+            "source_health_provenance": "offline fake actual poll",
+            "capture_rule": "wilson_upper",
+            "capture_bound": 0.9849218034466162,
+            "capture_confidence": 0.9,
+            "capture_floor": 0.75,
+            "read_failures": [],
+            "failed_reads": []
+          }
+        ],
+        [
+          1790279400,
+          "order_outage",
+          {
+            "state": "ok",
+            "severity": null,
+            "cart_people_60m": 30,
+            "orders_60m": 5,
+            "definition": "cart-activity proxy; not confirmed checkout failure"
+          }
+        ],
+        [
+          1790279400,
+          "monitor_read",
+          {
+            "state": "held",
+            "severity": null,
+            "reasons": [
+              "read_nontransient"
+            ],
+            "checks": 0,
+            "nontransient": false,
+            "held_hourly": 0,
+            "healthy_checks": 2,
+            "read_failures": [],
+            "failed_reads": [],
+            "visitor_events_normal": false
+          }
+        ]
+      ],
+      "notifications": 0
+    },
+    {
+      "state": "committed",
+      "tick": 1790279700,
+      "checks": [
+        [
+          1790279700,
+          "measurement",
+          {
+            "state": "ok",
+            "holds_cvr": false,
+            "severity": null,
+            "healthy_ticks": 3,
+            "reasons": [],
+            "ingestion": {
+              "pageview_deliveries": 0,
+              "pageview_median_lag_seconds": 0,
+              "purchase_deliveries": 0,
+              "purchase_median_lag_seconds": 0,
+              "cart_deliveries": 0,
+              "cart_median_lag_seconds": 0
+            },
+            "latency_evidence": {
+              "pageview": {
+                "state": "unavailable",
+                "deliveries": 0,
+                "median_lag_seconds": null
+              },
+              "purchase": {
+                "state": "unavailable",
+                "deliveries": 0,
+                "median_lag_seconds": null
+              },
+              "cart": {
+                "state": "unavailable",
+                "deliveries": 0,
+                "median_lag_seconds": null
+              }
+            },
+            "capture": 0.95,
+            "capture_state": "available",
+            "orders_3h": 20,
+            "matched_orders_3h": 19,
+            "buyers_3h": 19,
+            "linkage": 1.0,
+            "pageviews_30m": 200,
+            "pageviews_expected": 200,
+            "source_health_provenance": "offline fake actual poll",
+            "capture_rule": "wilson_upper",
+            "capture_bound": 0.9849218034466162,
+            "capture_confidence": 0.9,
+            "capture_floor": 0.75,
+            "read_failures": [],
+            "failed_reads": []
+          }
+        ],
+        [
+          1790279700,
+          "order_outage",
+          {
+            "state": "ok",
+            "severity": null,
+            "cart_people_60m": 30,
+            "orders_60m": 5,
+            "definition": "cart-activity proxy; not confirmed checkout failure"
+          }
+        ],
+        [
+          1790279700,
+          "monitor_read",
+          {
+            "state": "ok",
+            "severity": null,
+            "reasons": [],
+            "checks": 0,
+            "nontransient": false,
+            "held_hourly": 0,
+            "healthy_checks": 3,
+            "read_failures": [],
+            "failed_reads": [],
+            "visitor_events_normal": false
+          }
+        ]
+      ],
+      "notifications": 1
+    },
+    {
+      "state": "committed",
+      "tick": 1790280000,
+      "checks": [
+        [
+          1790280000,
+          "measurement",
+          {
+            "state": "ok",
+            "holds_cvr": false,
+            "severity": null,
+            "healthy_ticks": 4,
+            "reasons": [],
+            "ingestion": {
+              "pageview_deliveries": 0,
+              "pageview_median_lag_seconds": 0,
+              "purchase_deliveries": 0,
+              "purchase_median_lag_seconds": 0,
+              "cart_deliveries": 0,
+              "cart_median_lag_seconds": 0
+            },
+            "latency_evidence": {
+              "pageview": {
+                "state": "unavailable",
+                "deliveries": 0,
+                "median_lag_seconds": null
+              },
+              "purchase": {
+                "state": "unavailable",
+                "deliveries": 0,
+                "median_lag_seconds": null
+              },
+              "cart": {
+                "state": "unavailable",
+                "deliveries": 0,
+                "median_lag_seconds": null
+              }
+            },
+            "capture": 0.95,
+            "capture_state": "available",
+            "orders_3h": 20,
+            "matched_orders_3h": 19,
+            "buyers_3h": 19,
+            "linkage": 1.0,
+            "pageviews_30m": 200,
+            "pageviews_expected": 200,
+            "source_health_provenance": "offline fake actual poll",
+            "capture_rule": "wilson_upper",
+            "capture_bound": 0.9849218034466162,
+            "capture_confidence": 0.9,
+            "capture_floor": 0.75,
+            "read_failures": [],
+            "failed_reads": []
+          }
+        ],
+        [
+          1790280000,
+          "order_outage",
+          {
+            "state": "ok",
+            "severity": null,
+            "cart_people_60m": 30,
+            "orders_60m": 5,
+            "definition": "cart-activity proxy; not confirmed checkout failure"
+          }
+        ],
+        [
+          1790280000,
+          "monitor_read",
+          {
+            "state": "ok",
+            "severity": null,
+            "reasons": [],
+            "checks": 0,
+            "nontransient": false,
+            "held_hourly": 0,
+            "healthy_checks": 3,
+            "read_failures": [],
+            "failed_reads": [],
+            "visitor_events_normal": false
+          }
+        ]
+      ],
+      "notifications": 0
+    }
+  ],
+  "stores": {
+    "checkpoints": {
+      "rows": [
+        {
+          "namespace": "dry-run:strict",
+          "version": 12,
+          "tick": 1790280000,
+          "state": "{\"version\":1,\"measurement\":{\"version\":1,\"type\":\"Measurement\",\"data\":{\"parameters\":{\"$adopted\":{\"linkage_min\":0.7,\"linkage_buyers\":10,\"source_stale_minutes\":10,\"latency_min_deliveries\":5,\"pageview_expected_min\":200,\"capture_p1_orders\":20,\"recovery_ticks\":3,\"delivery_failure_minutes\":15,\"delivery_failure_attempts\":3,\"capture_rule\":\"wilson_upper\",\"capture_confidence\":0.9,\"capture_floor\":0.75}},\"active\":false,\"healthy_ticks\":4,\"severity\":null,\"last_tick\":1790280000,\"source_failure_checks\":0,\"source_failure_tick\":null,\"source_only_hold\":false}},\"calibration\":{\"version\":1,\"type\":\"Calibration\",\"data\":{\"bootstrap\":true,\"phi\":null,\"records\":[{\"$tuple\":[{\"$datetime\":\"2026-09-24T12:05:00-07:00\",\"zone\":\"America/Los_Angeles\",\"fold\":0},0.0]}],\"freezes\":[],\"bootstrap_used\":false,\"regular_freeze_seen\":false}},\"incidents\":{\"version\":1,\"type\":\"Incidents\",\"data\":{\"mode\":\"strict\",\"items\":[{\"id\":\"strict-001\",\"mode\":\"strict\",\"detector\":\"measurement\",\"detectors\":[\"measurement\"],\"direction\":null,\"start\":1790277000,\"last_breach\":1790277300,\"severity\":\"P1\",\"state\":\"recovered\",\"channel\":\"C0EXAMPLE01\",\"breaches\":[{\"state\":\"alert\",\"holds_cvr\":true,\"severity\":\"P1\",\"healthy_ticks\":0,\"reasons\":[\"event_ingestion_source_unavailable\",\"capture_unavailable_read\"],\"ingestion\":{\"pageview_deliveries\":0,\"pageview_median_lag_seconds\":0,\"purchase_deliveries\":0,\"purchase_median_lag_seconds\":0,\"cart_deliveries\":0,\"cart_median_lag_seconds\":0},\"latency_evidence\":{\"pageview\":{\"state\":\"unavailable\",\"deliveries\":0,\"median_lag_seconds\":null},\"purchase\":{\"state\":\"unavailable\",\"deliveries\":0,\"median_lag_seconds\":null},\"cart\":{\"state\":\"unavailable\",\"deliveries\":0,\"median_lag_seconds\":null}},\"capture\":null,\"capture_state\":\"unavailable\",\"orders_3h\":20,\"matched_orders_3h\":19,\"buyers_3h\":19,\"linkage\":1.0,\"pageviews_30m\":200,\"pageviews_expected\":200,\"source_health_provenance\":\"offline fake actual poll\",\"read_failures\":[],\"time\":1790277300,\"detector\":\"measurement\"}],\"lifecycle\":[],\"recovered\":1790278200},{\"id\":\"strict-002\",\"mode\":\"strict\",\"detector\":\"monitor_read\",\"detectors\":[\"monitor_read\"],\"direction\":null,\"start\":1790278800,\"last_breach\":1790278800,\"severity\":null,\"state\":\"recovered\",\"channel\":\"C0EXAMPLE01\",\"breaches\":[{\"state\":\"alert\",\"severity\":null,\"reasons\":[\"read_nontransient\"],\"checks\":2,\"nontransient\":true,\"held_hourly\":0,\"healthy_checks\":0,\"read_failures\":[],\"failed_reads\":[\"posthog:health\"],\"visitor_events_normal\":false,\"time\":1790278800,\"detector\":\"monitor_read\"}],\"lifecycle\":[],\"recovered\":1790279700}],\"events\":[],\"last_traffic\":{\"$tuple\":[1790276700,{\"state\":\"ok\",\"visitors\":200,\"expected\":200,\"ratio\":1.0,\"direction\":null,\"reconstructed\":false},{\"$datetime\":\"2026-09-24T12:05:00-07:00\",\"zone\":\"America/Los_Angeles\",\"fold\":0}]},\"channel\":\"C0EXAMPLE01\"}},\"last_midnight\":\"2026-09-24\",\"seq\":4,\"monitor_read\":{\"version\":1,\"type\":\"MonitorRead\",\"data\":{\"held_hourly\":0,\"checks\":0,\"nontransient\":false,\"healthy_checks\":3,\"last_tick\":1790280000,\"active\":false,\"reason\":\"read_nontransient\"}}}"
+        }
+      ]
+    },
+    "calibration_freezes": {
+      "rows": []
+    },
+    "dry_notifications": {
+      "rows": [
+        {
+          "dedupe_key": "dry-run:strict:strict-001:recovery:2",
+          "incident_id": "dry-run:strict:strict-001",
+          "action": "recovery",
+          "seq": 2,
+          "payload": "{\"time\":1790278200,\"detector\":\"measurement\",\"action\":\"recovery\",\"severity\":\"P1\",\"state\":\"ok\",\"values\":{\"state\":\"ok\",\"holds_cvr\":false,\"severity\":null,\"healthy_ticks\":3,\"reasons\":[],\"ingestion\":{\"pageview_deliveries\":0,\"pageview_median_lag_seconds\":0,\"purchase_deliveries\":0,\"purchase_median_lag_seconds\":0,\"cart_deliveries\":0,\"cart_median_lag_seconds\":0},\"latency_evidence\":{\"pageview\":{\"state\":\"unavailable\",\"deliveries\":0,\"median_lag_seconds\":null},\"purchase\":{\"state\":\"unavailable\",\"deliveries\":0,\"median_lag_seconds\":null},\"cart\":{\"state\":\"unavailable\",\"deliveries\":0,\"median_lag_seconds\":null}},\"capture\":0.95,\"capture_state\":\"available\",\"orders_3h\":20,\"matched_orders_3h\":19,\"buyers_3h\":19,\"linkage\":1.0,\"pageviews_30m\":200,\"pageviews_expected\":200,\"source_health_provenance\":\"offline fake actual poll\",\"capture_rule\":\"wilson_upper\",\"capture_bound\":0.9849218034466162,\"capture_confidence\":0.9,\"capture_floor\":0.75,\"read_failures\":[],\"failed_reads\":[]},\"incident_id\":\"dry-run:strict:strict-001\",\"seq\":2,\"mode\":\"strict\",\"context\":{\"health\":{\"orders_3h\":20,\"matched_orders_3h\":19,\"buyers_3h\":19,\"linked_buyers_3h\":19,\"pageviews_30m\":200,\"cart_people_60m\":30,\"eg_orders_60m\":5,\"purchase_events_3h\":19,\"valid_purchase_events_3h\":19},\"measurement\":{\"state\":\"ok\",\"holds_cvr\":false,\"severity\":null,\"healthy_ticks\":3,\"reasons\":[],\"ingestion\":{\"pageview_deliveries\":0,\"pageview_median_lag_seconds\":0,\"purchase_deliveries\":0,\"purchase_median_lag_seconds\":0,\"cart_deliveries\":0,\"cart_median_lag_seconds\":0},\"latency_evidence\":{\"pageview\":{\"state\":\"unavailable\",\"deliveries\":0,\"median_lag_seconds\":null},\"purchase\":{\"state\":\"unavailable\",\"deliveries\":0,\"median_lag_seconds\":null},\"cart\":{\"state\":\"unavailable\",\"deliveries\":0,\"median_lag_seconds\":null}},\"capture\":0.95,\"capture_state\":\"available\",\"orders_3h\":20,\"matched_orders_3h\":19,\"buyers_3h\":19,\"linkage\":1.0,\"pageviews_30m\":200,\"pageviews_expected\":200,\"source_health_provenance\":\"offline fake actual poll\",\"capture_rule\":\"wilson_upper\",\"capture_bound\":0.9849218034466162,\"capture_confidence\":0.9,\"capture_floor\":0.75,\"read_failures\":[],\"failed_reads\":[]},\"diagnostics\":{},\"source\":{\"order_poll_at\":1790278200,\"order_poll_success\":true,\"pagination_complete\":true,\"ingestion_probe_at\":1790278200,\"ingestion_success\":true,\"provenance\":\"offline fake actual poll\"},\"observed_at\":1790278200},\"late\":false,\"incident_start\":1790277000,\"previous\":{\"state\":\"alert\",\"holds_cvr\":true,\"severity\":\"P1\",\"healthy_ticks\":0,\"reasons\":[\"event_ingestion_source_unavailable\",\"capture_unavailable_read\"],\"ingestion\":{\"pageview_deliveries\":0,\"pageview_median_lag_seconds\":0,\"purchase_deliveries\":0,\"purchase_median_lag_seconds\":0,\"cart_deliveries\":0,\"cart_median_lag_seconds\":0},\"latency_evidence\":{\"pageview\":{\"state\":\"unavailable\",\"deliveries\":0,\"median_lag_seconds\":null},\"purchase\":{\"state\":\"unavailable\",\"deliveries\":0,\"median_lag_seconds\":null},\"cart\":{\"state\":\"unavailable\",\"deliveries\":0,\"median_lag_seconds\":null}},\"capture\":null,\"capture_state\":\"unavailable\",\"orders_3h\":20,\"matched_orders_3h\":19,\"buyers_3h\":19,\"linkage\":1.0,\"pageviews_30m\":200,\"pageviews_expected\":200,\"source_health_provenance\":\"offline fake actual poll\",\"read_failures\":[],\"time\":1790277300,\"detector\":\"measurement\"},\"key\":\"dry-run:strict:strict-001:recovery:2\"}",
+          "status": "pending",
+          "attempts": 0,
+          "first_failed": null,
+          "last_failed": null,
+          "next_attempt": 0.0,
+          "parent_ts": null,
+          "message_ts": null,
+          "claim": null,
+          "claim_until": 0.0,
+          "claimed_at": null,
+          "ambiguous": 0
+        },
+        {
+          "dedupe_key": "dry-run:strict:strict-002:initial:3",
+          "incident_id": "dry-run:strict:strict-002",
+          "action": "initial",
+          "seq": 3,
+          "payload": "{\"time\":1790278800,\"detector\":\"monitor_read\",\"action\":\"initial\",\"severity\":null,\"state\":\"alert\",\"values\":{\"state\":\"alert\",\"severity\":null,\"reasons\":[\"read_nontransient\"],\"checks\":2,\"nontransient\":true,\"held_hourly\":0,\"healthy_checks\":0,\"read_failures\":[],\"failed_reads\":[\"posthog:health\"],\"visitor_events_normal\":false},\"incident_id\":\"dry-run:strict:strict-002\",\"seq\":3,\"mode\":\"strict\",\"context\":{\"health\":{\"orders_3h\":20,\"matched_orders_3h\":19,\"buyers_3h\":19,\"linked_buyers_3h\":19,\"pageviews_30m\":200,\"cart_people_60m\":30,\"eg_orders_60m\":5,\"purchase_events_3h\":19,\"valid_purchase_events_3h\":19},\"measurement\":{\"state\":\"held\",\"severity\":null,\"reasons\":[],\"ingestion\":{\"pageview_deliveries\":0,\"pageview_median_lag_seconds\":0,\"purchase_deliveries\":0,\"purchase_median_lag_seconds\":0,\"cart_deliveries\":0,\"cart_median_lag_seconds\":0},\"latency_evidence\":{\"pageview\":{\"state\":\"unavailable\",\"deliveries\":0,\"median_lag_seconds\":null},\"purchase\":{\"state\":\"unavailable\",\"deliveries\":0,\"median_lag_seconds\":null},\"cart\":{\"state\":\"unavailable\",\"deliveries\":0,\"median_lag_seconds\":null}},\"capture_state\":\"unavailable\",\"source_health_provenance\":\"failed or incomplete health read\",\"holds_cvr\":true,\"healthy_ticks\":0,\"notification_pending\":false,\"source_failure_checks\":2,\"read_failures\":[],\"failed_reads\":[\"posthog:health\"]},\"diagnostics\":{},\"source\":{\"order_poll_at\":1790278800,\"order_poll_success\":true,\"pagination_complete\":true,\"ingestion_probe_at\":1790278800,\"ingestion_success\":false,\"provenance\":\"offline fake actual poll\"},\"observed_at\":1790278800},\"late\":false,\"incident_start\":1790278800,\"previous\":{},\"key\":\"dry-run:strict:strict-002:initial:3\"}",
+          "status": "sent",
+          "attempts": 1,
+          "first_failed": null,
+          "last_failed": null,
+          "next_attempt": 0.0,
+          "parent_ts": null,
+          "message_ts": "1.000000",
+          "claim": null,
+          "claim_until": 0.0,
+          "claimed_at": 1790278800.0,
+          "ambiguous": 0
+        },
+        {
+          "dedupe_key": "dry-run:strict:strict-002:recovery:4",
+          "incident_id": "dry-run:strict:strict-002",
+          "action": "recovery",
+          "seq": 4,
+          "payload": "{\"time\":1790279700,\"detector\":\"monitor_read\",\"action\":\"recovery\",\"severity\":null,\"state\":\"ok\",\"values\":{\"state\":\"ok\",\"severity\":null,\"reasons\":[],\"checks\":0,\"nontransient\":false,\"held_hourly\":0,\"healthy_checks\":3,\"read_failures\":[],\"failed_reads\":[],\"visitor_events_normal\":false},\"incident_id\":\"dry-run:strict:strict-002\",\"seq\":4,\"mode\":\"strict\",\"context\":{\"health\":{\"orders_3h\":20,\"matched_orders_3h\":19,\"buyers_3h\":19,\"linked_buyers_3h\":19,\"pageviews_30m\":200,\"cart_people_60m\":30,\"eg_orders_60m\":5,\"purchase_events_3h\":19,\"valid_purchase_events_3h\":19},\"measurement\":{\"state\":\"ok\",\"holds_cvr\":false,\"severity\":null,\"healthy_ticks\":3,\"reasons\":[],\"ingestion\":{\"pageview_deliveries\":0,\"pageview_median_lag_seconds\":0,\"purchase_deliveries\":0,\"purchase_median_lag_seconds\":0,\"cart_deliveries\":0,\"cart_median_lag_seconds\":0},\"latency_evidence\":{\"pageview\":{\"state\":\"unavailable\",\"deliveries\":0,\"median_lag_seconds\":null},\"purchase\":{\"state\":\"unavailable\",\"deliveries\":0,\"median_lag_seconds\":null},\"cart\":{\"state\":\"unavailable\",\"deliveries\":0,\"median_lag_seconds\":null}},\"capture\":0.95,\"capture_state\":\"available\",\"orders_3h\":20,\"matched_orders_3h\":19,\"buyers_3h\":19,\"linkage\":1.0,\"pageviews_30m\":200,\"pageviews_expected\":200,\"source_health_provenance\":\"offline fake actual poll\",\"capture_rule\":\"wilson_upper\",\"capture_bound\":0.9849218034466162,\"capture_confidence\":0.9,\"capture_floor\":0.75,\"read_failures\":[],\"failed_reads\":[]},\"diagnostics\":{},\"source\":{\"order_poll_at\":1790279700,\"order_poll_success\":true,\"pagination_complete\":true,\"ingestion_probe_at\":1790279700,\"ingestion_success\":true,\"provenance\":\"offline fake actual poll\"},\"observed_at\":1790279700},\"late\":false,\"incident_start\":1790278800,\"previous\":{\"state\":\"alert\",\"severity\":null,\"reasons\":[\"read_nontransient\"],\"checks\":2,\"nontransient\":true,\"held_hourly\":0,\"healthy_checks\":0,\"read_failures\":[],\"failed_reads\":[\"posthog:health\"],\"visitor_events_normal\":false,\"time\":1790278800,\"detector\":\"monitor_read\"},\"key\":\"dry-run:strict:strict-002:recovery:4\"}",
+          "status": "sent",
+          "attempts": 1,
+          "first_failed": null,
+          "last_failed": null,
+          "next_attempt": 0.0,
+          "parent_ts": "1.000000",
+          "message_ts": "2.000000",
+          "claim": null,
+          "claim_until": 0.0,
+          "claimed_at": 1790279700.0,
+          "ambiguous": 0
+        }
+      ]
+    },
+    "run_log": {
+      "rows": [
+        {
+          "namespace": "dry-run:strict",
+          "tick": 1790277600,
+          "detector": "measurement",
+          "result": "{\"state\":\"held\",\"holds_cvr\":true,\"severity\":\"P1\",\"healthy_ticks\":1,\"reasons\":[],\"ingestion\":{\"pageview_deliveries\":0,\"pageview_median_lag_seconds\":0,\"purchase_deliveries\":0,\"purchase_median_lag_seconds\":0,\"cart_deliveries\":0,\"cart_median_lag_seconds\":0},\"latency_evidence\":{\"pageview\":{\"state\":\"unavailable\",\"deliveries\":0,\"median_lag_seconds\":null},\"purchase\":{\"state\":\"unavailable\",\"deliveries\":0,\"median_lag_seconds\":null},\"cart\":{\"state\":\"unavailable\",\"deliveries\":0,\"median_lag_seconds\":null}},\"capture\":0.95,\"capture_state\":\"available\",\"orders_3h\":20,\"matched_orders_3h\":19,\"buyers_3h\":19,\"linkage\":1.0,\"pageviews_30m\":200,\"pageviews_expected\":200,\"source_health_provenance\":\"offline fake actual poll\",\"capture_rule\":\"wilson_upper\",\"capture_bound\":0.9849218034466162,\"capture_confidence\":0.9,\"capture_floor\":0.75,\"read_failures\":[],\"failed_reads\":[]}"
+        },
+        {
+          "namespace": "dry-run:strict",
+          "tick": 1790277600,
+          "detector": "monitor_read",
+          "result": "{\"state\":\"held\",\"severity\":null,\"reasons\":[],\"checks\":0,\"nontransient\":false,\"held_hourly\":0,\"healthy_checks\":1,\"read_failures\":[],\"failed_reads\":[],\"visitor_events_normal\":false}"
+        },
+        {
+          "namespace": "dry-run:strict",
+          "tick": 1790277600,
+          "detector": "order_outage",
+          "result": "{\"state\":\"ok\",\"severity\":null,\"cart_people_60m\":30,\"orders_60m\":5,\"definition\":\"cart-activity proxy; not confirmed checkout failure\"}"
+        },
+        {
+          "namespace": "dry-run:strict",
+          "tick": 1790277900,
+          "detector": "measurement",
+          "result": "{\"state\":\"held\",\"holds_cvr\":true,\"severity\":\"P1\",\"healthy_ticks\":2,\"reasons\":[],\"ingestion\":{\"pageview_deliveries\":0,\"pageview_median_lag_seconds\":0,\"purchase_deliveries\":0,\"purchase_median_lag_seconds\":0,\"cart_deliveries\":0,\"cart_median_lag_seconds\":0},\"latency_evidence\":{\"pageview\":{\"state\":\"unavailable\",\"deliveries\":0,\"median_lag_seconds\":null},\"purchase\":{\"state\":\"unavailable\",\"deliveries\":0,\"median_lag_seconds\":null},\"cart\":{\"state\":\"unavailable\",\"deliveries\":0,\"median_lag_seconds\":null}},\"capture\":0.95,\"capture_state\":\"available\",\"orders_3h\":20,\"matched_orders_3h\":19,\"buyers_3h\":19,\"linkage\":1.0,\"pageviews_30m\":200,\"pageviews_expected\":200,\"source_health_provenance\":\"offline fake actual poll\",\"capture_rule\":\"wilson_upper\",\"capture_bound\":0.9849218034466162,\"capture_confidence\":0.9,\"capture_floor\":0.75,\"read_failures\":[],\"failed_reads\":[]}"
+        },
+        {
+          "namespace": "dry-run:strict",
+          "tick": 1790277900,
+          "detector": "monitor_read",
+          "result": "{\"state\":\"held\",\"severity\":null,\"reasons\":[],\"checks\":0,\"nontransient\":false,\"held_hourly\":0,\"healthy_checks\":2,\"read_failures\":[],\"failed_reads\":[],\"visitor_events_normal\":false}"
+        },
+        {
+          "namespace": "dry-run:strict",
+          "tick": 1790277900,
+          "detector": "order_outage",
+          "result": "{\"state\":\"ok\",\"severity\":null,\"cart_people_60m\":30,\"orders_60m\":5,\"definition\":\"cart-activity proxy; not confirmed checkout failure\"}"
+        },
+        {
+          "namespace": "dry-run:strict",
+          "tick": 1790278200,
+          "detector": "measurement",
+          "result": "{\"state\":\"ok\",\"holds_cvr\":false,\"severity\":null,\"healthy_ticks\":3,\"reasons\":[],\"ingestion\":{\"pageview_deliveries\":0,\"pageview_median_lag_seconds\":0,\"purchase_deliveries\":0,\"purchase_median_lag_seconds\":0,\"cart_deliveries\":0,\"cart_median_lag_seconds\":0},\"latency_evidence\":{\"pageview\":{\"state\":\"unavailable\",\"deliveries\":0,\"median_lag_seconds\":null},\"purchase\":{\"state\":\"unavailable\",\"deliveries\":0,\"median_lag_seconds\":null},\"cart\":{\"state\":\"unavailable\",\"deliveries\":0,\"median_lag_seconds\":null}},\"capture\":0.95,\"capture_state\":\"available\",\"orders_3h\":20,\"matched_orders_3h\":19,\"buyers_3h\":19,\"linkage\":1.0,\"pageviews_30m\":200,\"pageviews_expected\":200,\"source_health_provenance\":\"offline fake actual poll\",\"capture_rule\":\"wilson_upper\",\"capture_bound\":0.9849218034466162,\"capture_confidence\":0.9,\"capture_floor\":0.75,\"read_failures\":[],\"failed_reads\":[]}"
+        },
+        {
+          "namespace": "dry-run:strict",
+          "tick": 1790278200,
+          "detector": "monitor_read",
+          "result": "{\"state\":\"ok\",\"severity\":null,\"reasons\":[],\"checks\":0,\"nontransient\":false,\"held_hourly\":0,\"healthy_checks\":3,\"read_failures\":[],\"failed_reads\":[],\"visitor_events_normal\":false}"
+        },
+        {
+          "namespace": "dry-run:strict",
+          "tick": 1790278200,
+          "detector": "order_outage",
+          "result": "{\"state\":\"ok\",\"severity\":null,\"cart_people_60m\":30,\"orders_60m\":5,\"definition\":\"cart-activity proxy; not confirmed checkout failure\"}"
+        },
+        {
+          "namespace": "dry-run:strict",
+          "tick": 1790278500,
+          "detector": "measurement",
+          "result": "{\"state\":\"held\",\"severity\":null,\"reasons\":[],\"ingestion\":{\"pageview_deliveries\":0,\"pageview_median_lag_seconds\":0,\"purchase_deliveries\":0,\"purchase_median_lag_seconds\":0,\"cart_deliveries\":0,\"cart_median_lag_seconds\":0},\"latency_evidence\":{\"pageview\":{\"state\":\"unavailable\",\"deliveries\":0,\"median_lag_seconds\":null},\"purchase\":{\"state\":\"unavailable\",\"deliveries\":0,\"median_lag_seconds\":null},\"cart\":{\"state\":\"unavailable\",\"deliveries\":0,\"median_lag_seconds\":null}},\"capture_state\":\"unavailable\",\"source_health_provenance\":\"failed or incomplete health read\",\"holds_cvr\":true,\"healthy_ticks\":0,\"notification_pending\":true,\"source_failure_checks\":1,\"read_failures\":[],\"failed_reads\":[\"posthog:health\"]}"
+        },
+        {
+          "namespace": "dry-run:strict",
+          "tick": 1790278500,
+          "detector": "monitor_read",
+          "result": "{\"state\":\"held\",\"severity\":null,\"reasons\":[],\"checks\":1,\"nontransient\":true,\"held_hourly\":0,\"healthy_checks\":0,\"read_failures\":[],\"failed_reads\":[\"posthog:health\"],\"visitor_events_normal\":false}"
+        },
+        {
+          "namespace": "dry-run:strict",
+          "tick": 1790278500,
+          "detector": "order_outage",
+          "result": "{\"state\":\"missing_data\",\"reason\":\"source_not_complete_and_fresh\"}"
+        },
+        {
+          "namespace": "dry-run:strict",
+          "tick": 1790278800,
+          "detector": "measurement",
+          "result": "{\"state\":\"held\",\"severity\":null,\"reasons\":[],\"ingestion\":{\"pageview_deliveries\":0,\"pageview_median_lag_seconds\":0,\"purchase_deliveries\":0,\"purchase_median_lag_seconds\":0,\"cart_deliveries\":0,\"cart_median_lag_seconds\":0},\"latency_evidence\":{\"pageview\":{\"state\":\"unavailable\",\"deliveries\":0,\"median_lag_seconds\":null},\"purchase\":{\"state\":\"unavailable\",\"deliveries\":0,\"median_lag_seconds\":null},\"cart\":{\"state\":\"unavailable\",\"deliveries\":0,\"median_lag_seconds\":null}},\"capture_state\":\"unavailable\",\"source_health_provenance\":\"failed or incomplete health read\",\"holds_cvr\":true,\"healthy_ticks\":0,\"notification_pending\":false,\"source_failure_checks\":2,\"read_failures\":[],\"failed_reads\":[\"posthog:health\"]}"
+        },
+        {
+          "namespace": "dry-run:strict",
+          "tick": 1790278800,
+          "detector": "monitor_read",
+          "result": "{\"state\":\"alert\",\"severity\":null,\"reasons\":[\"read_nontransient\"],\"checks\":2,\"nontransient\":true,\"held_hourly\":0,\"healthy_checks\":0,\"read_failures\":[],\"failed_reads\":[\"posthog:health\"],\"visitor_events_normal\":false}"
+        },
+        {
+          "namespace": "dry-run:strict",
+          "tick": 1790278800,
+          "detector": "order_outage",
+          "result": "{\"state\":\"missing_data\",\"reason\":\"source_not_complete_and_fresh\"}"
+        },
+        {
+          "namespace": "dry-run:strict",
+          "tick": 1790279100,
+          "detector": "measurement",
+          "result": "{\"state\":\"held\",\"holds_cvr\":true,\"severity\":null,\"healthy_ticks\":1,\"reasons\":[],\"ingestion\":{\"pageview_deliveries\":0,\"pageview_median_lag_seconds\":0,\"purchase_deliveries\":0,\"purchase_median_lag_seconds\":0,\"cart_deliveries\":0,\"cart_median_lag_seconds\":0},\"latency_evidence\":{\"pageview\":{\"state\":\"unavailable\",\"deliveries\":0,\"median_lag_seconds\":null},\"purchase\":{\"state\":\"unavailable\",\"deliveries\":0,\"median_lag_seconds\":null},\"cart\":{\"state\":\"unavailable\",\"deliveries\":0,\"median_lag_seconds\":null}},\"capture\":0.95,\"capture_state\":\"available\",\"orders_3h\":20,\"matched_orders_3h\":19,\"buyers_3h\":19,\"linkage\":1.0,\"pageviews_30m\":200,\"pageviews_expected\":200,\"source_health_provenance\":\"offline fake actual poll\",\"capture_rule\":\"wilson_upper\",\"capture_bound\":0.9849218034466162,\"capture_confidence\":0.9,\"capture_floor\":0.75,\"read_failures\":[],\"failed_reads\":[]}"
+        },
+        {
+          "namespace": "dry-run:strict",
+          "tick": 1790279100,
+          "detector": "monitor_read",
+          "result": "{\"state\":\"held\",\"severity\":null,\"reasons\":[\"read_nontransient\"],\"checks\":0,\"nontransient\":false,\"held_hourly\":0,\"healthy_checks\":1,\"read_failures\":[],\"failed_reads\":[],\"visitor_events_normal\":false}"
+        },
+        {
+          "namespace": "dry-run:strict",
+          "tick": 1790279100,
+          "detector": "order_outage",
+          "result": "{\"state\":\"ok\",\"severity\":null,\"cart_people_60m\":30,\"orders_60m\":5,\"definition\":\"cart-activity proxy; not confirmed checkout failure\"}"
+        },
+        {
+          "namespace": "dry-run:strict",
+          "tick": 1790279400,
+          "detector": "measurement",
+          "result": "{\"state\":\"held\",\"holds_cvr\":true,\"severity\":null,\"healthy_ticks\":2,\"reasons\":[],\"ingestion\":{\"pageview_deliveries\":0,\"pageview_median_lag_seconds\":0,\"purchase_deliveries\":0,\"purchase_median_lag_seconds\":0,\"cart_deliveries\":0,\"cart_median_lag_seconds\":0},\"latency_evidence\":{\"pageview\":{\"state\":\"unavailable\",\"deliveries\":0,\"median_lag_seconds\":null},\"purchase\":{\"state\":\"unavailable\",\"deliveries\":0,\"median_lag_seconds\":null},\"cart\":{\"state\":\"unavailable\",\"deliveries\":0,\"median_lag_seconds\":null}},\"capture\":0.95,\"capture_state\":\"available\",\"orders_3h\":20,\"matched_orders_3h\":19,\"buyers_3h\":19,\"linkage\":1.0,\"pageviews_30m\":200,\"pageviews_expected\":200,\"source_health_provenance\":\"offline fake actual poll\",\"capture_rule\":\"wilson_upper\",\"capture_bound\":0.9849218034466162,\"capture_confidence\":0.9,\"capture_floor\":0.75,\"read_failures\":[],\"failed_reads\":[]}"
+        },
+        {
+          "namespace": "dry-run:strict",
+          "tick": 1790279400,
+          "detector": "monitor_read",
+          "result": "{\"state\":\"held\",\"severity\":null,\"reasons\":[\"read_nontransient\"],\"checks\":0,\"nontransient\":false,\"held_hourly\":0,\"healthy_checks\":2,\"read_failures\":[],\"failed_reads\":[],\"visitor_events_normal\":false}"
+        },
+        {
+          "namespace": "dry-run:strict",
+          "tick": 1790279400,
+          "detector": "order_outage",
+          "result": "{\"state\":\"ok\",\"severity\":null,\"cart_people_60m\":30,\"orders_60m\":5,\"definition\":\"cart-activity proxy; not confirmed checkout failure\"}"
+        },
+        {
+          "namespace": "dry-run:strict",
+          "tick": 1790279700,
+          "detector": "measurement",
+          "result": "{\"state\":\"ok\",\"holds_cvr\":false,\"severity\":null,\"healthy_ticks\":3,\"reasons\":[],\"ingestion\":{\"pageview_deliveries\":0,\"pageview_median_lag_seconds\":0,\"purchase_deliveries\":0,\"purchase_median_lag_seconds\":0,\"cart_deliveries\":0,\"cart_median_lag_seconds\":0},\"latency_evidence\":{\"pageview\":{\"state\":\"unavailable\",\"deliveries\":0,\"median_lag_seconds\":null},\"purchase\":{\"state\":\"unavailable\",\"deliveries\":0,\"median_lag_seconds\":null},\"cart\":{\"state\":\"unavailable\",\"deliveries\":0,\"median_lag_seconds\":null}},\"capture\":0.95,\"capture_state\":\"available\",\"orders_3h\":20,\"matched_orders_3h\":19,\"buyers_3h\":19,\"linkage\":1.0,\"pageviews_30m\":200,\"pageviews_expected\":200,\"source_health_provenance\":\"offline fake actual poll\",\"capture_rule\":\"wilson_upper\",\"capture_bound\":0.9849218034466162,\"capture_confidence\":0.9,\"capture_floor\":0.75,\"read_failures\":[],\"failed_reads\":[]}"
+        },
+        {
+          "namespace": "dry-run:strict",
+          "tick": 1790279700,
+          "detector": "monitor_read",
+          "result": "{\"state\":\"ok\",\"severity\":null,\"reasons\":[],\"checks\":0,\"nontransient\":false,\"held_hourly\":0,\"healthy_checks\":3,\"read_failures\":[],\"failed_reads\":[],\"visitor_events_normal\":false}"
+        },
+        {
+          "namespace": "dry-run:strict",
+          "tick": 1790279700,
+          "detector": "order_outage",
+          "result": "{\"state\":\"ok\",\"severity\":null,\"cart_people_60m\":30,\"orders_60m\":5,\"definition\":\"cart-activity proxy; not confirmed checkout failure\"}"
+        },
+        {
+          "namespace": "dry-run:strict",
+          "tick": 1790280000,
+          "detector": "measurement",
+          "result": "{\"state\":\"ok\",\"holds_cvr\":false,\"severity\":null,\"healthy_ticks\":4,\"reasons\":[],\"ingestion\":{\"pageview_deliveries\":0,\"pageview_median_lag_seconds\":0,\"purchase_deliveries\":0,\"purchase_median_lag_seconds\":0,\"cart_deliveries\":0,\"cart_median_lag_seconds\":0},\"latency_evidence\":{\"pageview\":{\"state\":\"unavailable\",\"deliveries\":0,\"median_lag_seconds\":null},\"purchase\":{\"state\":\"unavailable\",\"deliveries\":0,\"median_lag_seconds\":null},\"cart\":{\"state\":\"unavailable\",\"deliveries\":0,\"median_lag_seconds\":null}},\"capture\":0.95,\"capture_state\":\"available\",\"orders_3h\":20,\"matched_orders_3h\":19,\"buyers_3h\":19,\"linkage\":1.0,\"pageviews_30m\":200,\"pageviews_expected\":200,\"source_health_provenance\":\"offline fake actual poll\",\"capture_rule\":\"wilson_upper\",\"capture_bound\":0.9849218034466162,\"capture_confidence\":0.9,\"capture_floor\":0.75,\"read_failures\":[],\"failed_reads\":[]}"
+        },
+        {
+          "namespace": "dry-run:strict",
+          "tick": 1790280000,
+          "detector": "monitor_read",
+          "result": "{\"state\":\"ok\",\"severity\":null,\"reasons\":[],\"checks\":0,\"nontransient\":false,\"held_hourly\":0,\"healthy_checks\":3,\"read_failures\":[],\"failed_reads\":[],\"visitor_events_normal\":false}"
+        },
+        {
+          "namespace": "dry-run:strict",
+          "tick": 1790280000,
+          "detector": "order_outage",
+          "result": "{\"state\":\"ok\",\"severity\":null,\"cart_people_60m\":30,\"orders_60m\":5,\"definition\":\"cart-activity proxy; not confirmed checkout failure\"}"
+        }
+      ]
+    }
+  },
+  "messages": [
+    "{\"key\":\"dry-run:strict:strict-002:initial:3\",\"text\":\"🛠️ *Monitor can't read its data · Eye Gel* · a required data read failed\\nMonitor problem, not a tracking, sales or funnel problem. Conversion alerts paused. <@U0EXAMPLE01> is looking into it · <https://us.posthog.com/project/00000|Dashboard>\",\"parent\":null,\"ts\":\"1.000000\",\"blocks\":[{\"type\":\"section\",\"text\":{\"type\":\"mrkdwn\",\"text\":\"🛠️ *Monitor can't read its data · Eye Gel* · a required data read failed\\nMonitor problem, not a tracking, sales or funnel problem. Conversion alerts paused. <@U0EXAMPLE01> is looking into it · <https://us.posthog.com/project/00000|Dashboard>\"}}]}",
+    "{\"key\":\"dry-run:strict:strict-002:recovery:4\",\"text\":\"✅ *Monitor read issue resolved* · monitor can read its data again; conversion alerts resumed · 15 min\",\"parent\":\"1.000000\",\"ts\":\"2.000000\",\"blocks\":[{\"type\":\"section\",\"text\":{\"type\":\"mrkdwn\",\"text\":\"✅ *Monitor read issue resolved* · monitor can read its data again; conversion alerts resumed · 15 min\"}}]}"
+  ]
+}

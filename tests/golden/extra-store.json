@@ -1,0 +1,43 @@
+{
+  "aggregate_cache": {
+    "rows": [
+      {
+        "tick": 1790193900,
+        "kind": "health",
+        "revision": "a7fee7f9ffed868758b7ece60c4da52e686917b4d652105e53ba26882fe886dc",
+        "payload": "{\"health\":{\"orders_3h\":20,\"matched_orders_3h\":19,\"buyers_3h\":19,\"linked_buyers_3h\":19,\"pageviews_30m\":200,\"cart_people_60m\":30,\"eg_orders_60m\":5,\"purchase_events_3h\":19,\"valid_purchase_events_3h\":19},\"hourly\":null,\"ingestion\":{\"pageview_deliveries\":0,\"pageview_median_lag_seconds\":0,\"purchase_deliveries\":0,\"purchase_median_lag_seconds\":0,\"cart_deliveries\":0,\"cart_median_lag_seconds\":0},\"diagnostics\":{},\"source\":{\"order_poll_at\":1790280300,\"order_poll_success\":true,\"pagination_complete\":true,\"ingestion_probe_at\":1790280300,\"ingestion_success\":true,\"provenance\":\"actual API poll times; historical availability reconstructed\"},\"capture_available\":true,\"reconstructed\":true}"
+      },
+      {
+        "tick": 1790193900,
+        "kind": "hourly",
+        "revision": "a7fee7f9ffed868758b7ece60c4da52e686917b4d652105e53ba26882fe886dc",
+        "payload": "{\"health\":{\"orders_3h\":20,\"matched_orders_3h\":19,\"buyers_3h\":19,\"linked_buyers_3h\":19,\"pageviews_30m\":200,\"cart_people_60m\":30,\"eg_orders_60m\":5,\"purchase_events_3h\":19,\"valid_purchase_events_3h\":19},\"hourly\":{\"cohort\":1000,\"conv_eg\":30,\"conv_any\":31,\"traffic\":200},\"ingestion\":{\"pageview_deliveries\":0,\"pageview_median_lag_seconds\":0,\"purchase_deliveries\":0,\"purchase_median_lag_seconds\":0,\"cart_deliveries\":0,\"cart_median_lag_seconds\":0},\"diagnostics\":{\"page\":[{\"label\":\"/eg41\",\"people\":1000}]},\"source\":{\"order_poll_at\":1790280300,\"order_poll_success\":true,\"pagination_complete\":true,\"ingestion_probe_at\":1790280300,\"ingestion_success\":true,\"provenance\":\"actual API poll times; historical availability reconstructed\"},\"capture_available\":true,\"reconstructed\":true}"
+      }
+    ]
+  },
+  "notifications": {
+    "rows": [
+      {
+        "dedupe_key": "offline:strict-001:initial:1",
+        "incident_id": "offline:strict-001",
+        "action": "initial",
+        "seq": 1,
+        "payload": "{\"key\":\"offline:strict-001:initial:1\",\"incident_id\":\"offline:strict-001\",\"action\":\"initial\",\"seq\":1,\"detector\":\"order_outage\",\"mode\":\"strict\",\"time\":1790280300,\"severity\":\"P1\",\"values\":{\"state\":\"alert\",\"cart_people_60m\":30,\"eg_orders_60m\":0},\"context\":{}}",
+        "status": "sent",
+        "attempts": 1,
+        "first_failed": null,
+        "last_failed": null,
+        "next_attempt": 0.0,
+        "parent_ts": null,
+        "message_ts": "1.000000",
+        "claim": null,
+        "claim_until": 0.0,
+        "claimed_at": 1790280300.0,
+        "ambiguous": 0
+      }
+    ]
+  },
+  "messages": [
+    "{\"key\":\"offline:strict-001:initial:1\",\"text\":\"🚨 ACTION NEEDED: Possible checkout issue · Eye Gel\\n*Eye Gel order count unavailable for the last hour; 30 visitors added to cart.*\\nOrder report not up to date, so we can't confirm orders stopped · Cart activity alone doesn't prove checkout is down.\\n<!here> · <@U0EXAMPLE01> is checking checkout and order reporting · <https://us.posthog.com/project/00000|Dashboard>\",\"parent\":null,\"ts\":\"1.000000\",\"blocks\":[{\"type\":\"header\",\"text\":{\"type\":\"plain_text\",\"text\":\"🚨 ACTION NEEDED: Possible checkout issue · Eye Gel\"}},{\"type\":\"section\",\"text\":{\"type\":\"mrkdwn\",\"text\":\"*Eye Gel order count unavailable for the last hour; 30 visitors added to cart.*\\nOrder report not up to date, so we can't confirm orders stopped · Cart activity alone doesn't prove checkout is down.\"}},{\"type\":\"section\",\"text\":{\"type\":\"mrkdwn\",\"text\":\"<!here> · <@U0EXAMPLE01> is checking checkout and order reporting · <https://us.posthog.com/project/00000|Dashboard>\"}}]}"
+  ]
+}

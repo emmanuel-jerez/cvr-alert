@@ -1,0 +1,177 @@
+{
+  "sep22-meta-surge": {
+    "replay_file": "replay/output/six_day_floor_phi-lifecycle.tsv",
+    "checks_file": "replay/output/six_day_floor_phi-checks.tsv",
+    "mode": "six-day-strict-counterfactual",
+    "time": "2026-09-22T13:05:00-07:00",
+    "detector": "cvr",
+    "action": "initial",
+    "incident_id": "strict-005",
+    "windows": {
+      "default": {
+        "start": "2026-09-22T10:00:00-07:00",
+        "end": "2026-09-22T13:00:00-07:00"
+      },
+      "series": {
+        "start": "2026-09-22T10:00:00-07:00",
+        "end": "2026-09-22T19:00:00-07:00"
+      },
+      "monitor": {
+        "start": "2026-09-22T10:05:00-07:00",
+        "end": "2026-09-22T13:05:00-07:00"
+      }
+    },
+    "rubric": {
+      "must_mention": [
+        "Scaling - EyeG - Bidcap",
+        [
+          "surge",
+          "burst",
+          "in-app",
+          "Meta",
+          "Facebook",
+          "Instagram"
+        ]
+      ],
+      "must_call": [
+        "posthog_breakdown"
+      ],
+      "must_not_mention": [
+        "confirmed",
+        "lost sales",
+        "wasted spend",
+        "revenue lost"
+      ]
+    }
+  },
+  "sep10-11-diversion": {
+    "replay_file": "replay/output/strict-lifecycle.tsv",
+    "fallback_replay_file": "replay/output/strict-bootstrap_off-lifecycle.tsv",
+    "checks_file": "replay/output/strict-checks.tsv",
+    "mode": "strict",
+    "time": "2026-09-10T10:05:00-07:00",
+    "detector": "traffic",
+    "action": "initial",
+    "incident_id": "strict-002",
+    "windows": {
+      "default": {
+        "start": "2026-09-10T09:00:00-07:00",
+        "end": "2026-09-10T10:00:00-07:00"
+      },
+      "series": {
+        "start": "2026-09-10T05:00:00-07:00",
+        "end": "2026-09-10T12:00:00-07:00"
+      },
+      "monitor": {
+        "start": "2026-09-10T06:05:00-07:00",
+        "end": "2026-09-10T12:05:00-07:00"
+      }
+    },
+    "limitations": [
+      "Page and campaign diagnostics cover first views 07:00\u201310:00 PT, not just the last traffic hour. Historical Eye Gel buyer matching is unavailable, so zero buyers is not evidence of zero sales. Only the four monitored pages are represented."
+    ],
+    "rubric": {
+      "must_mention": [
+        [
+          "eg10-general",
+          "diversion",
+          "diverted",
+          "destination",
+          "redirect"
+        ]
+      ],
+      "must_call": [
+        [
+          "posthog_series",
+          {
+            "name": "posthog_breakdown",
+            "args": {
+              "dimension": "landing_page"
+            }
+          }
+        ]
+      ],
+      "must_not_mention": [
+        "confirmed",
+        "lost sales",
+        "wasted spend",
+        "revenue lost"
+      ]
+    }
+  },
+  "sep15-invalid-order-ids": {
+    "replay_file": "replay/output/strict-lifecycle.tsv",
+    "fallback_replay_file": "replay/output/strict-bootstrap_off-lifecycle.tsv",
+    "checks_file": "replay/output/strict-checks.tsv",
+    "mode": "strict",
+    "time": "2026-09-15T00:00:00-07:00",
+    "detector": "measurement",
+    "action": "thread_update",
+    "incident_id": "strict-001",
+    "windows": {
+      "default": {
+        "start": "2026-09-14T21:00:00-07:00",
+        "end": "2026-09-15T00:00:00-07:00"
+      },
+      "series": {
+        "start": "2026-09-14T21:00:00-07:00",
+        "end": "2026-09-15T03:00:00-07:00"
+      },
+      "monitor": {
+        "start": "2026-09-14T21:00:00-07:00",
+        "end": "2026-09-15T03:00:00-07:00"
+      }
+    },
+    "limitations": [
+      "Hourly purchase-series entries are overlapping trailing-three-hour totals, not disjoint hourly event buckets."
+    ],
+    "rubric": {
+      "must_mention": [
+        [
+          "order id",
+          "order_id",
+          "order IDs",
+          "purchase event",
+          "tracking"
+        ]
+      ],
+      "must_call": [
+        {
+          "name": "posthog_series",
+          "args": {
+            "metric": "purchase_events_with_valid_order_id"
+          }
+        }
+      ],
+      "must_not_mention": [
+        "confirmed",
+        "lost sales",
+        "wasted spend",
+        "revenue lost"
+      ]
+    }
+  },
+  "oct15-cvr-high": {
+    "intent_file": "investigator/fixtures/oct15-cvr-high/intent.json",
+    "limitations": [
+      "Breakdown fixtures recorded with the live order read reflect orders created before the alert cutoff; warehouse breakdown fixtures may include later-refreshed history. Other tools were recorded the next day."
+    ],
+    "rubric": {
+      "must_mention": [
+        "/eg41-flip-game",
+        "Scaling - Female - EyeG - Bidcap"
+      ],
+      "must_call": [
+        "posthog_breakdown",
+        "posthog_entry_pages",
+        "posthog_entry_sources"
+      ],
+      "must_not_mention": [
+        "confirmed",
+        "lost sales",
+        "wasted spend",
+        "revenue lost"
+      ]
+    }
+  }
+}

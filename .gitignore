@@ -1,0 +1,9 @@
+.claude/settings.local.json
+__pycache__/
+*.pyc
+.DS_Store
+.vercel
+.env*
+/watchdog/node_modules/
+/watchdog/.wrangler/
+/watchdog/.dev.vars

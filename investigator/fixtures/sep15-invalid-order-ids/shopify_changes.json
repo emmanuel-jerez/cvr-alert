@@ -1,0 +1,46 @@
+[
+  {
+    "args": {
+      "window": {
+        "start": "2026-09-14T21:00:00-07:00",
+        "end": "2026-09-15T00:00:00-07:00"
+      }
+    },
+    "result": {
+      "discounts_created": {
+        "count": 0,
+        "names": []
+      },
+      "discounts_updated": {
+        "count": 0,
+        "names": []
+      },
+      "product_updates": {
+        "count": 0,
+        "names": []
+      },
+      "price_updates": {
+        "status": "not_recorded",
+        "count": null,
+        "names": [],
+        "reason": "No historical audit source connected; current state cannot establish historical changes."
+      },
+      "theme_publishes": {
+        "status": "not_recorded",
+        "count": null,
+        "names": [],
+        "reason": "No historical audit source connected; current state cannot establish historical changes."
+      },
+      "app_installs": {
+        "status": "not_recorded",
+        "count": null,
+        "names": [],
+        "reason": "No historical audit source connected; current state cannot establish historical changes."
+      },
+      "scope": "Partial coverage: aggregate discount timeline messages and Eye Gel product updates. Product updates do not establish a price change; theme/app history is unavailable.",
+      "status": "ok"
+    },
+    "recorded": true,
+    "source": "live read-only API"
+  }
+]

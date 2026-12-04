@@ -1,0 +1,43 @@
+# Correctness checks only; no formatter, import sorting, or layout rules.
+target-version = "py312"
+include = ["{monitor,investigator,api,src,replay,tests,devtools}/**/*.{py,pyi}"]
+extend-exclude = [
+    "evidence", "investigator/output", "investigator/fixtures",
+    "replay/output", "replay/data", "watchdog/node_modules",
+]
+force-exclude = true
+
+[lint]
+select = [
+    "E9",  # File/syntax failures; Python syntax errors are always checked too.
+    "F",  # Invalid formatting, duplicate keys, shadowed imports, and undefined names.
+    "PLE",  # Invalid operations/calls and broken control flow, without pylint style rules.
+    "B",  # Mutable defaults, swallowed exceptions, and other bug patterns.
+    # Silent logic failures, invalid open modes, unsafe subprocess callbacks, and ineffective locks.
+    "PLW0127", "PLW0128", "PLW0129", "PLW0131", "PLW0133", "PLW0177",
+    "PLW0245", "PLW0406", "PLW0711", "PLW1501", "PLW1507",
+    "PLW1509", "PLW2101",
+    "TID251",  # Enforce the runtime/replay dependency boundaries below.
+]
+ignore = [
+    # basedpyright already rejects unused imports, variables, and annotations.
+    "F401", "F841", "F842",
+    "F541",  # A redundant f prefix is style; it does not change the string.
+    "B023",  # Loop-local callbacks run inside the same iteration; every existing hit was a false positive.
+    # Naming, constant getattr/setattr/delattr, redundant tuples, ABC design, and warning attribution.
+    "B007", "B009", "B010", "B013", "B024", "B027", "B028", "B043",
+    # Exception chaining and explicit strict= are policies, not proof of a bug.
+    "B904", "B905", "B911", "B912",
+]
+
+[lint.flake8-tidy-imports.banned-api]
+"replay".msg = "Runtime code must not depend on replay; share runtime types in monitor or investigator."
+"tests".msg = "Runtime code must not depend on tests."
+"evidence".msg = "Runtime code must not depend on evidence."
+
+[lint.per-file-ignores]
+# Development tools and tests may import replay/tests/evidence; these bans apply to runtime packages only.
+"{tests,devtools}/**" = ["TID251"]
+# Exempts this file from every import ban: Ruff cannot exempt one banned module per file.
+# The only allowed use is the lazy replay history import in the offline dry-run command.
+"monitor/dryrun.py" = ["TID251"]

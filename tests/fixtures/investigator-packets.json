@@ -1,0 +1,2003 @@
+{
+  "live/cvr/initial": {
+    "detector": "cvr",
+    "action": "initial",
+    "severity": "P2",
+    "time": "2026-09-29T13:05:00-07:00",
+    "incident_id": "strict-007",
+    "mode": "strict",
+    "alert_text": "🚨 ACTION NEEDED: Conversion rate LOW · Eye Gel\n*Conversion rate dropped to 2% vs 5% usual (10am–1pm PT).*\n10 of 500 visitors bought · sales tracking not available\n<!here> · Media buyer / funnel owner: check campaign delivery, placements and landing-page links · <https://us.posthog.com/project/00000|Dashboard>",
+    "values": {
+      "state": "alert",
+      "direction": "low",
+      "cohort": 500,
+      "converted": 10,
+      "p0": 0.05,
+      "visitors": 50,
+      "expected": 200,
+      "ratio": 0.25,
+      "cart_people_60m": 25,
+      "orders_60m": 0,
+      "capture": 0.5,
+      "orders_3h": 20,
+      "matched_orders_3h": 10,
+      "reasons": [
+        "capture_below_floor"
+      ]
+    },
+    "context": {},
+    "windows": {
+      "default": {
+        "start": "2026-09-29T10:00:00-07:00",
+        "end": "2026-09-29T13:00:00-07:00"
+      }
+    },
+    "limitations": [
+      "First-view breakdowns use live Shopify orders when the read succeeds and covers the requested cutoff on the alert day or the preceding day within three hours after midnight, falling back to the six-hour warehouse order view; each result states buyer_source. Midnight-ending live breakdowns omit orders created in the final second of the day. Warehouse buyers can be incomplete for the last six hours; missing buyers are not zero sales.",
+      "First-view breakdowns require a single Pacific day; cross-midnight measurement/outage windows cannot use that tool unchanged.",
+      "The packet is the delivered initial alert; later recovery or attachments are not represented.",
+      "Slack marketing context requires bot membership in cro-test. Vercel and GitLab remain not_recorded; production monitor rows come from live check history; offline cases use reconstructed monitor history or a production run_log export. Meta Ads, Klaviyo and GTM are not connected."
+    ]
+  },
+  "live/cvr/thread_update": {
+    "detector": "cvr",
+    "action": "thread_update",
+    "severity": "P2",
+    "time": "2026-09-29T13:05:00-07:00",
+    "incident_id": "strict-007",
+    "mode": "strict",
+    "alert_text": "📉 *Conversion rate update* · 10 of 500 bought (2%) vs 5% usual · 1 h in",
+    "values": {
+      "state": "alert",
+      "direction": "low",
+      "cohort": 500,
+      "converted": 10,
+      "p0": 0.05,
+      "visitors": 50,
+      "expected": 200,
+      "ratio": 0.25,
+      "cart_people_60m": 25,
+      "orders_60m": 0,
+      "capture": 0.5,
+      "orders_3h": 20,
+      "matched_orders_3h": 10,
+      "reasons": [
+        "capture_below_floor"
+      ]
+    },
+    "context": {},
+    "windows": {
+      "default": {
+        "start": "2026-09-29T10:00:00-07:00",
+        "end": "2026-09-29T13:00:00-07:00"
+      }
+    },
+    "limitations": [
+      "First-view breakdowns use live Shopify orders when the read succeeds and covers the requested cutoff on the alert day or the preceding day within three hours after midnight, falling back to the six-hour warehouse order view; each result states buyer_source. Midnight-ending live breakdowns omit orders created in the final second of the day. Warehouse buyers can be incomplete for the last six hours; missing buyers are not zero sales.",
+      "First-view breakdowns require a single Pacific day; cross-midnight measurement/outage windows cannot use that tool unchanged.",
+      "The packet is the delivered initial alert; later recovery or attachments are not represented.",
+      "Slack marketing context requires bot membership in cro-test. Vercel and GitLab remain not_recorded; production monitor rows come from live check history; offline cases use reconstructed monitor history or a production run_log export. Meta Ads, Klaviyo and GTM are not connected."
+    ]
+  },
+  "live/cvr/attach": {
+    "detector": "cvr",
+    "action": "attach",
+    "severity": "P2",
+    "time": "2026-09-29T13:05:00-07:00",
+    "incident_id": "strict-007",
+    "mode": "strict",
+    "alert_text": "🚨 ACTION NEEDED: Conversion rate LOW · Eye Gel\n*Conversion rate dropped to 2% vs 5% usual (10am–1pm PT).*\n10 of 500 visitors bought · sales tracking not available · 1 h after the first alert\n<!here> · Media buyer / funnel owner: check campaign delivery, placements and landing-page links · <https://us.posthog.com/project/00000|Dashboard>",
+    "values": {
+      "state": "alert",
+      "direction": "low",
+      "cohort": 500,
+      "converted": 10,
+      "p0": 0.05,
+      "visitors": 50,
+      "expected": 200,
+      "ratio": 0.25,
+      "cart_people_60m": 25,
+      "orders_60m": 0,
+      "capture": 0.5,
+      "orders_3h": 20,
+      "matched_orders_3h": 10,
+      "reasons": [
+        "capture_below_floor"
+      ]
+    },
+    "context": {},
+    "windows": {
+      "default": {
+        "start": "2026-09-29T10:00:00-07:00",
+        "end": "2026-09-29T13:00:00-07:00"
+      }
+    },
+    "limitations": [
+      "First-view breakdowns use live Shopify orders when the read succeeds and covers the requested cutoff on the alert day or the preceding day within three hours after midnight, falling back to the six-hour warehouse order view; each result states buyer_source. Midnight-ending live breakdowns omit orders created in the final second of the day. Warehouse buyers can be incomplete for the last six hours; missing buyers are not zero sales.",
+      "First-view breakdowns require a single Pacific day; cross-midnight measurement/outage windows cannot use that tool unchanged.",
+      "The packet is the delivered initial alert; later recovery or attachments are not represented.",
+      "Slack marketing context requires bot membership in cro-test. Vercel and GitLab remain not_recorded; production monitor rows come from live check history; offline cases use reconstructed monitor history or a production run_log export. Meta Ads, Klaviyo and GTM are not connected."
+    ]
+  },
+  "live/cvr/escalation": {
+    "detector": "cvr",
+    "action": "escalation",
+    "severity": "P2",
+    "time": "2026-09-29T13:05:00-07:00",
+    "incident_id": "strict-007",
+    "mode": "strict",
+    "alert_text": "🚨 *Conversion rate escalated* · 10 of 500 bought (2%) vs 5% usual · 1 h in",
+    "values": {
+      "state": "alert",
+      "direction": "low",
+      "cohort": 500,
+      "converted": 10,
+      "p0": 0.05,
+      "visitors": 50,
+      "expected": 200,
+      "ratio": 0.25,
+      "cart_people_60m": 25,
+      "orders_60m": 0,
+      "capture": 0.5,
+      "orders_3h": 20,
+      "matched_orders_3h": 10,
+      "reasons": [
+        "capture_below_floor"
+      ]
+    },
+    "context": {},
+    "windows": {
+      "default": {
+        "start": "2026-09-29T10:00:00-07:00",
+        "end": "2026-09-29T13:00:00-07:00"
+      }
+    },
+    "limitations": [
+      "First-view breakdowns use live Shopify orders when the read succeeds and covers the requested cutoff on the alert day or the preceding day within three hours after midnight, falling back to the six-hour warehouse order view; each result states buyer_source. Midnight-ending live breakdowns omit orders created in the final second of the day. Warehouse buyers can be incomplete for the last six hours; missing buyers are not zero sales.",
+      "First-view breakdowns require a single Pacific day; cross-midnight measurement/outage windows cannot use that tool unchanged.",
+      "The packet is the delivered initial alert; later recovery or attachments are not represented.",
+      "Slack marketing context requires bot membership in cro-test. Vercel and GitLab remain not_recorded; production monitor rows come from live check history; offline cases use reconstructed monitor history or a production run_log export. Meta Ads, Klaviyo and GTM are not connected."
+    ]
+  },
+  "live/cvr/recovery": {
+    "detector": "cvr",
+    "action": "recovery",
+    "severity": "P2",
+    "time": "2026-09-29T13:05:00-07:00",
+    "incident_id": "strict-007",
+    "mode": "strict",
+    "alert_text": "✅ *Conversion rate resolved* · back to normal for 6 h · 1 h",
+    "values": {
+      "state": "alert",
+      "direction": "low",
+      "cohort": 500,
+      "converted": 10,
+      "p0": 0.05,
+      "visitors": 50,
+      "expected": 200,
+      "ratio": 0.25,
+      "cart_people_60m": 25,
+      "orders_60m": 0,
+      "capture": 0.5,
+      "orders_3h": 20,
+      "matched_orders_3h": 10,
+      "reasons": [
+        "capture_below_floor"
+      ]
+    },
+    "context": {},
+    "windows": {
+      "default": {
+        "start": "2026-09-29T10:00:00-07:00",
+        "end": "2026-09-29T13:00:00-07:00"
+      }
+    },
+    "limitations": [
+      "First-view breakdowns use live Shopify orders when the read succeeds and covers the requested cutoff on the alert day or the preceding day within three hours after midnight, falling back to the six-hour warehouse order view; each result states buyer_source. Midnight-ending live breakdowns omit orders created in the final second of the day. Warehouse buyers can be incomplete for the last six hours; missing buyers are not zero sales.",
+      "First-view breakdowns require a single Pacific day; cross-midnight measurement/outage windows cannot use that tool unchanged.",
+      "The packet is the delivered initial alert; later recovery or attachments are not represented.",
+      "Slack marketing context requires bot membership in cro-test. Vercel and GitLab remain not_recorded; production monitor rows come from live check history; offline cases use reconstructed monitor history or a production run_log export. Meta Ads, Klaviyo and GTM are not connected."
+    ]
+  },
+  "live/traffic/initial": {
+    "detector": "traffic",
+    "action": "initial",
+    "severity": "P2",
+    "time": "2026-09-29T13:05:00-07:00",
+    "incident_id": "strict-007",
+    "mode": "strict",
+    "alert_text": "📉 *Traffic down · Eye Gel* · 50 visitors vs 200 usual (0.25×) · 12pm–1pm PT\nCheck ad delivery and landing-page links · <https://us.posthog.com/project/00000|Dashboard>",
+    "values": {
+      "state": "alert",
+      "direction": "collapse",
+      "cohort": 500,
+      "converted": 10,
+      "p0": 0.05,
+      "visitors": 50,
+      "expected": 200,
+      "ratio": 0.25,
+      "cart_people_60m": 25,
+      "orders_60m": 0,
+      "capture": 0.5,
+      "orders_3h": 20,
+      "matched_orders_3h": 10,
+      "reasons": [
+        "capture_below_floor"
+      ]
+    },
+    "context": {},
+    "windows": {
+      "default": {
+        "start": "2026-09-29T12:00:00-07:00",
+        "end": "2026-09-29T13:00:00-07:00"
+      },
+      "previous": {
+        "start": "2026-09-29T11:00:00-07:00",
+        "end": "2026-09-29T12:00:00-07:00"
+      }
+    },
+    "limitations": [
+      "First-view breakdowns use live Shopify orders when the read succeeds and covers the requested cutoff on the alert day or the preceding day within three hours after midnight, falling back to the six-hour warehouse order view; each result states buyer_source. Midnight-ending live breakdowns omit orders created in the final second of the day. Warehouse buyers can be incomplete for the last six hours; missing buyers are not zero sales.",
+      "First-view breakdowns require a single Pacific day; cross-midnight measurement/outage windows cannot use that tool unchanged.",
+      "The packet is the delivered initial alert; later recovery or attachments are not represented.",
+      "Slack marketing context requires bot membership in cro-test. Vercel and GitLab remain not_recorded; production monitor rows come from live check history; offline cases use reconstructed monitor history or a production run_log export. Meta Ads, Klaviyo and GTM are not connected."
+    ]
+  },
+  "live/traffic/thread_update": {
+    "detector": "traffic",
+    "action": "thread_update",
+    "severity": "P2",
+    "time": "2026-09-29T13:05:00-07:00",
+    "incident_id": "strict-007",
+    "mode": "strict",
+    "alert_text": "📊 *Traffic update* · 50 visitors vs 200 usual (0.25×) · 1 h in",
+    "values": {
+      "state": "alert",
+      "direction": "collapse",
+      "cohort": 500,
+      "converted": 10,
+      "p0": 0.05,
+      "visitors": 50,
+      "expected": 200,
+      "ratio": 0.25,
+      "cart_people_60m": 25,
+      "orders_60m": 0,
+      "capture": 0.5,
+      "orders_3h": 20,
+      "matched_orders_3h": 10,
+      "reasons": [
+        "capture_below_floor"
+      ]
+    },
+    "context": {},
+    "windows": {
+      "default": {
+        "start": "2026-09-29T12:00:00-07:00",
+        "end": "2026-09-29T13:00:00-07:00"
+      },
+      "previous": {
+        "start": "2026-09-29T11:00:00-07:00",
+        "end": "2026-09-29T12:00:00-07:00"
+      }
+    },
+    "limitations": [
+      "First-view breakdowns use live Shopify orders when the read succeeds and covers the requested cutoff on the alert day or the preceding day within three hours after midnight, falling back to the six-hour warehouse order view; each result states buyer_source. Midnight-ending live breakdowns omit orders created in the final second of the day. Warehouse buyers can be incomplete for the last six hours; missing buyers are not zero sales.",
+      "First-view breakdowns require a single Pacific day; cross-midnight measurement/outage windows cannot use that tool unchanged.",
+      "The packet is the delivered initial alert; later recovery or attachments are not represented.",
+      "Slack marketing context requires bot membership in cro-test. Vercel and GitLab remain not_recorded; production monitor rows come from live check history; offline cases use reconstructed monitor history or a production run_log export. Meta Ads, Klaviyo and GTM are not connected."
+    ]
+  },
+  "live/traffic/attach": {
+    "detector": "traffic",
+    "action": "attach",
+    "severity": "P2",
+    "time": "2026-09-29T13:05:00-07:00",
+    "incident_id": "strict-007",
+    "mode": "strict",
+    "alert_text": "📉 *Traffic down* · 50 visitors vs 200 usual (0.25×) · 1 h in",
+    "values": {
+      "state": "alert",
+      "direction": "collapse",
+      "cohort": 500,
+      "converted": 10,
+      "p0": 0.05,
+      "visitors": 50,
+      "expected": 200,
+      "ratio": 0.25,
+      "cart_people_60m": 25,
+      "orders_60m": 0,
+      "capture": 0.5,
+      "orders_3h": 20,
+      "matched_orders_3h": 10,
+      "reasons": [
+        "capture_below_floor"
+      ]
+    },
+    "context": {},
+    "windows": {
+      "default": {
+        "start": "2026-09-29T12:00:00-07:00",
+        "end": "2026-09-29T13:00:00-07:00"
+      },
+      "previous": {
+        "start": "2026-09-29T11:00:00-07:00",
+        "end": "2026-09-29T12:00:00-07:00"
+      }
+    },
+    "limitations": [
+      "First-view breakdowns use live Shopify orders when the read succeeds and covers the requested cutoff on the alert day or the preceding day within three hours after midnight, falling back to the six-hour warehouse order view; each result states buyer_source. Midnight-ending live breakdowns omit orders created in the final second of the day. Warehouse buyers can be incomplete for the last six hours; missing buyers are not zero sales.",
+      "First-view breakdowns require a single Pacific day; cross-midnight measurement/outage windows cannot use that tool unchanged.",
+      "The packet is the delivered initial alert; later recovery or attachments are not represented.",
+      "Slack marketing context requires bot membership in cro-test. Vercel and GitLab remain not_recorded; production monitor rows come from live check history; offline cases use reconstructed monitor history or a production run_log export. Meta Ads, Klaviyo and GTM are not connected."
+    ]
+  },
+  "live/traffic/escalation": {
+    "detector": "traffic",
+    "action": "escalation",
+    "severity": "P2",
+    "time": "2026-09-29T13:05:00-07:00",
+    "incident_id": "strict-007",
+    "mode": "strict",
+    "alert_text": "🚨 *Traffic escalated* · 50 visitors vs 200 usual (0.25×) · 1 h in",
+    "values": {
+      "state": "alert",
+      "direction": "collapse",
+      "cohort": 500,
+      "converted": 10,
+      "p0": 0.05,
+      "visitors": 50,
+      "expected": 200,
+      "ratio": 0.25,
+      "cart_people_60m": 25,
+      "orders_60m": 0,
+      "capture": 0.5,
+      "orders_3h": 20,
+      "matched_orders_3h": 10,
+      "reasons": [
+        "capture_below_floor"
+      ]
+    },
+    "context": {},
+    "windows": {
+      "default": {
+        "start": "2026-09-29T12:00:00-07:00",
+        "end": "2026-09-29T13:00:00-07:00"
+      },
+      "previous": {
+        "start": "2026-09-29T11:00:00-07:00",
+        "end": "2026-09-29T12:00:00-07:00"
+      }
+    },
+    "limitations": [
+      "First-view breakdowns use live Shopify orders when the read succeeds and covers the requested cutoff on the alert day or the preceding day within three hours after midnight, falling back to the six-hour warehouse order view; each result states buyer_source. Midnight-ending live breakdowns omit orders created in the final second of the day. Warehouse buyers can be incomplete for the last six hours; missing buyers are not zero sales.",
+      "First-view breakdowns require a single Pacific day; cross-midnight measurement/outage windows cannot use that tool unchanged.",
+      "The packet is the delivered initial alert; later recovery or attachments are not represented.",
+      "Slack marketing context requires bot membership in cro-test. Vercel and GitLab remain not_recorded; production monitor rows come from live check history; offline cases use reconstructed monitor history or a production run_log export. Meta Ads, Klaviyo and GTM are not connected."
+    ]
+  },
+  "live/traffic/recovery": {
+    "detector": "traffic",
+    "action": "recovery",
+    "severity": "P2",
+    "time": "2026-09-29T13:05:00-07:00",
+    "incident_id": "strict-007",
+    "mode": "strict",
+    "alert_text": "✅ *Traffic resolved* · back to normal for 6 h · 1 h",
+    "values": {
+      "state": "alert",
+      "direction": "collapse",
+      "cohort": 500,
+      "converted": 10,
+      "p0": 0.05,
+      "visitors": 50,
+      "expected": 200,
+      "ratio": 0.25,
+      "cart_people_60m": 25,
+      "orders_60m": 0,
+      "capture": 0.5,
+      "orders_3h": 20,
+      "matched_orders_3h": 10,
+      "reasons": [
+        "capture_below_floor"
+      ]
+    },
+    "context": {},
+    "windows": {
+      "default": {
+        "start": "2026-09-29T12:00:00-07:00",
+        "end": "2026-09-29T13:00:00-07:00"
+      },
+      "previous": {
+        "start": "2026-09-29T11:00:00-07:00",
+        "end": "2026-09-29T12:00:00-07:00"
+      }
+    },
+    "limitations": [
+      "First-view breakdowns use live Shopify orders when the read succeeds and covers the requested cutoff on the alert day or the preceding day within three hours after midnight, falling back to the six-hour warehouse order view; each result states buyer_source. Midnight-ending live breakdowns omit orders created in the final second of the day. Warehouse buyers can be incomplete for the last six hours; missing buyers are not zero sales.",
+      "First-view breakdowns require a single Pacific day; cross-midnight measurement/outage windows cannot use that tool unchanged.",
+      "The packet is the delivered initial alert; later recovery or attachments are not represented.",
+      "Slack marketing context requires bot membership in cro-test. Vercel and GitLab remain not_recorded; production monitor rows come from live check history; offline cases use reconstructed monitor history or a production run_log export. Meta Ads, Klaviyo and GTM are not connected."
+    ]
+  },
+  "live/order_outage/initial": {
+    "detector": "order_outage",
+    "action": "initial",
+    "severity": "P2",
+    "time": "2026-09-29T13:05:00-07:00",
+    "incident_id": "strict-007",
+    "mode": "strict",
+    "alert_text": "🚨 ACTION NEEDED: Possible checkout issue · Eye Gel\n*No Eye Gel orders in the last hour, but 25 visitors added to cart.*\nOrder report not up to date, so we can't confirm orders stopped · Cart activity alone doesn't prove checkout is down.\n<!here> · [redacted] is checking checkout and order reporting · <https://us.posthog.com/project/00000|Dashboard>",
+    "values": {
+      "state": "alert",
+      "direction": "low",
+      "cohort": 500,
+      "converted": 10,
+      "p0": 0.05,
+      "visitors": 50,
+      "expected": 200,
+      "ratio": 0.25,
+      "cart_people_60m": 25,
+      "orders_60m": 0,
+      "capture": 0.5,
+      "orders_3h": 20,
+      "matched_orders_3h": 10,
+      "reasons": [
+        "capture_below_floor"
+      ]
+    },
+    "context": {},
+    "windows": {
+      "default": {
+        "start": "2026-09-29T12:05:00-07:00",
+        "end": "2026-09-29T13:05:00-07:00"
+      }
+    },
+    "limitations": [
+      "First-view breakdowns use live Shopify orders when the read succeeds and covers the requested cutoff on the alert day or the preceding day within three hours after midnight, falling back to the six-hour warehouse order view; each result states buyer_source. Midnight-ending live breakdowns omit orders created in the final second of the day. Warehouse buyers can be incomplete for the last six hours; missing buyers are not zero sales.",
+      "First-view breakdowns require a single Pacific day; cross-midnight measurement/outage windows cannot use that tool unchanged.",
+      "The packet is the delivered initial alert; later recovery or attachments are not represented.",
+      "Slack marketing context requires bot membership in cro-test. Vercel and GitLab remain not_recorded; production monitor rows come from live check history; offline cases use reconstructed monitor history or a production run_log export. Meta Ads, Klaviyo and GTM are not connected."
+    ]
+  },
+  "live/order_outage/thread_update": {
+    "detector": "order_outage",
+    "action": "thread_update",
+    "severity": "P2",
+    "time": "2026-09-29T13:05:00-07:00",
+    "incident_id": "strict-007",
+    "mode": "strict",
+    "alert_text": "🛒 *Possible checkout issue update* · 25 added to cart, 0 Eye Gel orders in the last hour · 1 h in",
+    "values": {
+      "state": "alert",
+      "direction": "low",
+      "cohort": 500,
+      "converted": 10,
+      "p0": 0.05,
+      "visitors": 50,
+      "expected": 200,
+      "ratio": 0.25,
+      "cart_people_60m": 25,
+      "orders_60m": 0,
+      "capture": 0.5,
+      "orders_3h": 20,
+      "matched_orders_3h": 10,
+      "reasons": [
+        "capture_below_floor"
+      ]
+    },
+    "context": {},
+    "windows": {
+      "default": {
+        "start": "2026-09-29T12:05:00-07:00",
+        "end": "2026-09-29T13:05:00-07:00"
+      }
+    },
+    "limitations": [
+      "First-view breakdowns use live Shopify orders when the read succeeds and covers the requested cutoff on the alert day or the preceding day within three hours after midnight, falling back to the six-hour warehouse order view; each result states buyer_source. Midnight-ending live breakdowns omit orders created in the final second of the day. Warehouse buyers can be incomplete for the last six hours; missing buyers are not zero sales.",
+      "First-view breakdowns require a single Pacific day; cross-midnight measurement/outage windows cannot use that tool unchanged.",
+      "The packet is the delivered initial alert; later recovery or attachments are not represented.",
+      "Slack marketing context requires bot membership in cro-test. Vercel and GitLab remain not_recorded; production monitor rows come from live check history; offline cases use reconstructed monitor history or a production run_log export. Meta Ads, Klaviyo and GTM are not connected."
+    ]
+  },
+  "live/order_outage/attach": {
+    "detector": "order_outage",
+    "action": "attach",
+    "severity": "P2",
+    "time": "2026-09-29T13:05:00-07:00",
+    "incident_id": "strict-007",
+    "mode": "strict",
+    "alert_text": "🛒 *Possible checkout issue update* · 25 added to cart, 0 Eye Gel orders in the last hour · 1 h in",
+    "values": {
+      "state": "alert",
+      "direction": "low",
+      "cohort": 500,
+      "converted": 10,
+      "p0": 0.05,
+      "visitors": 50,
+      "expected": 200,
+      "ratio": 0.25,
+      "cart_people_60m": 25,
+      "orders_60m": 0,
+      "capture": 0.5,
+      "orders_3h": 20,
+      "matched_orders_3h": 10,
+      "reasons": [
+        "capture_below_floor"
+      ]
+    },
+    "context": {},
+    "windows": {
+      "default": {
+        "start": "2026-09-29T12:05:00-07:00",
+        "end": "2026-09-29T13:05:00-07:00"
+      }
+    },
+    "limitations": [
+      "First-view breakdowns use live Shopify orders when the read succeeds and covers the requested cutoff on the alert day or the preceding day within three hours after midnight, falling back to the six-hour warehouse order view; each result states buyer_source. Midnight-ending live breakdowns omit orders created in the final second of the day. Warehouse buyers can be incomplete for the last six hours; missing buyers are not zero sales.",
+      "First-view breakdowns require a single Pacific day; cross-midnight measurement/outage windows cannot use that tool unchanged.",
+      "The packet is the delivered initial alert; later recovery or attachments are not represented.",
+      "Slack marketing context requires bot membership in cro-test. Vercel and GitLab remain not_recorded; production monitor rows come from live check history; offline cases use reconstructed monitor history or a production run_log export. Meta Ads, Klaviyo and GTM are not connected."
+    ]
+  },
+  "live/order_outage/escalation": {
+    "detector": "order_outage",
+    "action": "escalation",
+    "severity": "P2",
+    "time": "2026-09-29T13:05:00-07:00",
+    "incident_id": "strict-007",
+    "mode": "strict",
+    "alert_text": "🚨 *Possible checkout issue escalated* · 25 added to cart, 0 Eye Gel orders in the last hour · 1 h in",
+    "values": {
+      "state": "alert",
+      "direction": "low",
+      "cohort": 500,
+      "converted": 10,
+      "p0": 0.05,
+      "visitors": 50,
+      "expected": 200,
+      "ratio": 0.25,
+      "cart_people_60m": 25,
+      "orders_60m": 0,
+      "capture": 0.5,
+      "orders_3h": 20,
+      "matched_orders_3h": 10,
+      "reasons": [
+        "capture_below_floor"
+      ]
+    },
+    "context": {},
+    "windows": {
+      "default": {
+        "start": "2026-09-29T12:05:00-07:00",
+        "end": "2026-09-29T13:05:00-07:00"
+      }
+    },
+    "limitations": [
+      "First-view breakdowns use live Shopify orders when the read succeeds and covers the requested cutoff on the alert day or the preceding day within three hours after midnight, falling back to the six-hour warehouse order view; each result states buyer_source. Midnight-ending live breakdowns omit orders created in the final second of the day. Warehouse buyers can be incomplete for the last six hours; missing buyers are not zero sales.",
+      "First-view breakdowns require a single Pacific day; cross-midnight measurement/outage windows cannot use that tool unchanged.",
+      "The packet is the delivered initial alert; later recovery or attachments are not represented.",
+      "Slack marketing context requires bot membership in cro-test. Vercel and GitLab remain not_recorded; production monitor rows come from live check history; offline cases use reconstructed monitor history or a production run_log export. Meta Ads, Klaviyo and GTM are not connected."
+    ]
+  },
+  "live/order_outage/recovery": {
+    "detector": "order_outage",
+    "action": "recovery",
+    "severity": "P2",
+    "time": "2026-09-29T13:05:00-07:00",
+    "incident_id": "strict-007",
+    "mode": "strict",
+    "alert_text": "✅ *Possible checkout issue resolved* · Eye Gel orders are coming through again · 1 h",
+    "values": {
+      "state": "alert",
+      "direction": "low",
+      "cohort": 500,
+      "converted": 10,
+      "p0": 0.05,
+      "visitors": 50,
+      "expected": 200,
+      "ratio": 0.25,
+      "cart_people_60m": 25,
+      "orders_60m": 0,
+      "capture": 0.5,
+      "orders_3h": 20,
+      "matched_orders_3h": 10,
+      "reasons": [
+        "capture_below_floor"
+      ]
+    },
+    "context": {},
+    "windows": {
+      "default": {
+        "start": "2026-09-29T12:05:00-07:00",
+        "end": "2026-09-29T13:05:00-07:00"
+      }
+    },
+    "limitations": [
+      "First-view breakdowns use live Shopify orders when the read succeeds and covers the requested cutoff on the alert day or the preceding day within three hours after midnight, falling back to the six-hour warehouse order view; each result states buyer_source. Midnight-ending live breakdowns omit orders created in the final second of the day. Warehouse buyers can be incomplete for the last six hours; missing buyers are not zero sales.",
+      "First-view breakdowns require a single Pacific day; cross-midnight measurement/outage windows cannot use that tool unchanged.",
+      "The packet is the delivered initial alert; later recovery or attachments are not represented.",
+      "Slack marketing context requires bot membership in cro-test. Vercel and GitLab remain not_recorded; production monitor rows come from live check history; offline cases use reconstructed monitor history or a production run_log export. Meta Ads, Klaviyo and GTM are not connected."
+    ]
+  },
+  "live/measurement/initial": {
+    "detector": "measurement",
+    "action": "initial",
+    "severity": "P2",
+    "time": "2026-09-29T13:05:00-07:00",
+    "incident_id": "strict-007",
+    "mode": "strict",
+    "alert_text": "🧪 *Low order match rate · Eye Gel* · 10 of 20 orders matched (50%) in the last 3 h\nOrder events are still flowing. Conversion alerts paused. [redacted] is checking · <https://us.posthog.com/project/00000|Dashboard>",
+    "values": {
+      "state": "alert",
+      "direction": "low",
+      "cohort": 500,
+      "converted": 10,
+      "p0": 0.05,
+      "visitors": 50,
+      "expected": 200,
+      "ratio": 0.25,
+      "cart_people_60m": 25,
+      "orders_60m": 0,
+      "capture": 0.5,
+      "orders_3h": 20,
+      "matched_orders_3h": 10,
+      "reasons": [
+        "capture_below_floor"
+      ]
+    },
+    "context": {},
+    "windows": {
+      "default": {
+        "start": "2026-09-29T10:05:00-07:00",
+        "end": "2026-09-29T13:05:00-07:00"
+      },
+      "capture_linkage": {
+        "start": "2026-09-29T10:05:00-07:00",
+        "end": "2026-09-29T13:05:00-07:00"
+      },
+      "pageviews": {
+        "start": "2026-09-29T12:35:00-07:00",
+        "end": "2026-09-29T13:05:00-07:00"
+      },
+      "ingestion": {
+        "start": "2026-09-29T12:50:00-07:00",
+        "end": "2026-09-29T13:05:00-07:00"
+      }
+    },
+    "limitations": [
+      "First-view breakdowns use live Shopify orders when the read succeeds and covers the requested cutoff on the alert day or the preceding day within three hours after midnight, falling back to the six-hour warehouse order view; each result states buyer_source. Midnight-ending live breakdowns omit orders created in the final second of the day. Warehouse buyers can be incomplete for the last six hours; missing buyers are not zero sales.",
+      "First-view breakdowns require a single Pacific day; cross-midnight measurement/outage windows cannot use that tool unchanged.",
+      "The packet is the delivered initial alert; later recovery or attachments are not represented.",
+      "Slack marketing context requires bot membership in cro-test. Vercel and GitLab remain not_recorded; production monitor rows come from live check history; offline cases use reconstructed monitor history or a production run_log export. Meta Ads, Klaviyo and GTM are not connected."
+    ]
+  },
+  "live/measurement/thread_update": {
+    "detector": "measurement",
+    "action": "thread_update",
+    "severity": "P2",
+    "time": "2026-09-29T13:05:00-07:00",
+    "incident_id": "strict-007",
+    "mode": "strict",
+    "alert_text": "🧪 *Order match rate update* · 10 of 20 orders matched (50%) in the last 3 h · improved: reporting updates · 1 h in",
+    "values": {
+      "state": "alert",
+      "direction": "low",
+      "cohort": 500,
+      "converted": 10,
+      "p0": 0.05,
+      "visitors": 50,
+      "expected": 200,
+      "ratio": 0.25,
+      "cart_people_60m": 25,
+      "orders_60m": 0,
+      "capture": 0.5,
+      "orders_3h": 20,
+      "matched_orders_3h": 10,
+      "reasons": [
+        "capture_below_floor"
+      ]
+    },
+    "context": {},
+    "windows": {
+      "default": {
+        "start": "2026-09-29T10:05:00-07:00",
+        "end": "2026-09-29T13:05:00-07:00"
+      },
+      "capture_linkage": {
+        "start": "2026-09-29T10:05:00-07:00",
+        "end": "2026-09-29T13:05:00-07:00"
+      },
+      "pageviews": {
+        "start": "2026-09-29T12:35:00-07:00",
+        "end": "2026-09-29T13:05:00-07:00"
+      },
+      "ingestion": {
+        "start": "2026-09-29T12:50:00-07:00",
+        "end": "2026-09-29T13:05:00-07:00"
+      }
+    },
+    "limitations": [
+      "First-view breakdowns use live Shopify orders when the read succeeds and covers the requested cutoff on the alert day or the preceding day within three hours after midnight, falling back to the six-hour warehouse order view; each result states buyer_source. Midnight-ending live breakdowns omit orders created in the final second of the day. Warehouse buyers can be incomplete for the last six hours; missing buyers are not zero sales.",
+      "First-view breakdowns require a single Pacific day; cross-midnight measurement/outage windows cannot use that tool unchanged.",
+      "The packet is the delivered initial alert; later recovery or attachments are not represented.",
+      "Slack marketing context requires bot membership in cro-test. Vercel and GitLab remain not_recorded; production monitor rows come from live check history; offline cases use reconstructed monitor history or a production run_log export. Meta Ads, Klaviyo and GTM are not connected."
+    ]
+  },
+  "live/measurement/attach": {
+    "detector": "measurement",
+    "action": "attach",
+    "severity": "P2",
+    "time": "2026-09-29T13:05:00-07:00",
+    "incident_id": "strict-007",
+    "mode": "strict",
+    "alert_text": "🧪 *Order match rate update* · 10 of 20 orders matched (50%) in the last 3 h · improved: reporting updates · 1 h in",
+    "values": {
+      "state": "alert",
+      "direction": "low",
+      "cohort": 500,
+      "converted": 10,
+      "p0": 0.05,
+      "visitors": 50,
+      "expected": 200,
+      "ratio": 0.25,
+      "cart_people_60m": 25,
+      "orders_60m": 0,
+      "capture": 0.5,
+      "orders_3h": 20,
+      "matched_orders_3h": 10,
+      "reasons": [
+        "capture_below_floor"
+      ]
+    },
+    "context": {},
+    "windows": {
+      "default": {
+        "start": "2026-09-29T10:05:00-07:00",
+        "end": "2026-09-29T13:05:00-07:00"
+      },
+      "capture_linkage": {
+        "start": "2026-09-29T10:05:00-07:00",
+        "end": "2026-09-29T13:05:00-07:00"
+      },
+      "pageviews": {
+        "start": "2026-09-29T12:35:00-07:00",
+        "end": "2026-09-29T13:05:00-07:00"
+      },
+      "ingestion": {
+        "start": "2026-09-29T12:50:00-07:00",
+        "end": "2026-09-29T13:05:00-07:00"
+      }
+    },
+    "limitations": [
+      "First-view breakdowns use live Shopify orders when the read succeeds and covers the requested cutoff on the alert day or the preceding day within three hours after midnight, falling back to the six-hour warehouse order view; each result states buyer_source. Midnight-ending live breakdowns omit orders created in the final second of the day. Warehouse buyers can be incomplete for the last six hours; missing buyers are not zero sales.",
+      "First-view breakdowns require a single Pacific day; cross-midnight measurement/outage windows cannot use that tool unchanged.",
+      "The packet is the delivered initial alert; later recovery or attachments are not represented.",
+      "Slack marketing context requires bot membership in cro-test. Vercel and GitLab remain not_recorded; production monitor rows come from live check history; offline cases use reconstructed monitor history or a production run_log export. Meta Ads, Klaviyo and GTM are not connected."
+    ]
+  },
+  "live/measurement/escalation": {
+    "detector": "measurement",
+    "action": "escalation",
+    "severity": "P2",
+    "time": "2026-09-29T13:05:00-07:00",
+    "incident_id": "strict-007",
+    "mode": "strict",
+    "alert_text": "🚨 *Order match rate escalated* · 10 of 20 orders matched (50%) in the last 3 h · improved: reporting updates · 1 h in",
+    "values": {
+      "state": "alert",
+      "direction": "low",
+      "cohort": 500,
+      "converted": 10,
+      "p0": 0.05,
+      "visitors": 50,
+      "expected": 200,
+      "ratio": 0.25,
+      "cart_people_60m": 25,
+      "orders_60m": 0,
+      "capture": 0.5,
+      "orders_3h": 20,
+      "matched_orders_3h": 10,
+      "reasons": [
+        "capture_below_floor"
+      ]
+    },
+    "context": {},
+    "windows": {
+      "default": {
+        "start": "2026-09-29T10:05:00-07:00",
+        "end": "2026-09-29T13:05:00-07:00"
+      },
+      "capture_linkage": {
+        "start": "2026-09-29T10:05:00-07:00",
+        "end": "2026-09-29T13:05:00-07:00"
+      },
+      "pageviews": {
+        "start": "2026-09-29T12:35:00-07:00",
+        "end": "2026-09-29T13:05:00-07:00"
+      },
+      "ingestion": {
+        "start": "2026-09-29T12:50:00-07:00",
+        "end": "2026-09-29T13:05:00-07:00"
+      }
+    },
+    "limitations": [
+      "First-view breakdowns use live Shopify orders when the read succeeds and covers the requested cutoff on the alert day or the preceding day within three hours after midnight, falling back to the six-hour warehouse order view; each result states buyer_source. Midnight-ending live breakdowns omit orders created in the final second of the day. Warehouse buyers can be incomplete for the last six hours; missing buyers are not zero sales.",
+      "First-view breakdowns require a single Pacific day; cross-midnight measurement/outage windows cannot use that tool unchanged.",
+      "The packet is the delivered initial alert; later recovery or attachments are not represented.",
+      "Slack marketing context requires bot membership in cro-test. Vercel and GitLab remain not_recorded; production monitor rows come from live check history; offline cases use reconstructed monitor history or a production run_log export. Meta Ads, Klaviyo and GTM are not connected."
+    ]
+  },
+  "live/measurement/recovery": {
+    "detector": "measurement",
+    "action": "recovery",
+    "severity": "P2",
+    "time": "2026-09-29T13:05:00-07:00",
+    "incident_id": "strict-007",
+    "mode": "strict",
+    "alert_text": "✅ *Sales tracking resolved* · sales reporting working again; conversion alerts resumed · 1 h",
+    "values": {
+      "state": "alert",
+      "direction": "low",
+      "cohort": 500,
+      "converted": 10,
+      "p0": 0.05,
+      "visitors": 50,
+      "expected": 200,
+      "ratio": 0.25,
+      "cart_people_60m": 25,
+      "orders_60m": 0,
+      "capture": 0.5,
+      "orders_3h": 20,
+      "matched_orders_3h": 10,
+      "reasons": [
+        "capture_below_floor"
+      ]
+    },
+    "context": {},
+    "windows": {
+      "default": {
+        "start": "2026-09-29T10:05:00-07:00",
+        "end": "2026-09-29T13:05:00-07:00"
+      },
+      "capture_linkage": {
+        "start": "2026-09-29T10:05:00-07:00",
+        "end": "2026-09-29T13:05:00-07:00"
+      },
+      "pageviews": {
+        "start": "2026-09-29T12:35:00-07:00",
+        "end": "2026-09-29T13:05:00-07:00"
+      },
+      "ingestion": {
+        "start": "2026-09-29T12:50:00-07:00",
+        "end": "2026-09-29T13:05:00-07:00"
+      }
+    },
+    "limitations": [
+      "First-view breakdowns use live Shopify orders when the read succeeds and covers the requested cutoff on the alert day or the preceding day within three hours after midnight, falling back to the six-hour warehouse order view; each result states buyer_source. Midnight-ending live breakdowns omit orders created in the final second of the day. Warehouse buyers can be incomplete for the last six hours; missing buyers are not zero sales.",
+      "First-view breakdowns require a single Pacific day; cross-midnight measurement/outage windows cannot use that tool unchanged.",
+      "The packet is the delivered initial alert; later recovery or attachments are not represented.",
+      "Slack marketing context requires bot membership in cro-test. Vercel and GitLab remain not_recorded; production monitor rows come from live check history; offline cases use reconstructed monitor history or a production run_log export. Meta Ads, Klaviyo and GTM are not connected."
+    ]
+  },
+  "live/traffic/previous": {
+    "detector": "traffic",
+    "action": "initial",
+    "severity": "P2",
+    "time": "2026-09-29T13:05:00-07:00",
+    "incident_id": "strict-007",
+    "mode": "strict",
+    "alert_text": "📉 *Traffic down · Eye Gel* · 50 visitors vs 200 usual (0.25×) · 12pm–1pm PT\n2nd low hour in a row · check ad delivery and landing-page links · <https://us.posthog.com/project/00000|Dashboard>",
+    "values": {
+      "state": "alert",
+      "direction": "collapse",
+      "cohort": 500,
+      "converted": 10,
+      "p0": 0.05,
+      "visitors": 50,
+      "expected": 200,
+      "ratio": 0.25,
+      "cart_people_60m": 25,
+      "orders_60m": 0,
+      "capture": 0.5,
+      "orders_3h": 20,
+      "matched_orders_3h": 10,
+      "reasons": [
+        "capture_below_floor"
+      ]
+    },
+    "context": {
+      "traffic_previous": {
+        "time": 1790708700,
+        "visitors": 60,
+        "expected": 200,
+        "direction": "collapse",
+        "ratio": 0.3
+      }
+    },
+    "windows": {
+      "default": {
+        "start": "2026-09-29T12:00:00-07:00",
+        "end": "2026-09-29T13:00:00-07:00"
+      },
+      "previous": {
+        "start": "2026-09-29T11:00:00-07:00",
+        "end": "2026-09-29T12:00:00-07:00"
+      }
+    },
+    "limitations": [
+      "First-view breakdowns use live Shopify orders when the read succeeds and covers the requested cutoff on the alert day or the preceding day within three hours after midnight, falling back to the six-hour warehouse order view; each result states buyer_source. Midnight-ending live breakdowns omit orders created in the final second of the day. Warehouse buyers can be incomplete for the last six hours; missing buyers are not zero sales.",
+      "First-view breakdowns require a single Pacific day; cross-midnight measurement/outage windows cannot use that tool unchanged.",
+      "The packet is the delivered initial alert; later recovery or attachments are not represented.",
+      "Slack marketing context requires bot membership in cro-test. Vercel and GitLab remain not_recorded; production monitor rows come from live check history; offline cases use reconstructed monitor history or a production run_log export. Meta Ads, Klaviyo and GTM are not connected."
+    ]
+  },
+  "live/traffic/previous-null-time": {
+    "detector": "traffic",
+    "action": "initial",
+    "severity": "P2",
+    "time": "2026-09-29T13:05:00-07:00",
+    "incident_id": "strict-007",
+    "mode": "strict",
+    "alert_text": "📉 *Traffic down · Eye Gel* · 50 visitors vs 200 usual (0.25×) · 12pm–1pm PT\nCheck ad delivery and landing-page links · <https://us.posthog.com/project/00000|Dashboard>",
+    "values": {
+      "state": "alert",
+      "direction": "collapse",
+      "cohort": 500,
+      "converted": 10,
+      "p0": 0.05,
+      "visitors": 50,
+      "expected": 200,
+      "ratio": 0.25,
+      "cart_people_60m": 25,
+      "orders_60m": 0,
+      "capture": 0.5,
+      "orders_3h": 20,
+      "matched_orders_3h": 10,
+      "reasons": [
+        "capture_below_floor"
+      ]
+    },
+    "context": {
+      "traffic_previous": {
+        "time": null
+      }
+    },
+    "windows": {
+      "default": {
+        "start": "2026-09-29T12:00:00-07:00",
+        "end": "2026-09-29T13:00:00-07:00"
+      },
+      "previous": {
+        "start": "2026-09-29T11:00:00-07:00",
+        "end": "2026-09-29T12:00:00-07:00"
+      }
+    },
+    "limitations": [
+      "First-view breakdowns use live Shopify orders when the read succeeds and covers the requested cutoff on the alert day or the preceding day within three hours after midnight, falling back to the six-hour warehouse order view; each result states buyer_source. Midnight-ending live breakdowns omit orders created in the final second of the day. Warehouse buyers can be incomplete for the last six hours; missing buyers are not zero sales.",
+      "First-view breakdowns require a single Pacific day; cross-midnight measurement/outage windows cannot use that tool unchanged.",
+      "The packet is the delivered initial alert; later recovery or attachments are not represented.",
+      "Slack marketing context requires bot membership in cro-test. Vercel and GitLab remain not_recorded; production monitor rows come from live check history; offline cases use reconstructed monitor history or a production run_log export. Meta Ads, Klaviyo and GTM are not connected."
+    ]
+  },
+  "live/measurement/source_unavailable": {
+    "detector": "measurement",
+    "action": "initial",
+    "severity": "P2",
+    "time": "2026-09-29T13:05:00-07:00",
+    "incident_id": "strict-007",
+    "mode": "strict",
+    "alert_text": "🧪 *Sales tracking down · Eye Gel* · latest reporting data missing or incomplete\nNot evidence that sales changed. Conversion alerts paused. [redacted] is checking · <https://us.posthog.com/project/00000|Dashboard>",
+    "values": {
+      "state": "alert",
+      "direction": "low",
+      "cohort": 500,
+      "converted": 10,
+      "p0": 0.05,
+      "visitors": 50,
+      "expected": 200,
+      "ratio": 0.25,
+      "cart_people_60m": 25,
+      "orders_60m": 0,
+      "capture": 0.5,
+      "orders_3h": 20,
+      "matched_orders_3h": 10,
+      "reasons": [
+        "source_unavailable"
+      ]
+    },
+    "context": {
+      "health": {
+        "buyers_3h": 20,
+        "linked_buyers_3h": 10,
+        "pageviews_30m": 10
+      },
+      "measurement": {
+        "state": "held"
+      }
+    },
+    "windows": {
+      "default": {
+        "start": "2026-09-29T10:05:00-07:00",
+        "end": "2026-09-29T13:05:00-07:00"
+      },
+      "capture_linkage": {
+        "start": "2026-09-29T10:05:00-07:00",
+        "end": "2026-09-29T13:05:00-07:00"
+      },
+      "pageviews": {
+        "start": "2026-09-29T12:35:00-07:00",
+        "end": "2026-09-29T13:05:00-07:00"
+      },
+      "ingestion": {
+        "start": "2026-09-29T12:50:00-07:00",
+        "end": "2026-09-29T13:05:00-07:00"
+      }
+    },
+    "limitations": [
+      "First-view breakdowns use live Shopify orders when the read succeeds and covers the requested cutoff on the alert day or the preceding day within three hours after midnight, falling back to the six-hour warehouse order view; each result states buyer_source. Midnight-ending live breakdowns omit orders created in the final second of the day. Warehouse buyers can be incomplete for the last six hours; missing buyers are not zero sales.",
+      "First-view breakdowns require a single Pacific day; cross-midnight measurement/outage windows cannot use that tool unchanged.",
+      "The packet is the delivered initial alert; later recovery or attachments are not represented.",
+      "Slack marketing context requires bot membership in cro-test. Vercel and GitLab remain not_recorded; production monitor rows come from live check history; offline cases use reconstructed monitor history or a production run_log export. Meta Ads, Klaviyo and GTM are not connected."
+    ]
+  },
+  "live/measurement/degraded_linkage": {
+    "detector": "measurement",
+    "action": "initial",
+    "severity": "P2",
+    "time": "2026-09-29T13:05:00-07:00",
+    "incident_id": "strict-007",
+    "mode": "strict",
+    "alert_text": "🧪 *Sales reporting check · Eye Gel* · buyer-to-visit connection rate unavailable for the last 3 h\nNot evidence that sales changed. Conversion alerts paused. [redacted] is checking · <https://us.posthog.com/project/00000|Dashboard>",
+    "values": {
+      "state": "alert",
+      "direction": "low",
+      "cohort": 500,
+      "converted": 10,
+      "p0": 0.05,
+      "visitors": 50,
+      "expected": 200,
+      "ratio": 0.25,
+      "cart_people_60m": 25,
+      "orders_60m": 0,
+      "capture": 0.5,
+      "orders_3h": 20,
+      "matched_orders_3h": 10,
+      "reasons": [
+        "degraded_linkage"
+      ]
+    },
+    "context": {
+      "health": {
+        "buyers_3h": 20,
+        "linked_buyers_3h": 10,
+        "pageviews_30m": 10
+      },
+      "measurement": {
+        "state": "held"
+      }
+    },
+    "windows": {
+      "default": {
+        "start": "2026-09-29T10:05:00-07:00",
+        "end": "2026-09-29T13:05:00-07:00"
+      },
+      "capture_linkage": {
+        "start": "2026-09-29T10:05:00-07:00",
+        "end": "2026-09-29T13:05:00-07:00"
+      },
+      "pageviews": {
+        "start": "2026-09-29T12:35:00-07:00",
+        "end": "2026-09-29T13:05:00-07:00"
+      },
+      "ingestion": {
+        "start": "2026-09-29T12:50:00-07:00",
+        "end": "2026-09-29T13:05:00-07:00"
+      }
+    },
+    "limitations": [
+      "First-view breakdowns use live Shopify orders when the read succeeds and covers the requested cutoff on the alert day or the preceding day within three hours after midnight, falling back to the six-hour warehouse order view; each result states buyer_source. Midnight-ending live breakdowns omit orders created in the final second of the day. Warehouse buyers can be incomplete for the last six hours; missing buyers are not zero sales.",
+      "First-view breakdowns require a single Pacific day; cross-midnight measurement/outage windows cannot use that tool unchanged.",
+      "The packet is the delivered initial alert; later recovery or attachments are not represented.",
+      "Slack marketing context requires bot membership in cro-test. Vercel and GitLab remain not_recorded; production monitor rows come from live check history; offline cases use reconstructed monitor history or a production run_log export. Meta Ads, Klaviyo and GTM are not connected."
+    ]
+  },
+  "live/measurement/pageview_loss_availability_check": {
+    "detector": "measurement",
+    "action": "initial",
+    "severity": "P2",
+    "time": "2026-09-29T13:05:00-07:00",
+    "incident_id": "strict-007",
+    "mode": "strict",
+    "alert_text": "🧪 *Page views low · Eye Gel* · 10 page views in the last 30 min\nCheck the site, ads and tracking; not evidence that sales changed. Conversion alerts paused. [redacted] is checking · <https://us.posthog.com/project/00000|Dashboard>",
+    "values": {
+      "state": "alert",
+      "direction": "low",
+      "cohort": 500,
+      "converted": 10,
+      "p0": 0.05,
+      "visitors": 50,
+      "expected": 200,
+      "ratio": 0.25,
+      "cart_people_60m": 25,
+      "orders_60m": 0,
+      "capture": 0.5,
+      "orders_3h": 20,
+      "matched_orders_3h": 10,
+      "reasons": [
+        "pageview_loss_availability_check"
+      ]
+    },
+    "context": {
+      "health": {
+        "buyers_3h": 20,
+        "linked_buyers_3h": 10,
+        "pageviews_30m": 10
+      },
+      "measurement": {
+        "state": "held"
+      }
+    },
+    "windows": {
+      "default": {
+        "start": "2026-09-29T10:05:00-07:00",
+        "end": "2026-09-29T13:05:00-07:00"
+      },
+      "capture_linkage": {
+        "start": "2026-09-29T10:05:00-07:00",
+        "end": "2026-09-29T13:05:00-07:00"
+      },
+      "pageviews": {
+        "start": "2026-09-29T12:35:00-07:00",
+        "end": "2026-09-29T13:05:00-07:00"
+      },
+      "ingestion": {
+        "start": "2026-09-29T12:50:00-07:00",
+        "end": "2026-09-29T13:05:00-07:00"
+      }
+    },
+    "limitations": [
+      "First-view breakdowns use live Shopify orders when the read succeeds and covers the requested cutoff on the alert day or the preceding day within three hours after midnight, falling back to the six-hour warehouse order view; each result states buyer_source. Midnight-ending live breakdowns omit orders created in the final second of the day. Warehouse buyers can be incomplete for the last six hours; missing buyers are not zero sales.",
+      "First-view breakdowns require a single Pacific day; cross-midnight measurement/outage windows cannot use that tool unchanged.",
+      "The packet is the delivered initial alert; later recovery or attachments are not represented.",
+      "Slack marketing context requires bot membership in cro-test. Vercel and GitLab remain not_recorded; production monitor rows come from live check history; offline cases use reconstructed monitor history or a production run_log export. Meta Ads, Klaviyo and GTM are not connected."
+    ]
+  },
+  "live/cvr/redaction": {
+    "detector": "cvr",
+    "action": "initial",
+    "severity": "P2",
+    "time": "2026-09-29T13:05:00-07:00",
+    "incident_id": "incident [redacted]",
+    "mode": "strict",
+    "alert_text": "🚨 ACTION NEEDED: Conversion rate LOW · Eye Gel\n*Conversion rate dropped to 2% vs 5% usual (10am–1pm PT).*\n10 of 500 visitors bought · sales tracking not available\n<!here> · Media buyer / funnel owner: check campaign delivery, placements and landing-page links · <https://us.posthog.com/project/00000|Dashboard>",
+    "values": {
+      "state": "alert",
+      "direction": "low",
+      "cohort": 500,
+      "converted": 10,
+      "p0": 0.05,
+      "visitors": 50,
+      "expected": 200,
+      "ratio": 0.25,
+      "cart_people_60m": 25,
+      "orders_60m": 0,
+      "capture": 0.5,
+      "orders_3h": 20,
+      "matched_orders_3h": 10,
+      "reasons": [
+        "capture_below_floor"
+      ],
+      "note": "email=[redacted] ip=[redacted] token=[redacted]"
+    },
+    "context": {
+      "health": null,
+      "source": {
+        "note": "[redacted] [redacted] [redacted] token=[redacted] [redacted]",
+        "url": "https://example.test/path",
+        "[redacted]": "second",
+        "nested": [
+          {
+            "detail": "[redacted]"
+          },
+          [
+            "[redacted]"
+          ]
+        ]
+      },
+      "diagnostics": {
+        "note": "authorization=[redacted]"
+      }
+    },
+    "windows": {
+      "default": {
+        "start": "2026-09-29T10:00:00-07:00",
+        "end": "2026-09-29T13:00:00-07:00"
+      }
+    },
+    "limitations": [
+      "First-view breakdowns use live Shopify orders when the read succeeds and covers the requested cutoff on the alert day or the preceding day within three hours after midnight, falling back to the six-hour warehouse order view; each result states buyer_source. Midnight-ending live breakdowns omit orders created in the final second of the day. Warehouse buyers can be incomplete for the last six hours; missing buyers are not zero sales.",
+      "First-view breakdowns require a single Pacific day; cross-midnight measurement/outage windows cannot use that tool unchanged.",
+      "The packet is the delivered initial alert; later recovery or attachments are not represented.",
+      "Slack marketing context requires bot membership in cro-test. Vercel and GitLab remain not_recorded; production monitor rows come from live check history; offline cases use reconstructed monitor history or a production run_log export. Meta Ads, Klaviyo and GTM are not connected."
+    ]
+  },
+  "live/traffic/redaction": {
+    "detector": "traffic",
+    "action": "initial",
+    "severity": "P2",
+    "time": "2026-09-29T13:05:00-07:00",
+    "incident_id": "incident [redacted]",
+    "mode": "strict",
+    "alert_text": "📉 *Traffic down · Eye Gel* · 50 visitors vs 200 usual (0.25×) · 12pm–1pm PT\nCheck ad delivery and landing-page links · <https://us.posthog.com/project/00000|Dashboard>",
+    "values": {
+      "state": "alert",
+      "direction": "collapse",
+      "cohort": 500,
+      "converted": 10,
+      "p0": 0.05,
+      "visitors": 50,
+      "expected": 200,
+      "ratio": 0.25,
+      "cart_people_60m": 25,
+      "orders_60m": 0,
+      "capture": 0.5,
+      "orders_3h": 20,
+      "matched_orders_3h": 10,
+      "reasons": [
+        "capture_below_floor"
+      ],
+      "note": "email=[redacted] ip=[redacted] token=[redacted]"
+    },
+    "context": {
+      "health": null,
+      "source": {
+        "note": "[redacted] [redacted] [redacted] token=[redacted] [redacted]",
+        "url": "https://example.test/path",
+        "[redacted]": "second",
+        "nested": [
+          {
+            "detail": "[redacted]"
+          },
+          [
+            "[redacted]"
+          ]
+        ]
+      },
+      "diagnostics": {
+        "note": "authorization=[redacted]"
+      }
+    },
+    "windows": {
+      "default": {
+        "start": "2026-09-29T12:00:00-07:00",
+        "end": "2026-09-29T13:00:00-07:00"
+      },
+      "previous": {
+        "start": "2026-09-29T11:00:00-07:00",
+        "end": "2026-09-29T12:00:00-07:00"
+      }
+    },
+    "limitations": [
+      "First-view breakdowns use live Shopify orders when the read succeeds and covers the requested cutoff on the alert day or the preceding day within three hours after midnight, falling back to the six-hour warehouse order view; each result states buyer_source. Midnight-ending live breakdowns omit orders created in the final second of the day. Warehouse buyers can be incomplete for the last six hours; missing buyers are not zero sales.",
+      "First-view breakdowns require a single Pacific day; cross-midnight measurement/outage windows cannot use that tool unchanged.",
+      "The packet is the delivered initial alert; later recovery or attachments are not represented.",
+      "Slack marketing context requires bot membership in cro-test. Vercel and GitLab remain not_recorded; production monitor rows come from live check history; offline cases use reconstructed monitor history or a production run_log export. Meta Ads, Klaviyo and GTM are not connected."
+    ]
+  },
+  "live/order_outage/redaction": {
+    "detector": "order_outage",
+    "action": "initial",
+    "severity": "P2",
+    "time": "2026-09-29T13:05:00-07:00",
+    "incident_id": "incident [redacted]",
+    "mode": "strict",
+    "alert_text": "🚨 ACTION NEEDED: Possible checkout issue · Eye Gel\n*No Eye Gel orders in the last hour, but 25 visitors added to cart.*\nOrder report not up to date, so we can't confirm orders stopped · Cart activity alone doesn't prove checkout is down.\n<!here> · [redacted] is checking checkout and order reporting · <https://us.posthog.com/project/00000|Dashboard>",
+    "values": {
+      "state": "alert",
+      "direction": "low",
+      "cohort": 500,
+      "converted": 10,
+      "p0": 0.05,
+      "visitors": 50,
+      "expected": 200,
+      "ratio": 0.25,
+      "cart_people_60m": 25,
+      "orders_60m": 0,
+      "capture": 0.5,
+      "orders_3h": 20,
+      "matched_orders_3h": 10,
+      "reasons": [
+        "capture_below_floor"
+      ],
+      "note": "email=[redacted] ip=[redacted] token=[redacted]"
+    },
+    "context": {
+      "health": null,
+      "source": {
+        "note": "[redacted] [redacted] [redacted] token=[redacted] [redacted]",
+        "url": "https://example.test/path",
+        "[redacted]": "second",
+        "nested": [
+          {
+            "detail": "[redacted]"
+          },
+          [
+            "[redacted]"
+          ]
+        ]
+      },
+      "diagnostics": {
+        "note": "authorization=[redacted]"
+      }
+    },
+    "windows": {
+      "default": {
+        "start": "2026-09-29T12:05:00-07:00",
+        "end": "2026-09-29T13:05:00-07:00"
+      }
+    },
+    "limitations": [
+      "First-view breakdowns use live Shopify orders when the read succeeds and covers the requested cutoff on the alert day or the preceding day within three hours after midnight, falling back to the six-hour warehouse order view; each result states buyer_source. Midnight-ending live breakdowns omit orders created in the final second of the day. Warehouse buyers can be incomplete for the last six hours; missing buyers are not zero sales.",
+      "First-view breakdowns require a single Pacific day; cross-midnight measurement/outage windows cannot use that tool unchanged.",
+      "The packet is the delivered initial alert; later recovery or attachments are not represented.",
+      "Slack marketing context requires bot membership in cro-test. Vercel and GitLab remain not_recorded; production monitor rows come from live check history; offline cases use reconstructed monitor history or a production run_log export. Meta Ads, Klaviyo and GTM are not connected."
+    ]
+  },
+  "live/measurement/redaction": {
+    "detector": "measurement",
+    "action": "initial",
+    "severity": "P2",
+    "time": "2026-09-29T13:05:00-07:00",
+    "incident_id": "incident [redacted]",
+    "mode": "strict",
+    "alert_text": "🧪 *Low order match rate · Eye Gel* · 10 of 20 orders matched (50%) in the last 3 h\nOrder events are still flowing. Conversion alerts paused. [redacted] is checking · <https://us.posthog.com/project/00000|Dashboard>",
+    "values": {
+      "state": "alert",
+      "direction": "low",
+      "cohort": 500,
+      "converted": 10,
+      "p0": 0.05,
+      "visitors": 50,
+      "expected": 200,
+      "ratio": 0.25,
+      "cart_people_60m": 25,
+      "orders_60m": 0,
+      "capture": 0.5,
+      "orders_3h": 20,
+      "matched_orders_3h": 10,
+      "reasons": [
+        "capture_below_floor"
+      ],
+      "note": "email=[redacted] ip=[redacted] token=[redacted]"
+    },
+    "context": {
+      "health": null,
+      "source": {
+        "note": "[redacted] [redacted] [redacted] token=[redacted] [redacted]",
+        "url": "https://example.test/path",
+        "[redacted]": "second",
+        "nested": [
+          {
+            "detail": "[redacted]"
+          },
+          [
+            "[redacted]"
+          ]
+        ]
+      },
+      "diagnostics": {
+        "note": "authorization=[redacted]"
+      }
+    },
+    "windows": {
+      "default": {
+        "start": "2026-09-29T10:05:00-07:00",
+        "end": "2026-09-29T13:05:00-07:00"
+      },
+      "capture_linkage": {
+        "start": "2026-09-29T10:05:00-07:00",
+        "end": "2026-09-29T13:05:00-07:00"
+      },
+      "pageviews": {
+        "start": "2026-09-29T12:35:00-07:00",
+        "end": "2026-09-29T13:05:00-07:00"
+      },
+      "ingestion": {
+        "start": "2026-09-29T12:50:00-07:00",
+        "end": "2026-09-29T13:05:00-07:00"
+      }
+    },
+    "limitations": [
+      "First-view breakdowns use live Shopify orders when the read succeeds and covers the requested cutoff on the alert day or the preceding day within three hours after midnight, falling back to the six-hour warehouse order view; each result states buyer_source. Midnight-ending live breakdowns omit orders created in the final second of the day. Warehouse buyers can be incomplete for the last six hours; missing buyers are not zero sales.",
+      "First-view breakdowns require a single Pacific day; cross-midnight measurement/outage windows cannot use that tool unchanged.",
+      "The packet is the delivered initial alert; later recovery or attachments are not represented.",
+      "Slack marketing context requires bot membership in cro-test. Vercel and GitLab remain not_recorded; production monitor rows come from live check history; offline cases use reconstructed monitor history or a production run_log export. Meta Ads, Klaviyo and GTM are not connected."
+    ]
+  },
+  "build/sep22-meta-surge": {
+    "case": "sep22-meta-surge",
+    "detector": "cvr",
+    "action": "initial",
+    "severity": "P2",
+    "time": "2026-09-22T13:05:00-07:00",
+    "incident_id": "strict-005",
+    "alert_text": "🚨 ACTION NEEDED: Conversion rate LOW · Eye Gel\n*Conversion rate dropped to 1.46% vs 3.2% usual (10am–1pm PT).*\n51 of 3,482 visitors bought · traffic 4.53× usual · sales tracking working normally\nTop campaign: 'Scaling - EyeG - Bidcap' (2,828 visitors, 33 buyers)\n<!here> · Media buyer / funnel owner: check campaign delivery, placements and landing-page links · <https://us.posthog.com/project/00000|Dashboard>\n_COMPARISON · uses only six days of history; different from the live Eye Gel measure_",
+    "values": {
+      "baseline_days": 6,
+      "baseline_state": "ok",
+      "cohort": 3482,
+      "converted": 51,
+      "diagnostics": {
+        "page": [
+          [
+            "https://deals.beautyco.example/eg10-main-shopify",
+            3150,
+            38
+          ],
+          [
+            "https://deals.beautyco.example/eg41-bof",
+            331,
+            13
+          ],
+          [
+            "https://deals.beautyco.example/eg41-bof-gifts",
+            1,
+            0
+          ]
+        ],
+        "utm_campaign": [
+          [
+            "Scaling - EyeG - Bidcap",
+            2828,
+            33
+          ],
+          [
+            "BOF - EyeG - Bidcap",
+            186,
+            7
+          ],
+          [
+            "20260922_email_broadcast_Maxlift3Education",
+            124,
+            1
+          ],
+          [
+            "Retention - BOF - EyeG",
+            68,
+            0
+          ],
+          [
+            "Female - EyeG - Bidcap - Whitelist",
+            65,
+            0
+          ]
+        ]
+      },
+      "direction": "low",
+      "expected": 111.3588143525741,
+      "numerator_availability": "observed",
+      "p0": 0.031981279251170044,
+      "phi": 2.5,
+      "rate": 0.014646754738655945,
+      "raw_z": -5.813484553605977,
+      "relative": -0.5420209859766605,
+      "severity": "P2",
+      "short_history": true,
+      "state": "alert",
+      "z": -3.6767704663204244,
+      "baseline_disruptions": [
+        {
+          "day": "2026-09-18",
+          "disruption": "pageview_gaps"
+        },
+        {
+          "day": "2026-09-17",
+          "disruption": "pageview_gaps"
+        },
+        {
+          "day": "2026-09-16",
+          "disruption": "pageview_gaps"
+        }
+      ],
+      "calibration_eligible": true,
+      "detector": "cvr",
+      "disruption": "traffic_burst",
+      "mode": "strict",
+      "mode_label": "six-day comparison accepted for Sep 22 history; not the production metric",
+      "tick": 1790107500,
+      "time": "2026-09-22T13:05:00-07:00",
+      "unfiltered": {
+        "cohort_all": 3617,
+        "conv_any_all": 53,
+        "conv_eg_all": 51,
+        "excl_meta": 111,
+        "excl_nonus": 24,
+        "excl_screen": 0,
+        "protection_diff": 0
+      }
+    },
+    "context": {
+      "health": {
+        "tick": 1790107500,
+        "cart_people_60m": 159,
+        "pageviews_30m": 1372,
+        "matched_orders_3h": 65,
+        "buyers_3h": 65,
+        "linked_buyers_3h": 65,
+        "pageview_ingested": 1790107499,
+        "purchase_ingested": 1790107353,
+        "cart_ingested": 1790107403,
+        "purchase_events_3h": 89,
+        "valid_purchase_events_3h": 84,
+        "eg_orders_60m": 29,
+        "orders_3h": 74,
+        "unclassified_orders_3h": 0,
+        "last_order": 1790107345
+      },
+      "diagnostics": {
+        "page": [
+          [
+            "https://deals.beautyco.example/eg10-main-shopify",
+            3150,
+            38
+          ],
+          [
+            "https://deals.beautyco.example/eg41-bof",
+            331,
+            13
+          ],
+          [
+            "https://deals.beautyco.example/eg41-bof-gifts",
+            1,
+            0
+          ]
+        ],
+        "utm_campaign": [
+          [
+            "Scaling - EyeG - Bidcap",
+            2828,
+            33
+          ],
+          [
+            "BOF - EyeG - Bidcap",
+            186,
+            7
+          ],
+          [
+            "20260922_email_broadcast_Maxlift3Education",
+            124,
+            1
+          ],
+          [
+            "Retention - BOF - EyeG",
+            68,
+            0
+          ],
+          [
+            "Female - EyeG - Bidcap - Whitelist",
+            65,
+            0
+          ]
+        ]
+      },
+      "traffic": {
+        "diagnostics": {
+          "page": [
+            [
+              "https://deals.beautyco.example/eg10-main-shopify",
+              3150,
+              38
+            ],
+            [
+              "https://deals.beautyco.example/eg41-bof",
+              331,
+              13
+            ],
+            [
+              "https://deals.beautyco.example/eg41-bof-gifts",
+              1,
+              0
+            ]
+          ],
+          "utm_campaign": [
+            [
+              "Scaling - EyeG - Bidcap",
+              2828,
+              33
+            ],
+            [
+              "BOF - EyeG - Bidcap",
+              186,
+              7
+            ],
+            [
+              "20260922_email_broadcast_Maxlift3Education",
+              124,
+              1
+            ],
+            [
+              "Retention - BOF - EyeG",
+              68,
+              0
+            ],
+            [
+              "Female - EyeG - Bidcap - Whitelist",
+              65,
+              0
+            ]
+          ]
+        },
+        "direction": "surge",
+        "expected": 537,
+        "ratio": 4.534450651769087,
+        "severity": "P2",
+        "state": "alert",
+        "visitors": 2435
+      },
+      "measurement": {
+        "buyers_3h": 65,
+        "capture": 0.8783783783783784,
+        "capture_bound": 0.9190200430290922,
+        "capture_confidence": 0.9,
+        "capture_floor": 0.75,
+        "capture_rule": "wilson_upper",
+        "capture_state": "available",
+        "detector": "measurement",
+        "healthy_ticks": 2021,
+        "holds_cvr": false,
+        "ingestion": {
+          "cart_deliveries": 19,
+          "cart_median_lag_seconds": 2.0,
+          "pageview_deliveries": 1580,
+          "pageview_median_lag_seconds": 0.0,
+          "purchase_deliveries": 6,
+          "purchase_median_lag_seconds": 3.0,
+          "tick": 1790107500
+        },
+        "latency_evidence": {
+          "cart": {
+            "deliveries": 19,
+            "median_lag_seconds": 2.0,
+            "state": "available"
+          },
+          "pageview": {
+            "deliveries": 1580,
+            "median_lag_seconds": 0.0,
+            "state": "available"
+          },
+          "purchase": {
+            "deliveries": 6,
+            "median_lag_seconds": 3.0,
+            "state": "available"
+          }
+        },
+        "linkage": 1.0,
+        "matched_orders_3h": 65,
+        "orders_3h": 74,
+        "pageviews_30m": 1372,
+        "pageviews_expected": 382,
+        "reasons": [],
+        "severity": null,
+        "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+        "state": "ok",
+        "tick": 1790107500
+      }
+    },
+    "windows": {
+      "default": {
+        "start": "2026-09-22T10:00:00-07:00",
+        "end": "2026-09-22T13:00:00-07:00"
+      },
+      "series": {
+        "start": "2026-09-22T10:00:00-07:00",
+        "end": "2026-09-22T19:00:00-07:00"
+      },
+      "monitor": {
+        "start": "2026-09-22T10:05:00-07:00",
+        "end": "2026-09-22T13:05:00-07:00"
+      }
+    },
+    "replay_source": "replay/output/six_day_floor_phi-lifecycle.tsv",
+    "mode": "six-day-strict-counterfactual",
+    "limitations": []
+  },
+  "build/sep10-11-diversion": {
+    "case": "sep10-11-diversion",
+    "detector": "traffic",
+    "action": "initial",
+    "severity": "P2",
+    "time": "2026-09-10T10:05:00-07:00",
+    "incident_id": "strict-002",
+    "alert_text": "📉 *Traffic down · Eye Gel* · 103 visitors vs 550 usual (0.19×) · 9am–10am PT\n2nd low hour in a row · check ad delivery and landing-page links · <https://us.posthog.com/project/00000|Dashboard>",
+    "values": {
+      "diagnostics": {
+        "page": [
+          [
+            "https://deals.beautyco.example/eg10-main-shopify",
+            540,
+            0
+          ],
+          [
+            "https://deals.beautyco.example/eg41-bof",
+            277,
+            0
+          ],
+          [
+            "https://deals.beautyco.example/eg41-bof-otp-gifts",
+            1,
+            0
+          ]
+        ],
+        "utm_campaign": [
+          [
+            "BOF - EyeG - Retargeting - USA - CBO",
+            214,
+            0
+          ],
+          [
+            "TOF - EyeG - #2 SCALING - TOP ADS - USA - CBO",
+            178,
+            0
+          ],
+          [
+            "Male - EyeG - TOF - Bidcap",
+            177,
+            0
+          ],
+          [
+            "Credibility - EyeG - INFLUENCERS - USA - CBO - NEW PIXEL EVENT - existingcustomerpurchase",
+            63,
+            0
+          ],
+          [
+            "Efficacy - EyeG - #2 SCALING - TOP ADS - USA - CBO - NEW PIXEL EVENT - existingcustomerpurchase",
+            36,
+            0
+          ]
+        ]
+      },
+      "direction": "collapse",
+      "expected": 550,
+      "ratio": 0.18727272727272729,
+      "severity": "P2",
+      "state": "alert",
+      "visitors": 103
+    },
+    "context": {
+      "health": {
+        "tick": 1789059900,
+        "cart_people_60m": 28,
+        "pageviews_30m": 56,
+        "matched_orders_3h": 0,
+        "buyers_3h": 0,
+        "linked_buyers_3h": 0,
+        "pageview_ingested": 1789059899,
+        "purchase_ingested": 1789059582,
+        "cart_ingested": 1789059874,
+        "purchase_events_3h": 81,
+        "valid_purchase_events_3h": 0,
+        "eg_orders_60m": 7,
+        "orders_3h": 52,
+        "unclassified_orders_3h": 0,
+        "last_order": 1789059451
+      },
+      "diagnostics": {
+        "page": [
+          [
+            "https://deals.beautyco.example/eg10-main-shopify",
+            540,
+            0
+          ],
+          [
+            "https://deals.beautyco.example/eg41-bof",
+            277,
+            0
+          ],
+          [
+            "https://deals.beautyco.example/eg41-bof-otp-gifts",
+            1,
+            0
+          ]
+        ],
+        "utm_campaign": [
+          [
+            "BOF - EyeG - Retargeting - USA - CBO",
+            214,
+            0
+          ],
+          [
+            "TOF - EyeG - #2 SCALING - TOP ADS - USA - CBO",
+            178,
+            0
+          ],
+          [
+            "Male - EyeG - TOF - Bidcap",
+            177,
+            0
+          ],
+          [
+            "Credibility - EyeG - INFLUENCERS - USA - CBO - NEW PIXEL EVENT - existingcustomerpurchase",
+            63,
+            0
+          ],
+          [
+            "Efficacy - EyeG - #2 SCALING - TOP ADS - USA - CBO - NEW PIXEL EVENT - existingcustomerpurchase",
+            36,
+            0
+          ]
+        ]
+      },
+      "traffic_previous": {
+        "baseline_disruptions": [
+          {
+            "day": "2026-09-04",
+            "disruption": "pageview_gaps"
+          },
+          {
+            "day": "2026-09-03",
+            "disruption": "pageview_gaps"
+          }
+        ],
+        "detector": "traffic",
+        "diagnostics": {
+          "page": [
+            [
+              "https://deals.beautyco.example/eg10-main-shopify",
+              877,
+              0
+            ],
+            [
+              "https://deals.beautyco.example/eg41-bof",
+              291,
+              0
+            ],
+            [
+              "https://deals.beautyco.example/eg41-bof-otp-gifts",
+              1,
+              0
+            ]
+          ],
+          "utm_campaign": [
+            [
+              "Male - EyeG - TOF - Bidcap",
+              314,
+              0
+            ],
+            [
+              "TOF - EyeG - #2 SCALING - TOP ADS - USA - CBO",
+              246,
+              0
+            ],
+            [
+              "BOF - EyeG - Retargeting - USA - CBO",
+              218,
+              0
+            ],
+            [
+              "Credibility - EyeG - INFLUENCERS - USA - CBO - NEW PIXEL EVENT - existingcustomerpurchase",
+              125,
+              0
+            ],
+            [
+              "EyeG - USA - TOF - CREATIVE TESTING - ABO",
+              54,
+              0
+            ]
+          ]
+        },
+        "direction": "collapse",
+        "disruption": "eg10_general_diversion",
+        "expected": 679,
+        "mode": "strict",
+        "mode_label": "contract result of record",
+        "ratio": 0.3328424153166421,
+        "severity": "P2",
+        "state": "alert",
+        "tick": 1789056300,
+        "time": 1789056300,
+        "visitors": 226
+      }
+    },
+    "windows": {
+      "default": {
+        "start": "2026-09-10T09:00:00-07:00",
+        "end": "2026-09-10T10:00:00-07:00"
+      },
+      "series": {
+        "start": "2026-09-10T05:00:00-07:00",
+        "end": "2026-09-10T12:00:00-07:00"
+      },
+      "monitor": {
+        "start": "2026-09-10T06:05:00-07:00",
+        "end": "2026-09-10T12:05:00-07:00"
+      }
+    },
+    "replay_source": "replay/output/strict-bootstrap_off-lifecycle.tsv",
+    "mode": "strict",
+    "limitations": [
+      "Page and campaign diagnostics cover first views 07:00–10:00 PT, not just the last traffic hour. Historical Eye Gel buyer matching is unavailable, so zero buyers is not evidence of zero sales. Only the four monitored pages are represented."
+    ]
+  },
+  "build/sep15-invalid-order-ids": {
+    "case": "sep15-invalid-order-ids",
+    "detector": "measurement",
+    "action": "thread_update",
+    "severity": "P1",
+    "time": "2026-09-15T00:00:00-07:00",
+    "incident_id": "strict-001",
+    "alert_text": "🧪 *Order match rate update* · 0 of 22 orders matched (0%) in the last 3 h · improved: sales reporting · 360 h in",
+    "values": {
+      "buyers_3h": 0,
+      "capture": 0.0,
+      "capture_state": "available",
+      "healthy_ticks": 0,
+      "holds_cvr": true,
+      "latency_evidence": {
+        "cart": {
+          "deliveries": 13,
+          "median_lag_seconds": 2.0,
+          "state": "available"
+        },
+        "pageview": {
+          "deliveries": 270,
+          "median_lag_seconds": 0.0,
+          "state": "available"
+        },
+        "purchase": {
+          "deliveries": 5,
+          "median_lag_seconds": 4.0,
+          "state": "available"
+        }
+      },
+      "linkage": null,
+      "matched_orders_3h": 0,
+      "orders_3h": 22,
+      "pageviews_30m": 100,
+      "pageviews_expected": 102,
+      "reasons": [
+        "capture_below_floor"
+      ],
+      "severity": "P1",
+      "state": "alert"
+    },
+    "context": {
+      "health": {
+        "tick": 1789455600,
+        "cart_people_60m": 15,
+        "pageviews_30m": 100,
+        "matched_orders_3h": 0,
+        "buyers_3h": 0,
+        "linked_buyers_3h": 0,
+        "pageview_ingested": 1789455595,
+        "purchase_ingested": 1789455580,
+        "cart_ingested": 1789455565,
+        "purchase_events_3h": 34,
+        "valid_purchase_events_3h": 0,
+        "eg_orders_60m": 6,
+        "orders_3h": 22,
+        "unclassified_orders_3h": 0,
+        "last_order": 1789455563
+      },
+      "diagnostics": {}
+    },
+    "windows": {
+      "default": {
+        "start": "2026-09-14T21:00:00-07:00",
+        "end": "2026-09-15T00:00:00-07:00"
+      },
+      "series": {
+        "start": "2026-09-14T21:00:00-07:00",
+        "end": "2026-09-15T03:00:00-07:00"
+      },
+      "monitor": {
+        "start": "2026-09-14T21:00:00-07:00",
+        "end": "2026-09-15T03:00:00-07:00"
+      }
+    },
+    "replay_source": "replay/output/strict-bootstrap_off-lifecycle.tsv",
+    "mode": "strict",
+    "limitations": [
+      "Hourly purchase-series entries are overlapping trailing-three-hour totals, not disjoint hourly event buckets."
+    ]
+  }
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "args": {
+      "metric": "pageviews",
+      "window": {
+        "start": "2026-10-15T14:00:00-07:00",
+        "end": "2026-10-15T17:00:00-07:00"
+      }
+    },
+    "result": {
+      "buckets": [
+        {
+          "hour": "2026-10-15T14:00:00-07:00",
+          "value": 1082
+        },
+        {
+          "hour": "2026-10-15T15:00:00-07:00",
+          "value": 1096
+        },
+        {
+          "hour": "2026-10-15T16:00:00-07:00",
+          "value": 1111
+        }
+      ],
+      "unit": "pageview events (unfiltered)",
+      "scope": "Hourly buckets clipped to the requested interval; missing groups are zero only after a complete aggregate read.",
+      "status": "ok"
+    },
+    "recorded": true,
+    "source": "live read-only API"
+  },
+  {
+    "args": {
+      "metric": "cart_adders",
+      "window": {
+        "start": "2026-10-15T14:00:00-07:00",
+        "end": "2026-10-15T17:00:00-07:00"
+      }
+    },
+    "result": {
+      "buckets": [
+        {
+          "hour": "2026-10-15T14:00:00-07:00",
+          "value": 201
+        },
+        {
+          "hour": "2026-10-15T15:00:00-07:00",
+          "value": 206
+        },
+        {
+          "hour": "2026-10-15T16:00:00-07:00",
+          "value": 205
+        }
+      ],
+      "unit": "distinct Eye Gel cart adders per bucket",
+      "scope": "Hourly buckets clipped to the requested interval; missing groups are zero only after a complete aggregate read.",
+      "status": "ok"
+    },
+    "recorded": true,
+    "source": "live read-only API"
+  },
+  {
+    "args": {
+      "metric": "purchases",
+      "window": {
+        "start": "2026-10-15T14:00:00-07:00",
+        "end": "2026-10-15T17:00:00-07:00"
+      }
+    },
+    "result": {
+      "buckets": [
+        {
+          "hour": "2026-10-15T14:00:00-07:00",
+          "value": 47
+        },
+        {
+          "hour": "2026-10-15T15:00:00-07:00",
+          "value": 50
+        },
+        {
+          "hour": "2026-10-15T16:00:00-07:00",
+          "value": 60
+        }
+      ],
+      "unit": "matched qualifying Eye Gel orders (warehouse history)",
+      "scope": "Hourly buckets clipped to the requested interval; missing groups are zero only after a complete aggregate read.",
+      "status": "ok"
+    },
+    "recorded": true,
+    "source": "live read-only API"
+  },
+  {
+    "args": {
+      "metric": "purchase_events_with_valid_order_id",
+      "window": {
+        "start": "2026-10-15T14:00:00-07:00",
+        "end": "2026-10-15T17:00:00-07:00"
+      }
+    },
+    "result": {
+      "buckets": [
+        {
+          "hour": "2026-10-15T14:00:00-07:00",
+          "value": 66
+        },
+        {
+          "hour": "2026-10-15T15:00:00-07:00",
+          "value": 60
+        },
+        {
+          "hour": "2026-10-15T16:00:00-07:00",
+          "value": 75
+        }
+      ],
+      "unit": "browser purchase events with syntactically valid order IDs (all products)",
+      "scope": "Hourly buckets clipped to the requested interval; missing groups are zero only after a complete aggregate read.",
+      "status": "ok"
+    },
+    "recorded": true,
+    "source": "live read-only API"
+  }
+]

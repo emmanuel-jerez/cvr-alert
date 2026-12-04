@@ -1,0 +1,33 @@
+name = "cvr-watchdog"
+main = "worker.js"
+account_id = "23c5bf48522d2cc767d6f2620b7b41f4"
+workers_dev = true
+compatibility_date = "2026-10-13"
+
+[triggers]
+crons = ["*/5 * * * *"]
+
+[durable_objects]
+bindings = [{ name = "WATCHDOG", class_name = "WatchdogState" }]
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["WatchdogState"]
+
+[observability]
+enabled = true
+
+[observability.logs]
+enabled = true
+# Automatic HTTP invocation logs include the token-bearing path.
+invocation_logs = false
+
+[observability.traces]
+enabled = false
+
+# POSTING_ENABLED is a production Worker secret; set locally only in untracked .dev.vars.
+[vars]
+EMAIL_FROM = ""
+EMAIL_TO = "emmanuel.jerez@beautyco.example"
+
+# After sender onboarding, add a binding named send_email restricted to EMAIL_TO and update watchdog/configuration.test.js.

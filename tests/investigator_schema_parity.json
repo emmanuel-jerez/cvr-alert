@@ -1,0 +1,1652 @@
+{
+  "golden": {
+    "schema_problems": [],
+    "validate": [],
+    "redacted_digest": "6ed8eab239c75984c7e8b3bedc1f2882375892286be55c9fb5910c271307557e"
+  },
+  "root-0": {
+    "schema_problems": [
+      "$: expected object"
+    ],
+    "validate": [
+      "$: expected object"
+    ],
+    "redacted_digest": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+  },
+  "root-1": {
+    "schema_problems": [
+      "$: expected object"
+    ],
+    "validate": [
+      "$: expected object"
+    ],
+    "redacted_digest": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa"
+  },
+  "root-2": {
+    "schema_problems": [
+      "$: expected object"
+    ],
+    "validate": [
+      "$: expected object"
+    ],
+    "redacted_digest": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+  },
+  "root-3": {
+    "schema_problems": [
+      "$: expected object"
+    ],
+    "validate": [
+      "$: expected object"
+    ],
+    "redacted_digest": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+  },
+  "root-4": {
+    "schema_problems": [
+      "$: expected object"
+    ],
+    "validate": [
+      "$: expected object"
+    ],
+    "redacted_digest": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+  },
+  "root-5": {
+    "schema_problems": [
+      "$: expected object"
+    ],
+    "validate": [
+      "$: expected object"
+    ],
+    "redacted_digest": "9f29a130438b81170b92a42650f9a94291ecad60bd47af2a3886e75f7f728725"
+  },
+  "root-6": {
+    "schema_problems": [
+      "$: expected object"
+    ],
+    "validate": [
+      "$: expected object",
+      "personal data or unsafe text"
+    ],
+    "redacted_digest": "d5b592c05dc25b5032553f1b27f4139be95e881f73db33b02b05ab20c3f9981e"
+  },
+  "root-7": {
+    "schema_problems": [
+      "$: expected object"
+    ],
+    "validate": [
+      "$: expected object"
+    ],
+    "redacted_digest": "d0067cad9a63e0813759a2bb841051ca73570c0da2e08e840a8eb45db6a7a010"
+  },
+  "root-8": {
+    "schema_problems": [
+      "$: expected object"
+    ],
+    "validate": [
+      "$: expected object"
+    ],
+    "redacted_digest": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "root-9": {
+    "schema_problems": [
+      "$: expected object"
+    ],
+    "validate": [
+      "$: expected object"
+    ],
+    "redacted_digest": "1e1d0f251d3a76fa2b1bfc81164078572623403887db02988b504b0492e9f076"
+  },
+  "root-10": {
+    "schema_problems": [
+      "$: expected object"
+    ],
+    "validate": [
+      "$: expected object"
+    ],
+    "redacted_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "root-11": {
+    "schema_problems": [
+      "$: missing or unexpected fields"
+    ],
+    "validate": [
+      "$: missing or unexpected fields"
+    ],
+    "redacted_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+  },
+  "root-12": {
+    "schema_problems": [
+      "$: expected object"
+    ],
+    "validate": [
+      "$: expected object"
+    ],
+    "redacted_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "summary-wrong-0": {
+    "schema_problems": [
+      "$.summary: expected string"
+    ],
+    "validate": [
+      "$.summary: expected string"
+    ],
+    "redacted_digest": "8899a73bf3f63ae1ed7fb4ab3d155d597447237e95bbc09cac7983e918bb16b7"
+  },
+  "summary-wrong-1": {
+    "schema_problems": [
+      "$.summary: expected string"
+    ],
+    "validate": [
+      "$.summary: expected string"
+    ],
+    "redacted_digest": "231290473d9b19272f215d43ff8063babbb1cb45852baa59d68a32d0e283df37"
+  },
+  "summary-wrong-2": {
+    "schema_problems": [
+      "$.summary: expected string"
+    ],
+    "validate": [
+      "$.summary: expected string"
+    ],
+    "redacted_digest": "9a2baf230fd0c0f3bd4dac6b33c3eba5227c28cc891e791448ff7ca615c88de4"
+  },
+  "summary-wrong-3": {
+    "schema_problems": [
+      "$.summary: expected string"
+    ],
+    "validate": [
+      "$.summary: expected string"
+    ],
+    "redacted_digest": "e49fb92cdcf7832c0b71cd3fad73dc31acfee6f3c7e9ab72977cccb6b2b23546"
+  },
+  "summary-wrong-4": {
+    "schema_problems": [
+      "$.summary: empty or too long"
+    ],
+    "validate": [
+      "$.summary: empty or too long"
+    ],
+    "redacted_digest": "87289e1360d8587f0c3f284e61d53f08ba217e7f6a0f0fbbb0fa4fbd66884554"
+  },
+  "summary-wrong-5": {
+    "schema_problems": [
+      "$.summary: empty or too long"
+    ],
+    "validate": [
+      "$.summary: empty or too long"
+    ],
+    "redacted_digest": "b6eb7825098ea561a5e1cbb2a1b7b084d34dbe002d7f4ef8a58b74c9f5e75ad1"
+  },
+  "summary-wrong-6": {
+    "schema_problems": [
+      "$.summary: expected string"
+    ],
+    "validate": [
+      "$.summary: expected string"
+    ],
+    "redacted_digest": "195db2cf0df117df1ca8b304f80abb4f6fdd8079f04aad01e03e2fa068b10f04"
+  },
+  "summary-wrong-7": {
+    "schema_problems": [
+      "$.summary: expected string"
+    ],
+    "validate": [
+      "$.summary: expected string"
+    ],
+    "redacted_digest": "07469fdf740c740a00cee74a953c38fe1a205160e23c86f64d1e8540656833cf"
+  },
+  "summary-missing": {
+    "schema_problems": [
+      "$: missing or unexpected fields"
+    ],
+    "validate": [
+      "$: missing or unexpected fields"
+    ],
+    "redacted_digest": "0f81c8ee5ef24879134f2c6edc44db276c5d6f173a82fe90c205b82d92d37a3e"
+  },
+  "likely-wrong-0": {
+    "schema_problems": [
+      "$.likely: expected array"
+    ],
+    "validate": [
+      "$.likely: expected array"
+    ],
+    "redacted_digest": "8f6aba0a1bfac37a90e065b422c6573b0fceb6ef3400be93ea52d7021592a1d4"
+  },
+  "likely-wrong-1": {
+    "schema_problems": [
+      "$.likely: expected array"
+    ],
+    "validate": [
+      "$.likely: expected array"
+    ],
+    "redacted_digest": "268001a0a947d458ea4df17c111384371fb8a18c80c52e063a2f9e7683ab5f18"
+  },
+  "likely-wrong-2": {
+    "schema_problems": [
+      "$.likely: expected array"
+    ],
+    "validate": [
+      "$.likely: expected array"
+    ],
+    "redacted_digest": "271da7f43ee1b1441a2b02a1ea99da2c0584f9f6f85ab1094d3464007336d960"
+  },
+  "likely-wrong-3": {
+    "schema_problems": [
+      "$.likely: expected array"
+    ],
+    "validate": [
+      "$.likely: expected array"
+    ],
+    "redacted_digest": "0308a4ab62e4e00b3b448433c0d51e266855fb8c631dcb75091fa974ef424f71"
+  },
+  "likely-wrong-4": {
+    "schema_problems": [
+      "$.likely: expected array"
+    ],
+    "validate": [
+      "$.likely: expected array"
+    ],
+    "redacted_digest": "de855a0a399ea9ec239f08c856bd54344deaf8c527f4cbac2278c11b56057e80"
+  },
+  "likely-wrong-5": {
+    "schema_problems": [
+      "$.likely: expected array"
+    ],
+    "validate": [
+      "$.likely: expected array"
+    ],
+    "redacted_digest": "0e731c25cddd195fd8c53b7c638d8294937edd23c174068ac2b46ce44a70a213"
+  },
+  "likely-wrong-6": {
+    "schema_problems": [],
+    "validate": [],
+    "redacted_digest": "6ce8ab87475cc8f1e539cbbffc628d0fd7fa88a7c340c8b5e37a95482dc4afd8"
+  },
+  "likely-wrong-7": {
+    "schema_problems": [
+      "$.likely: expected array"
+    ],
+    "validate": [
+      "$.likely: expected array"
+    ],
+    "redacted_digest": "192faf221b2c896a780b3b19338678e3f5846c2144ac6bcc012a566ef644fdc0"
+  },
+  "likely-missing": {
+    "schema_problems": [
+      "$: missing or unexpected fields"
+    ],
+    "validate": [
+      "$: missing or unexpected fields"
+    ],
+    "redacted_digest": "77482bdeb4b53461cd95a199a6fc10def7bd92d8e9cb0940efc27606d26e3221"
+  },
+  "likely.0-wrong-0": {
+    "schema_problems": [
+      "$.likely[0]: expected object"
+    ],
+    "validate": [
+      "$.likely[0]: expected object"
+    ],
+    "redacted_digest": "85ed5b9e149ea87b9cef728058b4745084b68efe6aaaed643ed0ddec395d0f04"
+  },
+  "likely.0-wrong-1": {
+    "schema_problems": [
+      "$.likely[0]: expected object"
+    ],
+    "validate": [
+      "$.likely[0]: expected object"
+    ],
+    "redacted_digest": "c5935561f1ab23f8a7cf3d3412c294f86808fb18fb303fb0155d4e24d1bc3ef7"
+  },
+  "likely.0-wrong-2": {
+    "schema_problems": [
+      "$.likely[0]: expected object"
+    ],
+    "validate": [
+      "$.likely[0]: expected object"
+    ],
+    "redacted_digest": "c2ea08fddb2ae55230bdec42d8878ac7521ee76da486b592a6f35ae515e23837"
+  },
+  "likely.0-wrong-3": {
+    "schema_problems": [
+      "$.likely[0]: expected object"
+    ],
+    "validate": [
+      "$.likely[0]: expected object"
+    ],
+    "redacted_digest": "900bf749f29c22b174ce6c20a996d9269a4882a1185b3230a8f9aff953a2fa08"
+  },
+  "likely.0-wrong-4": {
+    "schema_problems": [
+      "$.likely[0]: expected object"
+    ],
+    "validate": [
+      "$.likely[0]: expected object"
+    ],
+    "redacted_digest": "ca454e94fee047379d3d2a495ea4f82b80244c67bac0fd39d59b1d29b54b4e8f"
+  },
+  "likely.0-wrong-5": {
+    "schema_problems": [
+      "$.likely[0]: expected object"
+    ],
+    "validate": [
+      "$.likely[0]: expected object"
+    ],
+    "redacted_digest": "88945aef4272eb255ed8cad0d8ec37ab0e58eb6078f8d73ceb9caaf41296f656"
+  },
+  "likely.0-wrong-6": {
+    "schema_problems": [
+      "$.likely[0]: expected object"
+    ],
+    "validate": [
+      "$.likely[0]: expected object"
+    ],
+    "redacted_digest": "a1be65ab9d554e3a1638abc281cb3637b73a667753368959eba335e0813f216b"
+  },
+  "likely.0-wrong-7": {
+    "schema_problems": [
+      "$.likely[0]: missing or unexpected fields"
+    ],
+    "validate": [
+      "$.likely[0]: missing or unexpected fields"
+    ],
+    "redacted_digest": "f2dfe7c74f2a9cfcdf905ae6572b2b4db62ff97b24354ea6a6da0411b81f3f19"
+  },
+  "likely.0.claim-wrong-0": {
+    "schema_problems": [
+      "$.likely[0].claim: expected string"
+    ],
+    "validate": [
+      "$.likely[0].claim: expected string"
+    ],
+    "redacted_digest": "57e83f03efdcee15347a8d7be0e29f2462a0713390481618d20d835143894fe6"
+  },
+  "likely.0.claim-wrong-1": {
+    "schema_problems": [
+      "$.likely[0].claim: expected string"
+    ],
+    "validate": [
+      "$.likely[0].claim: expected string"
+    ],
+    "redacted_digest": "604517c36ff705af5eec02ca29409f693ca239503a4a9d23fbf3700620b98c77"
+  },
+  "likely.0.claim-wrong-2": {
+    "schema_problems": [
+      "$.likely[0].claim: expected string"
+    ],
+    "validate": [
+      "$.likely[0].claim: expected string"
+    ],
+    "redacted_digest": "48226526f73762a4f2a0734021e15ef2e439e9d5a37f86eeb3cbd678b520e4d9"
+  },
+  "likely.0.claim-wrong-3": {
+    "schema_problems": [
+      "$.likely[0].claim: expected string"
+    ],
+    "validate": [
+      "$.likely[0].claim: expected string"
+    ],
+    "redacted_digest": "f26240ba04f4453e3f730045e80f3ce1a600252f8d165fd7620507564d4cc286"
+  },
+  "likely.0.claim-wrong-4": {
+    "schema_problems": [
+      "$.likely[0].claim: empty or too long"
+    ],
+    "validate": [
+      "$.likely[0].claim: empty or too long"
+    ],
+    "redacted_digest": "b00cd476b15be6f5a9433b5ed73cf6328fcd3465aed1d1ce5af7dd8b83dbbb8e"
+  },
+  "likely.0.claim-wrong-5": {
+    "schema_problems": [
+      "$.likely[0].claim: empty or too long"
+    ],
+    "validate": [
+      "$.likely[0].claim: empty or too long"
+    ],
+    "redacted_digest": "c44f82baaeb7822faed46ee79379148f1e675fb713f8ff09001355f8afda0452"
+  },
+  "likely.0.claim-wrong-6": {
+    "schema_problems": [
+      "$.likely[0].claim: expected string"
+    ],
+    "validate": [
+      "$.likely[0].claim: expected string"
+    ],
+    "redacted_digest": "4a8d5cee03618543bafa1cadbdfe434738ee2e830da7f485a821f374ff3ca977"
+  },
+  "likely.0.claim-wrong-7": {
+    "schema_problems": [
+      "$.likely[0].claim: expected string"
+    ],
+    "validate": [
+      "$.likely[0].claim: expected string"
+    ],
+    "redacted_digest": "bb58a8f0c06aa3c9af9ebd2259c2a2263d62b9cdf72d98cc6af21133f8e87f32"
+  },
+  "likely.0.claim-missing": {
+    "schema_problems": [
+      "$.likely[0]: missing or unexpected fields"
+    ],
+    "validate": [
+      "$.likely[0]: missing or unexpected fields"
+    ],
+    "redacted_digest": "d27572f40b681c7df333a77c06b0fce986d6fb63756e3619a3d964c1914ab978"
+  },
+  "likely.0.evidence-wrong-0": {
+    "schema_problems": [
+      "$.likely[0].evidence: expected array"
+    ],
+    "validate": [
+      "$.likely[0].evidence: expected array"
+    ],
+    "redacted_digest": "86d22a3abc5dd08e46b579b1543fed3310904b7a2afc7ac141d245c6c0e9bf76"
+  },
+  "likely.0.evidence-wrong-1": {
+    "schema_problems": [
+      "$.likely[0].evidence: expected array"
+    ],
+    "validate": [
+      "$.likely[0].evidence: expected array"
+    ],
+    "redacted_digest": "389d24c0dfb56c11e5c2963ff7fb03f55144ccd604a264b75cbde7d4c7b79a71"
+  },
+  "likely.0.evidence-wrong-2": {
+    "schema_problems": [
+      "$.likely[0].evidence: expected array"
+    ],
+    "validate": [
+      "$.likely[0].evidence: expected array"
+    ],
+    "redacted_digest": "3858ad41364c86d2ff6087d9e8c453593dbb84a9ae7fc301ca0224f91ef1eb46"
+  },
+  "likely.0.evidence-wrong-3": {
+    "schema_problems": [
+      "$.likely[0].evidence: expected array"
+    ],
+    "validate": [
+      "$.likely[0].evidence: expected array"
+    ],
+    "redacted_digest": "47c243f7c0f1a4a9b40dff78bb0ec2bf9e7e76258f590b16b1aeacc4241c06f7"
+  },
+  "likely.0.evidence-wrong-4": {
+    "schema_problems": [
+      "$.likely[0].evidence: expected array"
+    ],
+    "validate": [
+      "$.likely[0].evidence: expected array"
+    ],
+    "redacted_digest": "bac648dd56173962b344939713fe68d957b6fffd82e783562af67c434274c19b"
+  },
+  "likely.0.evidence-wrong-5": {
+    "schema_problems": [
+      "$.likely[0].evidence: expected array"
+    ],
+    "validate": [
+      "$.likely[0].evidence: expected array"
+    ],
+    "redacted_digest": "36b9f9bc3bf2939a05106da1b3d301454c0485e2f1267750e872a85d37162ee4"
+  },
+  "likely.0.evidence-wrong-6": {
+    "schema_problems": [
+      "$.likely[0].evidence: invalid item count"
+    ],
+    "validate": [
+      "$.likely[0].evidence: invalid item count"
+    ],
+    "redacted_digest": "90cafb1e5419816c00fc140a683650fa81667540d16a861648777158c0aebeea"
+  },
+  "likely.0.evidence-wrong-7": {
+    "schema_problems": [
+      "$.likely[0].evidence: expected array"
+    ],
+    "validate": [
+      "$.likely[0].evidence: expected array"
+    ],
+    "redacted_digest": "3346fb899f8e39cbcf70b9c6a7911db676e6d7cdb81e267490b82cd9c5bf3cb3"
+  },
+  "likely.0.evidence-missing": {
+    "schema_problems": [
+      "$.likely[0]: missing or unexpected fields"
+    ],
+    "validate": [
+      "$.likely[0]: missing or unexpected fields"
+    ],
+    "redacted_digest": "94461c7469660ce97cb27ec842241d6f419501a3942529b9e0d1ce666db10164"
+  },
+  "likely.0.evidence.0-wrong-0": {
+    "schema_problems": [
+      "$.likely[0].evidence[0]: expected string"
+    ],
+    "validate": [
+      "$.likely[0].evidence[0]: expected string",
+      "unknown evidence id"
+    ],
+    "redacted_digest": "05b0c2ad871d4ef654a8795321ef644b1cb9f0e88fca0e939c655229d59d5c3d"
+  },
+  "likely.0.evidence.0-wrong-1": {
+    "schema_problems": [
+      "$.likely[0].evidence[0]: expected string"
+    ],
+    "validate": [
+      "$.likely[0].evidence[0]: expected string",
+      "unknown evidence id"
+    ],
+    "redacted_digest": "bb03ed2809c4f55023e4940ef3bf0c9397ad6146a314f98801fb3351555111d2"
+  },
+  "likely.0.evidence.0-wrong-2": {
+    "schema_problems": [
+      "$.likely[0].evidence[0]: expected string"
+    ],
+    "validate": [
+      "$.likely[0].evidence[0]: expected string",
+      "unknown evidence id"
+    ],
+    "redacted_digest": "a7ba6664e0ff977cdfb368819aec4812c6b7b63a86eb80e961d20ea654f49f70"
+  },
+  "likely.0.evidence.0-wrong-3": {
+    "schema_problems": [
+      "$.likely[0].evidence[0]: expected string"
+    ],
+    "validate": [
+      "$.likely[0].evidence[0]: expected string",
+      "unknown evidence id"
+    ],
+    "redacted_digest": "84272993a9e1a39d39de480b41b40961f7bcf74d3f93177dfda991b0c0c9763c"
+  },
+  "likely.0.evidence.0-wrong-4": {
+    "schema_problems": [
+      "$.likely[0].evidence[0]: empty or too long"
+    ],
+    "validate": [
+      "$.likely[0].evidence[0]: empty or too long",
+      "unknown evidence id"
+    ],
+    "redacted_digest": "a390b168b5fa9cb8bfd395c0fea3662855edd96238a0cda80e623bc769649b24"
+  },
+  "likely.0.evidence.0-wrong-5": {
+    "schema_problems": [
+      "$.likely[0].evidence[0]: empty or too long"
+    ],
+    "validate": [
+      "$.likely[0].evidence[0]: empty or too long",
+      "unknown evidence id"
+    ],
+    "redacted_digest": "67368439d9bd5dafaa37d0c17e521735aaaff649903941cccab412a87dea9b67"
+  },
+  "likely.0.evidence.0-wrong-6": {
+    "schema_problems": [
+      "$.likely[0].evidence[0]: expected string"
+    ],
+    "validate": [
+      "$.likely[0].evidence[0]: expected string",
+      "unknown evidence id"
+    ],
+    "redacted_digest": "568efc57ad95548de1af2faa07c99f6b39fd3167d51ccdadcfe61716a6f4e0bd"
+  },
+  "likely.0.evidence.0-wrong-7": {
+    "schema_problems": [
+      "$.likely[0].evidence[0]: expected string"
+    ],
+    "validate": [
+      "$.likely[0].evidence[0]: expected string",
+      "unknown evidence id"
+    ],
+    "redacted_digest": "4ab805f018c90a8faef9e38eadc8a7201da659ec3758b9ce40e8a40d7791f35a"
+  },
+  "likely.0.confidence-wrong-0": {
+    "schema_problems": [
+      "$.likely[0].confidence: expected string"
+    ],
+    "validate": [
+      "$.likely[0].confidence: expected string"
+    ],
+    "redacted_digest": "a7a41885e092fbf9ed2100716458bf52b73af50b8e17398ad6895e9cbbac3cdd"
+  },
+  "likely.0.confidence-wrong-1": {
+    "schema_problems": [
+      "$.likely[0].confidence: expected string"
+    ],
+    "validate": [
+      "$.likely[0].confidence: expected string"
+    ],
+    "redacted_digest": "68a2581c321bf4f5a447fe6e7becd59ed42cb0ea4f3b0a50b2eb10088f72eb55"
+  },
+  "likely.0.confidence-wrong-2": {
+    "schema_problems": [
+      "$.likely[0].confidence: expected string"
+    ],
+    "validate": [
+      "$.likely[0].confidence: expected string"
+    ],
+    "redacted_digest": "dededb972d51b2837dd330677f1b14fb25b83df2ea003cc4066b77707d8dfe23"
+  },
+  "likely.0.confidence-wrong-3": {
+    "schema_problems": [
+      "$.likely[0].confidence: expected string"
+    ],
+    "validate": [
+      "$.likely[0].confidence: expected string"
+    ],
+    "redacted_digest": "c648d346770cbf2b3ab76959290d7aecbd182cc6b2190ad202e08c06b380ad94"
+  },
+  "likely.0.confidence-wrong-4": {
+    "schema_problems": [
+      "$.likely[0].confidence: empty or too long",
+      "$.likely[0].confidence: invalid choice"
+    ],
+    "validate": [
+      "$.likely[0].confidence: empty or too long",
+      "$.likely[0].confidence: invalid choice"
+    ],
+    "redacted_digest": "afec7b32138f1c0159d56a4aca81ccd1eb7892bcd8694d30a16db09d4313140a"
+  },
+  "likely.0.confidence-wrong-5": {
+    "schema_problems": [
+      "$.likely[0].confidence: empty or too long",
+      "$.likely[0].confidence: invalid choice"
+    ],
+    "validate": [
+      "$.likely[0].confidence: empty or too long",
+      "$.likely[0].confidence: invalid choice"
+    ],
+    "redacted_digest": "b9e0f48cfdc8a6ac35638401c874e1f50c7de1d5b0568439f46c702751faa7a5"
+  },
+  "likely.0.confidence-wrong-6": {
+    "schema_problems": [
+      "$.likely[0].confidence: expected string"
+    ],
+    "validate": [
+      "$.likely[0].confidence: expected string"
+    ],
+    "redacted_digest": "61a581336f0d375e4e27ac9600a96dc238a07190b5e590530b3cde186ef75c71"
+  },
+  "likely.0.confidence-wrong-7": {
+    "schema_problems": [
+      "$.likely[0].confidence: expected string"
+    ],
+    "validate": [
+      "$.likely[0].confidence: expected string"
+    ],
+    "redacted_digest": "60ee66658bf5366ceaddaff6f01efcf08ce8b9e3777fd2f2da08060a4ff41097"
+  },
+  "likely.0.confidence-missing": {
+    "schema_problems": [
+      "$.likely[0]: missing or unexpected fields"
+    ],
+    "validate": [
+      "$.likely[0]: missing or unexpected fields"
+    ],
+    "redacted_digest": "617d1ce0143d122346942199b74cc4f18fdfacef33e2d141320546122c12039c"
+  },
+  "undetermined-wrong-0": {
+    "schema_problems": [
+      "$.undetermined: expected array"
+    ],
+    "validate": [
+      "$.undetermined: expected array"
+    ],
+    "redacted_digest": "4d23411f64805b89d21783ce01560b7b68fabf01c8e36aa44ae24a59501e447d"
+  },
+  "undetermined-wrong-1": {
+    "schema_problems": [
+      "$.undetermined: expected array"
+    ],
+    "validate": [
+      "$.undetermined: expected array"
+    ],
+    "redacted_digest": "91bcf9845a86f98aedb92ded589c2e5aff0c7465d9ba3f4948c658d7baeb46ff"
+  },
+  "undetermined-wrong-2": {
+    "schema_problems": [
+      "$.undetermined: expected array"
+    ],
+    "validate": [
+      "$.undetermined: expected array"
+    ],
+    "redacted_digest": "17552d979ac35bad3797a98ef9dafde2d6b9cc5a3da269d54f9b1358a2e2a954"
+  },
+  "undetermined-wrong-3": {
+    "schema_problems": [
+      "$.undetermined: expected array"
+    ],
+    "validate": [
+      "$.undetermined: expected array"
+    ],
+    "redacted_digest": "a877ae78484e92bb332da668fc997240c82d2ef86c69de1f15a6bd4b5aeddd58"
+  },
+  "undetermined-wrong-4": {
+    "schema_problems": [
+      "$.undetermined: expected array"
+    ],
+    "validate": [
+      "$.undetermined: expected array"
+    ],
+    "redacted_digest": "a05570d58258edab5d98f824f825f0c5893f145791ff8b93982ade95ebdf67b7"
+  },
+  "undetermined-wrong-5": {
+    "schema_problems": [
+      "$.undetermined: expected array"
+    ],
+    "validate": [
+      "$.undetermined: expected array"
+    ],
+    "redacted_digest": "6eaf3a27293486cb2c45c0d8e8b9eb367f2bae78155205992a4406833f189dae"
+  },
+  "undetermined-wrong-6": {
+    "schema_problems": [],
+    "validate": [],
+    "redacted_digest": "a01ba21d1630abebbb96703d834c91319a269b7bdac9806a4600c4e47ebd1adc"
+  },
+  "undetermined-wrong-7": {
+    "schema_problems": [
+      "$.undetermined: expected array"
+    ],
+    "validate": [
+      "$.undetermined: expected array"
+    ],
+    "redacted_digest": "38bc29e99fe1eb4a5fa34071f3c0d7d23f164cf0d9a41986672684f50bf0a2ea"
+  },
+  "undetermined-missing": {
+    "schema_problems": [
+      "$: missing or unexpected fields"
+    ],
+    "validate": [
+      "$: missing or unexpected fields"
+    ],
+    "redacted_digest": "fd0bb4213bb9cd92f864e5c808688ec42137a43af5b84b9f83f84f94bf2245de"
+  },
+  "undetermined.0-wrong-0": {
+    "schema_problems": [
+      "$.undetermined[0]: expected object"
+    ],
+    "validate": [
+      "$.undetermined[0]: expected object"
+    ],
+    "redacted_digest": "35f2aee4ecf3e1e271ccc3abbe5892f8003edf0859e95aedcf509b1a55c99d8e"
+  },
+  "undetermined.0-wrong-1": {
+    "schema_problems": [
+      "$.undetermined[0]: expected object"
+    ],
+    "validate": [
+      "$.undetermined[0]: expected object"
+    ],
+    "redacted_digest": "3148f116934a116939afd707ca2ac32b5c5e16ea56f22ddca11c835b3b374c1b"
+  },
+  "undetermined.0-wrong-2": {
+    "schema_problems": [
+      "$.undetermined[0]: expected object"
+    ],
+    "validate": [
+      "$.undetermined[0]: expected object"
+    ],
+    "redacted_digest": "d8ec6244dddb3006bcf4dc0a255eebb0cf37467e25e51a861c55c99ac4996c8f"
+  },
+  "undetermined.0-wrong-3": {
+    "schema_problems": [
+      "$.undetermined[0]: expected object"
+    ],
+    "validate": [
+      "$.undetermined[0]: expected object"
+    ],
+    "redacted_digest": "44f8ee8814fb822427c1a72131959f8e3cb7e9e292ec651ff390bae606fb57c3"
+  },
+  "undetermined.0-wrong-4": {
+    "schema_problems": [
+      "$.undetermined[0]: expected object"
+    ],
+    "validate": [
+      "$.undetermined[0]: expected object"
+    ],
+    "redacted_digest": "2379a71293d66e29fc14387d3715e055ed1eb369b5778d3e9c81badc963ca78f"
+  },
+  "undetermined.0-wrong-5": {
+    "schema_problems": [
+      "$.undetermined[0]: expected object"
+    ],
+    "validate": [
+      "$.undetermined[0]: expected object"
+    ],
+    "redacted_digest": "85b37b0a3cd5dc326beda316e53d499c40e394bc5bafe3e07c5bde86d14a9058"
+  },
+  "undetermined.0-wrong-6": {
+    "schema_problems": [
+      "$.undetermined[0]: expected object"
+    ],
+    "validate": [
+      "$.undetermined[0]: expected object"
+    ],
+    "redacted_digest": "3e400fc3db11e93d0330e89e856292ebe753d5f803beb4f48fd8b1412009b74f"
+  },
+  "undetermined.0-wrong-7": {
+    "schema_problems": [
+      "$.undetermined[0]: missing or unexpected fields"
+    ],
+    "validate": [
+      "$.undetermined[0]: missing or unexpected fields"
+    ],
+    "redacted_digest": "79a9080db8f009359f73606bbb88642c073169ce1f2beaf07379d36ab7925bb2"
+  },
+  "undetermined.0.question-wrong-0": {
+    "schema_problems": [
+      "$.undetermined[0].question: expected string"
+    ],
+    "validate": [
+      "$.undetermined[0].question: expected string"
+    ],
+    "redacted_digest": "165b0c090170c0b276020a9ed91ccdfac42d4cd7c12dd33288c3b5c366d50631"
+  },
+  "undetermined.0.question-wrong-1": {
+    "schema_problems": [
+      "$.undetermined[0].question: expected string"
+    ],
+    "validate": [
+      "$.undetermined[0].question: expected string"
+    ],
+    "redacted_digest": "0a7beb8801ec4b107f2b31c47a3778926225aad35ce6ddfb142d51c197c9cde1"
+  },
+  "undetermined.0.question-wrong-2": {
+    "schema_problems": [
+      "$.undetermined[0].question: expected string"
+    ],
+    "validate": [
+      "$.undetermined[0].question: expected string"
+    ],
+    "redacted_digest": "e0f3ee5ac79c6969701621cfae53ca21cdf9f5255997c43cbd70d8adb4b2f6a7"
+  },
+  "undetermined.0.question-wrong-3": {
+    "schema_problems": [
+      "$.undetermined[0].question: expected string"
+    ],
+    "validate": [
+      "$.undetermined[0].question: expected string"
+    ],
+    "redacted_digest": "a913f94c959d4a76d2806b86b21271dbc48b2dd09e6efb57cdda815c8f381f0f"
+  },
+  "undetermined.0.question-wrong-4": {
+    "schema_problems": [
+      "$.undetermined[0].question: empty or too long"
+    ],
+    "validate": [
+      "$.undetermined[0].question: empty or too long"
+    ],
+    "redacted_digest": "64c71483281886be509e4603a9e1076902bbec8d2662d96d3d5b69f752111446"
+  },
+  "undetermined.0.question-wrong-5": {
+    "schema_problems": [
+      "$.undetermined[0].question: empty or too long"
+    ],
+    "validate": [
+      "$.undetermined[0].question: empty or too long"
+    ],
+    "redacted_digest": "68507668584a7ef3fcbaa5ea24579d9e59cac825adcf9731f4b4047fd10145af"
+  },
+  "undetermined.0.question-wrong-6": {
+    "schema_problems": [
+      "$.undetermined[0].question: expected string"
+    ],
+    "validate": [
+      "$.undetermined[0].question: expected string"
+    ],
+    "redacted_digest": "d89805c09c445f99b7cb9d5aa50690108a61b8fe6278b789e0b1a8de5242deb5"
+  },
+  "undetermined.0.question-wrong-7": {
+    "schema_problems": [
+      "$.undetermined[0].question: expected string"
+    ],
+    "validate": [
+      "$.undetermined[0].question: expected string"
+    ],
+    "redacted_digest": "91f9a166db862ecd1107567e3b826587b0976c1f1f337588be404dd00fdd7f86"
+  },
+  "undetermined.0.question-missing": {
+    "schema_problems": [
+      "$.undetermined[0]: missing or unexpected fields"
+    ],
+    "validate": [
+      "$.undetermined[0]: missing or unexpected fields"
+    ],
+    "redacted_digest": "54e172039bb939a94162a2e880b39b12d220d0ffa566bd292ac972501bb0ad1d"
+  },
+  "undetermined.0.blocked_by-wrong-0": {
+    "schema_problems": [
+      "$.undetermined[0].blocked_by: expected string"
+    ],
+    "validate": [
+      "$.undetermined[0].blocked_by: expected string"
+    ],
+    "redacted_digest": "94c15bafe1e6d919029e5088e03298c3fb967e262dc5b4b9f0f4fc5a4c889686"
+  },
+  "undetermined.0.blocked_by-wrong-1": {
+    "schema_problems": [
+      "$.undetermined[0].blocked_by: expected string"
+    ],
+    "validate": [
+      "$.undetermined[0].blocked_by: expected string"
+    ],
+    "redacted_digest": "d8cda91ea158328973de7129c8224fec0ce82d7a0953291f2f723d6a3b3774ec"
+  },
+  "undetermined.0.blocked_by-wrong-2": {
+    "schema_problems": [
+      "$.undetermined[0].blocked_by: expected string"
+    ],
+    "validate": [
+      "$.undetermined[0].blocked_by: expected string"
+    ],
+    "redacted_digest": "0403febee476b19ec25edf5cf3ae90aa508f96144c9078618c4a0f555134981c"
+  },
+  "undetermined.0.blocked_by-wrong-3": {
+    "schema_problems": [
+      "$.undetermined[0].blocked_by: expected string"
+    ],
+    "validate": [
+      "$.undetermined[0].blocked_by: expected string"
+    ],
+    "redacted_digest": "a2350053650bef3c207d23f68b9036f135ac4ae8a4bc768b9b699e8b212a8b21"
+  },
+  "undetermined.0.blocked_by-wrong-4": {
+    "schema_problems": [
+      "$.undetermined[0].blocked_by: empty or too long"
+    ],
+    "validate": [
+      "$.undetermined[0].blocked_by: empty or too long"
+    ],
+    "redacted_digest": "2e6d4a55efc667f9884e57c7c34a27ae998ba9fc419136a3b9daa373e76aeda9"
+  },
+  "undetermined.0.blocked_by-wrong-5": {
+    "schema_problems": [
+      "$.undetermined[0].blocked_by: empty or too long"
+    ],
+    "validate": [
+      "$.undetermined[0].blocked_by: empty or too long"
+    ],
+    "redacted_digest": "8516ebd8572f8a512f06ec7872706e595841031ba6cc4f36732744388a8fb66f"
+  },
+  "undetermined.0.blocked_by-wrong-6": {
+    "schema_problems": [
+      "$.undetermined[0].blocked_by: expected string"
+    ],
+    "validate": [
+      "$.undetermined[0].blocked_by: expected string"
+    ],
+    "redacted_digest": "25f13c64fd775a2b54558c008ce5a023b482efb2044a5003175034b7a06a96e1"
+  },
+  "undetermined.0.blocked_by-wrong-7": {
+    "schema_problems": [
+      "$.undetermined[0].blocked_by: expected string"
+    ],
+    "validate": [
+      "$.undetermined[0].blocked_by: expected string"
+    ],
+    "redacted_digest": "631dd987675e2d7d42d794034c5c1996d6899fecffe5083ec2a872e3cdd4e0b4"
+  },
+  "undetermined.0.blocked_by-missing": {
+    "schema_problems": [
+      "$.undetermined[0]: missing or unexpected fields"
+    ],
+    "validate": [
+      "$.undetermined[0]: missing or unexpected fields"
+    ],
+    "redacted_digest": "5a77332bfc3b1d46fb1a29c2a88cd3482d534a9f809543c7aabdfff63f7b8880"
+  },
+  "actions-wrong-0": {
+    "schema_problems": [
+      "$.actions: expected array"
+    ],
+    "validate": [
+      "$.actions: expected array"
+    ],
+    "redacted_digest": "dd16991e4b9550d5b58d0bf45d7c529409ff0e22041f6014528ff760057ae4a6"
+  },
+  "actions-wrong-1": {
+    "schema_problems": [
+      "$.actions: expected array"
+    ],
+    "validate": [
+      "$.actions: expected array"
+    ],
+    "redacted_digest": "0af7c65b55f21dd970fc8438b142953a4c60ef8fc2e28a827e34cf19a111073c"
+  },
+  "actions-wrong-2": {
+    "schema_problems": [
+      "$.actions: expected array"
+    ],
+    "validate": [
+      "$.actions: expected array"
+    ],
+    "redacted_digest": "939ca35071afe6d3d5cd14ede1f1312828699a9394a3285bc838995965a14341"
+  },
+  "actions-wrong-3": {
+    "schema_problems": [
+      "$.actions: expected array"
+    ],
+    "validate": [
+      "$.actions: expected array"
+    ],
+    "redacted_digest": "659c2b5169fea33c8c01834952ec4faa00f801d11aad3e1f885cbbee723cd1c8"
+  },
+  "actions-wrong-4": {
+    "schema_problems": [
+      "$.actions: expected array"
+    ],
+    "validate": [
+      "$.actions: expected array"
+    ],
+    "redacted_digest": "087238ec91163d16dfe62211e577133a8339a58bec9b3f69b62f1703079dbb3b"
+  },
+  "actions-wrong-5": {
+    "schema_problems": [
+      "$.actions: expected array"
+    ],
+    "validate": [
+      "$.actions: expected array"
+    ],
+    "redacted_digest": "3fa132b0ce052579df4c78e9580db014496d9c9a15105ddf6f75b15622ed9fb1"
+  },
+  "actions-wrong-6": {
+    "schema_problems": [],
+    "validate": [],
+    "redacted_digest": "7f4eb7f23ffd5c76b2123ed8626f3822e4941e09763d6bee9b5d878b1b0ffcb8"
+  },
+  "actions-wrong-7": {
+    "schema_problems": [
+      "$.actions: expected array"
+    ],
+    "validate": [
+      "$.actions: expected array"
+    ],
+    "redacted_digest": "386ccaa937211e8321b4a12234f21f87c9d06bcea8a623758b51d20090c6ca0e"
+  },
+  "actions-missing": {
+    "schema_problems": [
+      "$: missing or unexpected fields"
+    ],
+    "validate": [
+      "$: missing or unexpected fields"
+    ],
+    "redacted_digest": "bca354d499624042dbfe39fbc0c3728cd4b777af44a602f7e6ad498bf8983bed"
+  },
+  "actions.0-wrong-0": {
+    "schema_problems": [
+      "$.actions[0]: expected object"
+    ],
+    "validate": [
+      "$.actions[0]: expected object"
+    ],
+    "redacted_digest": "93a9632a8b6775db86d9565fb20cde3c0c124bb1987d2320a3047adeb9de04b3"
+  },
+  "actions.0-wrong-1": {
+    "schema_problems": [
+      "$.actions[0]: expected object"
+    ],
+    "validate": [
+      "$.actions[0]: expected object"
+    ],
+    "redacted_digest": "0c270d4f1a2792ebec3c87fb3b0b73d43fe3e1fe9c243aa0acb48589297fd78a"
+  },
+  "actions.0-wrong-2": {
+    "schema_problems": [
+      "$.actions[0]: expected object"
+    ],
+    "validate": [
+      "$.actions[0]: expected object"
+    ],
+    "redacted_digest": "ea63767af43f497209d65810808add6e7c9d2795cd284481a511fa36800a3e0b"
+  },
+  "actions.0-wrong-3": {
+    "schema_problems": [
+      "$.actions[0]: expected object"
+    ],
+    "validate": [
+      "$.actions[0]: expected object"
+    ],
+    "redacted_digest": "7935cafa4016c1173955c76c87813f19ed4bc4edb249fbe5555d004310203f34"
+  },
+  "actions.0-wrong-4": {
+    "schema_problems": [
+      "$.actions[0]: expected object"
+    ],
+    "validate": [
+      "$.actions[0]: expected object"
+    ],
+    "redacted_digest": "0f11729e4b4aee05f80fb76105f79756fcb14cf31062d6ad5d7a6e3deccb9548"
+  },
+  "actions.0-wrong-5": {
+    "schema_problems": [
+      "$.actions[0]: expected object"
+    ],
+    "validate": [
+      "$.actions[0]: expected object"
+    ],
+    "redacted_digest": "742811f887c9d8ec82a2fef92b5078c1429115fa04e5da6e88ae05635925d85a"
+  },
+  "actions.0-wrong-6": {
+    "schema_problems": [
+      "$.actions[0]: expected object"
+    ],
+    "validate": [
+      "$.actions[0]: expected object"
+    ],
+    "redacted_digest": "c2495af02e6b6d8c09ad171cb30138428be62f1d671aed6334c26bf14c50f389"
+  },
+  "actions.0-wrong-7": {
+    "schema_problems": [
+      "$.actions[0]: missing or unexpected fields"
+    ],
+    "validate": [
+      "$.actions[0]: missing or unexpected fields"
+    ],
+    "redacted_digest": "45cc344424cf3d08e3fa701d9246f9f17124656c21d0d6479062e1fd8af5b02b"
+  },
+  "actions.0.owner-wrong-0": {
+    "schema_problems": [
+      "$.actions[0].owner: expected string"
+    ],
+    "validate": [
+      "$.actions[0].owner: expected string"
+    ],
+    "redacted_digest": "8e1fd68241d88af39d22b12328ac08c241798f3a19d4ac315c831ae25a773e9a"
+  },
+  "actions.0.owner-wrong-1": {
+    "schema_problems": [
+      "$.actions[0].owner: expected string"
+    ],
+    "validate": [
+      "$.actions[0].owner: expected string"
+    ],
+    "redacted_digest": "4b3da7e3f32d449ecd8a33c9c7473079b3dd9e96658b5e3ed4d72b57e2bbc377"
+  },
+  "actions.0.owner-wrong-2": {
+    "schema_problems": [
+      "$.actions[0].owner: expected string"
+    ],
+    "validate": [
+      "$.actions[0].owner: expected string"
+    ],
+    "redacted_digest": "33a7928a29d350c2f30dd6adc3997445ea65ad771db349b492434d89f330aca2"
+  },
+  "actions.0.owner-wrong-3": {
+    "schema_problems": [
+      "$.actions[0].owner: expected string"
+    ],
+    "validate": [
+      "$.actions[0].owner: expected string"
+    ],
+    "redacted_digest": "407fc4c8f31f8a85f4b643c2ed8ace73a4b53d50d4e30b05b88f2138019b5722"
+  },
+  "actions.0.owner-wrong-4": {
+    "schema_problems": [
+      "$.actions[0].owner: empty or too long",
+      "$.actions[0].owner: invalid choice"
+    ],
+    "validate": [
+      "$.actions[0].owner: empty or too long",
+      "$.actions[0].owner: invalid choice"
+    ],
+    "redacted_digest": "03bfe0772ad48f20fee88b69002074b5b3b383f5c762584640aef1081ad33f9b"
+  },
+  "actions.0.owner-wrong-5": {
+    "schema_problems": [
+      "$.actions[0].owner: empty or too long",
+      "$.actions[0].owner: invalid choice"
+    ],
+    "validate": [
+      "$.actions[0].owner: empty or too long",
+      "$.actions[0].owner: invalid choice"
+    ],
+    "redacted_digest": "5b4d1d94766d04124cf9c4f2b272956a30ae9e1e5d7d4a94eaad5eea6ff81f42"
+  },
+  "actions.0.owner-wrong-6": {
+    "schema_problems": [
+      "$.actions[0].owner: expected string"
+    ],
+    "validate": [
+      "$.actions[0].owner: expected string"
+    ],
+    "redacted_digest": "1ab4c949806ee0f5516a4683e927e07811421231869df99bc3ed898c64fbdc68"
+  },
+  "actions.0.owner-wrong-7": {
+    "schema_problems": [
+      "$.actions[0].owner: expected string"
+    ],
+    "validate": [
+      "$.actions[0].owner: expected string"
+    ],
+    "redacted_digest": "d397d16fb107c9e67804184e637dde70c0cfbb8b5e90e160da5ea5bf04351499"
+  },
+  "actions.0.owner-missing": {
+    "schema_problems": [
+      "$.actions[0]: missing or unexpected fields"
+    ],
+    "validate": [
+      "$.actions[0]: missing or unexpected fields"
+    ],
+    "redacted_digest": "d398dc620d1a651ff50f750c3ed7569a483abfd56da94288f2860ac926fc08f1"
+  },
+  "actions.0.action-wrong-0": {
+    "schema_problems": [
+      "$.actions[0].action: expected string"
+    ],
+    "validate": [
+      "$.actions[0].action: expected string"
+    ],
+    "redacted_digest": "782b2c04cc9f3ec9683658b30129d1a4905a63626c2a377e99b3dad583a52165"
+  },
+  "actions.0.action-wrong-1": {
+    "schema_problems": [
+      "$.actions[0].action: expected string"
+    ],
+    "validate": [
+      "$.actions[0].action: expected string"
+    ],
+    "redacted_digest": "3f84049260f0041075a05c7b92a3ee7bcc36f8476d0d511d26d64777cdffcf6f"
+  },
+  "actions.0.action-wrong-2": {
+    "schema_problems": [
+      "$.actions[0].action: expected string"
+    ],
+    "validate": [
+      "$.actions[0].action: expected string"
+    ],
+    "redacted_digest": "b09229749624060ea3eea26507a358b49d58d65dc96636d1bd4839c3050405b7"
+  },
+  "actions.0.action-wrong-3": {
+    "schema_problems": [
+      "$.actions[0].action: expected string"
+    ],
+    "validate": [
+      "$.actions[0].action: expected string"
+    ],
+    "redacted_digest": "8ff603948a5b362cfdc28f497e43d637ebcd44fc58534f11eabf787f727c6d2c"
+  },
+  "actions.0.action-wrong-4": {
+    "schema_problems": [
+      "$.actions[0].action: empty or too long"
+    ],
+    "validate": [
+      "$.actions[0].action: empty or too long"
+    ],
+    "redacted_digest": "4bad8759c22e809b8865ab70d6432aa0187b57826296f4d8427bd20d16b2888d"
+  },
+  "actions.0.action-wrong-5": {
+    "schema_problems": [
+      "$.actions[0].action: empty or too long"
+    ],
+    "validate": [
+      "$.actions[0].action: empty or too long"
+    ],
+    "redacted_digest": "8126d91795b0ea2ca6a1d6fbfeba94b47aaa40ba028b4a6561b831103aeca5fe"
+  },
+  "actions.0.action-wrong-6": {
+    "schema_problems": [
+      "$.actions[0].action: expected string"
+    ],
+    "validate": [
+      "$.actions[0].action: expected string"
+    ],
+    "redacted_digest": "aa863df6c773838ae56cd8b8007e059ca9cba0bae345ee2c1ab6523dce4ea1f4"
+  },
+  "actions.0.action-wrong-7": {
+    "schema_problems": [
+      "$.actions[0].action: expected string"
+    ],
+    "validate": [
+      "$.actions[0].action: expected string"
+    ],
+    "redacted_digest": "4fdb34e0b476133cb54b3e5dd75765d547e2c7581364b89bf1fda3a471d3ccfb"
+  },
+  "actions.0.action-missing": {
+    "schema_problems": [
+      "$.actions[0]: missing or unexpected fields"
+    ],
+    "validate": [
+      "$.actions[0]: missing or unexpected fields"
+    ],
+    "redacted_digest": "f9d22844da58e635ac7437dd7b06382359bdfa1ca0f32dc7e0af9c3fa69490d1"
+  },
+  "actions.0.why-wrong-0": {
+    "schema_problems": [
+      "$.actions[0].why: expected string"
+    ],
+    "validate": [
+      "$.actions[0].why: expected string"
+    ],
+    "redacted_digest": "781bdf67d2aac13ae59ec3085e9c80eeb26898d5f9825debf6c7adc29417e4bf"
+  },
+  "actions.0.why-wrong-1": {
+    "schema_problems": [
+      "$.actions[0].why: expected string"
+    ],
+    "validate": [
+      "$.actions[0].why: expected string"
+    ],
+    "redacted_digest": "78c6020acafac88ef798ceac9b0e47b34fa8420e97c14b9849a3ad5d4bc8691c"
+  },
+  "actions.0.why-wrong-2": {
+    "schema_problems": [
+      "$.actions[0].why: expected string"
+    ],
+    "validate": [
+      "$.actions[0].why: expected string"
+    ],
+    "redacted_digest": "1a7b1361e491e23c98b3cbfc5b1fa4894763c6a31ff38b2b820aea7e224326f5"
+  },
+  "actions.0.why-wrong-3": {
+    "schema_problems": [
+      "$.actions[0].why: expected string"
+    ],
+    "validate": [
+      "$.actions[0].why: expected string"
+    ],
+    "redacted_digest": "357ec1f4a9ca27a312b5242fe0b4f0e9b98137d71bab9039ea4301299cef3db3"
+  },
+  "actions.0.why-wrong-4": {
+    "schema_problems": [
+      "$.actions[0].why: empty or too long"
+    ],
+    "validate": [
+      "$.actions[0].why: empty or too long"
+    ],
+    "redacted_digest": "dc53497332fca8f736fee105f747c0fd3451545b7bbadf00252e6be49b89ae1e"
+  },
+  "actions.0.why-wrong-5": {
+    "schema_problems": [
+      "$.actions[0].why: empty or too long"
+    ],
+    "validate": [
+      "$.actions[0].why: empty or too long"
+    ],
+    "redacted_digest": "37900e537ea887558ff4df30295bc8d4444761942d834d60f5254deba5e230c9"
+  },
+  "actions.0.why-wrong-6": {
+    "schema_problems": [
+      "$.actions[0].why: expected string"
+    ],
+    "validate": [
+      "$.actions[0].why: expected string"
+    ],
+    "redacted_digest": "4efbe231fe1c97e7db95d9110a49e789a774653813bd68055694e8c7eb5f2fda"
+  },
+  "actions.0.why-wrong-7": {
+    "schema_problems": [
+      "$.actions[0].why: expected string"
+    ],
+    "validate": [
+      "$.actions[0].why: expected string"
+    ],
+    "redacted_digest": "3b4936dffe1730a79d6a4684c5c197e64325df92bdf7d1a485210225be7e51e0"
+  },
+  "actions.0.why-missing": {
+    "schema_problems": [
+      "$.actions[0]: missing or unexpected fields"
+    ],
+    "validate": [
+      "$.actions[0]: missing or unexpected fields"
+    ],
+    "redacted_digest": "8819666b97887cb8b209c448cbbad085c2bd75b2ab7ea84bc93ba53a2a8c8739"
+  },
+  "extra": {
+    "schema_problems": [
+      "$: missing or unexpected fields"
+    ],
+    "validate": [
+      "$: missing or unexpected fields"
+    ],
+    "redacted_digest": "19db573bd694913f5102cb4a4c9ed430f7a5e92a6842445f53d4c8a7833399bb"
+  },
+  "nested-extra": {
+    "schema_problems": [
+      "$.likely[0]: missing or unexpected fields"
+    ],
+    "validate": [
+      "$.likely[0]: missing or unexpected fields"
+    ],
+    "redacted_digest": "953da39cbf084815a6264fbb6752bd669b202606fc67d63a2eff5a6d7c4f5ce6"
+  },
+  "long-summary": {
+    "schema_problems": [
+      "$.summary: empty or too long"
+    ],
+    "validate": [
+      "$.summary: empty or too long"
+    ],
+    "redacted_digest": "d2ea78b0b9fbc502d3b3fb36a102ef9416db29695607fd0c3fef4d0bd5306844"
+  },
+  "boundary-summary": {
+    "schema_problems": [],
+    "validate": [],
+    "redacted_digest": "67c73cb774aa56fde17cdc7d9cad01b64f11bbb2c7ae564bb278ee7253bd7716"
+  },
+  "unicode-summary": {
+    "schema_problems": [],
+    "validate": [],
+    "redacted_digest": "87be047f51b6e8f8f02922a5a55adeced6a06c0d0f6e27a0d1fff056a202c416"
+  },
+  "forbidden": {
+    "schema_problems": [],
+    "validate": [
+      "forbidden claim language"
+    ],
+    "redacted_digest": "46681ecac2e6f2049527afaa4ccd22e88a0ca9a8b503244c28cadccd67cc9789"
+  },
+  "private": {
+    "schema_problems": [],
+    "validate": [
+      "personal data or unsafe text"
+    ],
+    "redacted_digest": "f212944e80abb65ba649e8bbad40444267a2a68126a06b91c5a0bc815a912ba8"
+  },
+  "unknown-ref": {
+    "schema_problems": [],
+    "validate": [
+      "unknown evidence id",
+      "unknown evidence id"
+    ],
+    "redacted_digest": "af2e75003032281ca42aa7c2ab7314e4262c59eea9a543cea13169d92140db33"
+  },
+  "mixed-refs": {
+    "schema_problems": [
+      "$.likely[0].evidence[0]: expected string",
+      "$.likely[0].evidence[1]: expected string",
+      "$.likely[0].evidence[2]: expected string",
+      "$.likely[0].evidence[3]: expected string"
+    ],
+    "validate": [
+      "$.likely[0].evidence[0]: expected string",
+      "$.likely[0].evidence[1]: expected string",
+      "$.likely[0].evidence[2]: expected string",
+      "$.likely[0].evidence[3]: expected string",
+      "unknown evidence id",
+      "unknown evidence id",
+      "unknown evidence id",
+      "unknown evidence id",
+      "unknown evidence id"
+    ],
+    "redacted_digest": "126ed307c5b04aa024cb40e6600584f2a4cb0ebba39fd62faf158b0d5bf5325f"
+  },
+  "empty-evidence": {
+    "schema_problems": [
+      "$.likely[0].evidence: invalid item count"
+    ],
+    "validate": [
+      "$.likely[0].evidence: invalid item count"
+    ],
+    "redacted_digest": "90cafb1e5419816c00fc140a683650fa81667540d16a861648777158c0aebeea"
+  },
+  "bad-confidence": {
+    "schema_problems": [
+      "$.likely[0].confidence: invalid choice"
+    ],
+    "validate": [
+      "$.likely[0].confidence: invalid choice"
+    ],
+    "redacted_digest": "00147d91f5a190c0dc7b8cc05e4dc53e762a08694aec40427a63c7cd5ea5e0f2"
+  },
+  "bad-owner": {
+    "schema_problems": [
+      "$.actions[0].owner: invalid choice"
+    ],
+    "validate": [
+      "$.actions[0].owner: invalid choice"
+    ],
+    "redacted_digest": "332f4dc7899e349262cd27993cf295d6de0efde58746cb4f0eaba79b586bd0b6"
+  },
+  "private-key": {
+    "schema_problems": [
+      "$: missing or unexpected fields"
+    ],
+    "validate": [
+      "$: missing or unexpected fields",
+      "personal data or unsafe text"
+    ],
+    "redacted_digest": "6ed8eab239c75984c7e8b3bedc1f2882375892286be55c9fb5910c271307557e"
+  },
+  "extra-forbidden": {
+    "schema_problems": [
+      "$: missing or unexpected fields"
+    ],
+    "validate": [
+      "$: missing or unexpected fields",
+      "forbidden claim language"
+    ],
+    "redacted_digest": "9f0bfd62859f8a55932d74ae490025f95529a799a5457ddc90f8f38d04b9f3ac"
+  },
+  "likely-count-0": {
+    "schema_problems": [],
+    "validate": [],
+    "redacted_digest": "6ce8ab87475cc8f1e539cbbffc628d0fd7fa88a7c340c8b5e37a95482dc4afd8"
+  },
+  "likely-count-5": {
+    "schema_problems": [],
+    "validate": [],
+    "redacted_digest": "af89bc955e7aa8cde3f91fdedd6549e65b86ad39e8e8b6bdf5b2b5196a5a063d"
+  },
+  "likely-count-6": {
+    "schema_problems": [
+      "$.likely: invalid item count"
+    ],
+    "validate": [
+      "$.likely: invalid item count"
+    ],
+    "redacted_digest": "9a8fa8d909abcdfbd0ee33c1da960872fc8bdbca33b37f3b379e840102c427a4"
+  },
+  "actions-count-0": {
+    "schema_problems": [],
+    "validate": [],
+    "redacted_digest": "7f4eb7f23ffd5c76b2123ed8626f3822e4941e09763d6bee9b5d878b1b0ffcb8"
+  },
+  "actions-count-5": {
+    "schema_problems": [],
+    "validate": [],
+    "redacted_digest": "f871117f1afa9ef7629a73f34f6a560c003e16f4e61795b36f63de588458661c"
+  },
+  "actions-count-6": {
+    "schema_problems": [
+      "$.actions: invalid item count"
+    ],
+    "validate": [
+      "$.actions: invalid item count"
+    ],
+    "redacted_digest": "aa576f87d7dfc327c13822c53f97ac32386f04c3ad0a3055ec25f86e39b69e16"
+  },
+  "both-empty": {
+    "schema_problems": [],
+    "validate": [
+      "likely and undetermined cannot both be empty"
+    ],
+    "redacted_digest": "50827287124b8f02c198dea15293096f09da0ae5c4af7bf37fb85930a2bee726"
+  },
+  "ordered-problems": {
+    "schema_problems": [
+      "$: missing or unexpected fields",
+      "$.likely[0].claim: expected string",
+      "$.likely[0].evidence[0]: expected string",
+      "$.actions[0].owner: empty or too long",
+      "$.actions[0].owner: invalid choice"
+    ],
+    "validate": [
+      "$: missing or unexpected fields",
+      "$.likely[0].claim: expected string",
+      "$.likely[0].evidence[0]: expected string",
+      "$.actions[0].owner: empty or too long",
+      "$.actions[0].owner: invalid choice",
+      "forbidden claim language",
+      "personal data or unsafe text",
+      "unknown evidence id",
+      "evidence call did not succeed: t1",
+      "evidence call did not succeed: t2",
+      "unknown evidence id"
+    ],
+    "redacted_digest": "f65cc3fbb230e5aee920b80d3ba293e8b235bebed1ee26e1491dcb6ecd99503f"
+  },
+  "no-log": {
+    "schema_problems": [],
+    "validate": [
+      "unknown evidence id",
+      "unknown evidence id"
+    ],
+    "redacted_digest": "6ed8eab239c75984c7e8b3bedc1f2882375892286be55c9fb5910c271307557e"
+  },
+  "failed-evidence": {
+    "schema_problems": [],
+    "validate": [
+      "evidence call did not succeed: t1",
+      "evidence call did not succeed: t2"
+    ],
+    "redacted_digest": "6ed8eab239c75984c7e8b3bedc1f2882375892286be55c9fb5910c271307557e"
+  },
+  "duplicate-last-ok": {
+    "schema_problems": [],
+    "validate": [],
+    "redacted_digest": "6ed8eab239c75984c7e8b3bedc1f2882375892286be55c9fb5910c271307557e"
+  },
+  "duplicate-last-error": {
+    "schema_problems": [],
+    "validate": [
+      "evidence call did not succeed: t1"
+    ],
+    "redacted_digest": "6ed8eab239c75984c7e8b3bedc1f2882375892286be55c9fb5910c271307557e"
+  },
+  "missing-id": {
+    "schema_problems": [],
+    "validate": [
+      "KeyError",
+      "'id'"
+    ],
+    "redacted_digest": "6ed8eab239c75984c7e8b3bedc1f2882375892286be55c9fb5910c271307557e"
+  },
+  "missing-status": {
+    "schema_problems": [],
+    "validate": [
+      "KeyError",
+      "'status'"
+    ],
+    "redacted_digest": "6ed8eab239c75984c7e8b3bedc1f2882375892286be55c9fb5910c271307557e"
+  },
+  "unhashable-id": {
+    "schema_problems": [],
+    "validate": [
+      "TypeError",
+      "unhashable type: 'list'"
+    ],
+    "redacted_digest": "6ed8eab239c75984c7e8b3bedc1f2882375892286be55c9fb5910c271307557e"
+  },
+  "numeric-status": {
+    "schema_problems": [],
+    "validate": [
+      "evidence call did not succeed: t1",
+      "evidence call did not succeed: t2"
+    ],
+    "redacted_digest": "6ed8eab239c75984c7e8b3bedc1f2882375892286be55c9fb5910c271307557e"
+  },
+  "nonstring-key": {
+    "schema_problems": [
+      "$: missing or unexpected fields"
+    ],
+    "validate": [
+      "AttributeError",
+      "'int' object has no attribute 'lower'"
+    ]
+  }
+}

@@ -1,0 +1,4981 @@
+[
+  {
+    "args": {
+      "window": {
+        "start": "2026-09-10T09:00:00-07:00",
+        "end": "2026-09-10T10:00:00-07:00"
+      }
+    },
+    "result": {
+      "rows": [
+        {
+          "time": "2026-09-10T09:00:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 34,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 912,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 6,
+              "purchase_median_lag_seconds": 3.5,
+              "tick": 1789056000
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 34,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 912,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 6,
+                "median_lag_seconds": 3.5,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 68,
+            "pageviews_30m": 71,
+            "pageviews_expected": 421,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789056000
+          }
+        },
+        {
+          "time": "2026-09-10T09:05:00-07:00",
+          "detector": "cvr",
+          "values": {
+            "baseline_days": 0,
+            "baseline_state": "insufficient_history",
+            "calibration_eligible": false,
+            "cohort": 1169,
+            "converted": 0,
+            "detector": "cvr",
+            "expected": null,
+            "mode": "strict",
+            "mode_label": "contract result of record",
+            "numerator_availability": "unavailable_order_id_defect",
+            "p0": null,
+            "phi": null,
+            "rate": 0.0,
+            "raw_z": null,
+            "severity": null,
+            "state": "held",
+            "tick": 1789056300,
+            "time": "2026-09-10T09:05:00-07:00",
+            "unfiltered": {
+              "cohort_all": 1209,
+              "conv_any_all": 54,
+              "conv_eg_all": 0,
+              "excl_meta": 21,
+              "excl_nonus": 19,
+              "excl_screen": 0,
+              "protection_diff": 0
+            }
+          }
+        },
+        {
+          "time": "2026-09-10T09:05:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 34,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 872,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 9,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789056300
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 34,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 872,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 9,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 68,
+            "pageviews_30m": 73,
+            "pageviews_expected": 415,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789056300
+          }
+        },
+        {
+          "time": "2026-09-10T09:05:00-07:00",
+          "detector": "traffic",
+          "values": {
+            "detector": "traffic",
+            "diagnostics": {
+              "page": [
+                [
+                  "https://deals.beautyco.example/eg10-main-shopify",
+                  877,
+                  0
+                ],
+                [
+                  "https://deals.beautyco.example/eg41-bof",
+                  291,
+                  0
+                ],
+                [
+                  "https://deals.beautyco.example/eg41-bof-otp-gifts",
+                  1,
+                  0
+                ]
+              ],
+              "utm_campaign": [
+                [
+                  "Male - EyeG - TOF - Bidcap",
+                  314,
+                  0
+                ],
+                [
+                  "TOF - EyeG - #2 SCALING - TOP ADS - USA - CBO",
+                  246,
+                  0
+                ],
+                [
+                  "BOF - EyeG - Retargeting - USA - CBO",
+                  218,
+                  0
+                ],
+                [
+                  "Credibility - EyeG - INFLUENCERS - USA - CBO - NEW PIXEL EVENT - existingcustomerpurchase",
+                  125,
+                  0
+                ],
+                [
+                  "EyeG - USA - TOF - CREATIVE TESTING - ABO",
+                  54,
+                  0
+                ]
+              ]
+            },
+            "direction": "collapse",
+            "expected": 679,
+            "mode": "strict",
+            "mode_label": "contract result of record",
+            "ratio": 0.3328424153166421,
+            "severity": "P2",
+            "state": "alert",
+            "tick": 1789056300,
+            "time": "2026-09-10T09:05:00-07:00",
+            "visitors": 226
+          }
+        },
+        {
+          "time": "2026-09-10T09:10:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 34,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 837,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 9,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789056600
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 34,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 837,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 9,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 66,
+            "pageviews_30m": 72,
+            "pageviews_expected": 415,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789056600
+          }
+        },
+        {
+          "time": "2026-09-10T09:15:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 44,
+              "cart_median_lag_seconds": 3.0,
+              "pageview_deliveries": 824,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 6,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789056900
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 44,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 824,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 6,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 63,
+            "pageviews_30m": 79,
+            "pageviews_expected": 400,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789056900
+          }
+        },
+        {
+          "time": "2026-09-10T09:20:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 39,
+              "cart_median_lag_seconds": 3.0,
+              "pageview_deliveries": 821,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 4,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789057200
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 39,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 821,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 4,
+                "median_lag_seconds": null,
+                "state": "unavailable"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 61,
+            "pageviews_30m": 81,
+            "pageviews_expected": 428,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789057200
+          }
+        },
+        {
+          "time": "2026-09-10T09:25:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 32,
+              "cart_median_lag_seconds": 2.5,
+              "pageview_deliveries": 831,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 4,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789057500
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 32,
+                "median_lag_seconds": 2.5,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 831,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 4,
+                "median_lag_seconds": null,
+                "state": "unavailable"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 61,
+            "pageviews_30m": 76,
+            "pageviews_expected": 399,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789057500
+          }
+        },
+        {
+          "time": "2026-09-10T09:30:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 29,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 832,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 6,
+              "purchase_median_lag_seconds": 3.5,
+              "tick": 1789057800
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 29,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 832,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 6,
+                "median_lag_seconds": 3.5,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 60,
+            "pageviews_30m": 72,
+            "pageviews_expected": 403,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789057800
+          }
+        },
+        {
+          "time": "2026-09-10T09:35:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 41,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 890,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 5,
+              "purchase_median_lag_seconds": 4.0,
+              "tick": 1789058100
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 41,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 890,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 5,
+                "median_lag_seconds": 4.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 58,
+            "pageviews_30m": 71,
+            "pageviews_expected": 394,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789058100
+          }
+        },
+        {
+          "time": "2026-09-10T09:40:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 44,
+              "cart_median_lag_seconds": 3.0,
+              "pageview_deliveries": 915,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 6,
+              "purchase_median_lag_seconds": 3.5,
+              "tick": 1789058400
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 44,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 915,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 6,
+                "median_lag_seconds": 3.5,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 59,
+            "pageviews_30m": 77,
+            "pageviews_expected": 385,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789058400
+          }
+        },
+        {
+          "time": "2026-09-10T09:45:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 35,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 885,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 3,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789058700
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 35,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 885,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 3,
+                "median_lag_seconds": null,
+                "state": "unavailable"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 59,
+            "pageviews_30m": 68,
+            "pageviews_expected": 403,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789058700
+          }
+        },
+        {
+          "time": "2026-09-10T09:50:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 23,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 800,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 4,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789059000
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 23,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 800,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 4,
+                "median_lag_seconds": null,
+                "state": "unavailable"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 58,
+            "pageviews_30m": 67,
+            "pageviews_expected": 388,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789059000
+          }
+        },
+        {
+          "time": "2026-09-10T09:55:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 18,
+              "cart_median_lag_seconds": 3.0,
+              "pageview_deliveries": 752,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 2,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789059300
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 18,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 752,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 2,
+                "median_lag_seconds": null,
+                "state": "unavailable"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 57,
+            "pageviews_30m": 61,
+            "pageviews_expected": 380,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789059300
+          }
+        },
+        {
+          "time": "2026-09-10T10:00:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 37,
+              "cart_median_lag_seconds": 3.0,
+              "pageview_deliveries": 778,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 5,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789059600
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 37,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 778,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 5,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 55,
+            "pageviews_30m": 55,
+            "pageviews_expected": 369,
+            "reasons": [
+              "capture_unavailable_order_id_defect",
+              "pageview_loss_availability_check"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789059600
+          }
+        }
+      ],
+      "scope": "Reconstructed monitor checks; historical API polling success is simulated. Later rows are retrospective. Human disruption annotations omitted."
+    },
+    "source": "replay/evidence replay/output/strict-checks.tsv",
+    "recorded": false
+  },
+  {
+    "args": {
+      "window": {
+        "start": "2026-09-10T06:05:00-07:00",
+        "end": "2026-09-10T12:05:00-07:00"
+      }
+    },
+    "result": {
+      "rows": [
+        {
+          "time": "2026-09-10T06:05:00-07:00",
+          "detector": "cvr",
+          "values": {
+            "baseline_days": 0,
+            "baseline_state": "insufficient_history",
+            "calibration_eligible": false,
+            "cohort": 981,
+            "converted": 0,
+            "detector": "cvr",
+            "expected": null,
+            "mode": "strict",
+            "mode_label": "contract result of record",
+            "numerator_availability": "unavailable_order_id_defect",
+            "p0": null,
+            "phi": null,
+            "rate": 0.0,
+            "raw_z": null,
+            "severity": null,
+            "state": "held",
+            "tick": 1789045500,
+            "time": "2026-09-10T06:05:00-07:00",
+            "unfiltered": {
+              "cohort_all": 1015,
+              "conv_any_all": 55,
+              "conv_eg_all": 0,
+              "excl_meta": 19,
+              "excl_nonus": 15,
+              "excl_screen": 0,
+              "protection_diff": 0
+            }
+          }
+        },
+        {
+          "time": "2026-09-10T06:05:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 52,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 1165,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 9,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789045500
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 52,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 1165,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 9,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 61,
+            "pageviews_30m": 332,
+            "pageviews_expected": 585,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789045500
+          }
+        },
+        {
+          "time": "2026-09-10T06:05:00-07:00",
+          "detector": "traffic",
+          "values": {
+            "detector": "traffic",
+            "direction": null,
+            "expected": 761,
+            "mode": "strict",
+            "mode_label": "contract result of record",
+            "ratio": 0.580814717477004,
+            "severity": null,
+            "state": "ok",
+            "tick": 1789045500,
+            "time": "2026-09-10T06:05:00-07:00",
+            "visitors": 442
+          }
+        },
+        {
+          "time": "2026-09-10T06:10:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 52,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 1128,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 9,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789045800
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 52,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 1128,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 9,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 64,
+            "pageviews_30m": 335,
+            "pageviews_expected": 594,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789045800
+          }
+        },
+        {
+          "time": "2026-09-10T06:15:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 42,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 1068,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 9,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789046100
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 42,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 1068,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 9,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 67,
+            "pageviews_30m": 326,
+            "pageviews_expected": 579,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789046100
+          }
+        },
+        {
+          "time": "2026-09-10T06:20:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 42,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 1150,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 10,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789046400
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 42,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 1150,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 10,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 68,
+            "pageviews_30m": 337,
+            "pageviews_expected": 583,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789046400
+          }
+        },
+        {
+          "time": "2026-09-10T06:25:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 33,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 1180,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 7,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789046700
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 33,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 1180,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 7,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 68,
+            "pageviews_30m": 335,
+            "pageviews_expected": 584,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789046700
+          }
+        },
+        {
+          "time": "2026-09-10T06:30:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 31,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 1264,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 6,
+              "purchase_median_lag_seconds": 4.0,
+              "tick": 1789047000
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 31,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 1264,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 6,
+                "median_lag_seconds": 4.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 69,
+            "pageviews_30m": 340,
+            "pageviews_expected": 579,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789047000
+          }
+        },
+        {
+          "time": "2026-09-10T06:35:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 31,
+              "cart_median_lag_seconds": 3.0,
+              "pageview_deliveries": 1243,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 5,
+              "purchase_median_lag_seconds": 4.0,
+              "tick": 1789047300
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 31,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 1243,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 5,
+                "median_lag_seconds": 4.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 70,
+            "pageviews_30m": 332,
+            "pageviews_expected": 587,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789047300
+          }
+        },
+        {
+          "time": "2026-09-10T06:40:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 38,
+              "cart_median_lag_seconds": 3.0,
+              "pageview_deliveries": 1230,
+              "pageview_median_lag_seconds": 1.0,
+              "purchase_deliveries": 5,
+              "purchase_median_lag_seconds": 4.0,
+              "tick": 1789047600
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 38,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 1230,
+                "median_lag_seconds": 1.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 5,
+                "median_lag_seconds": 4.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 69,
+            "pageviews_30m": 318,
+            "pageviews_expected": 584,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789047600
+          }
+        },
+        {
+          "time": "2026-09-10T06:45:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 37,
+              "cart_median_lag_seconds": 3.0,
+              "pageview_deliveries": 1212,
+              "pageview_median_lag_seconds": 1.0,
+              "purchase_deliveries": 4,
+              "purchase_median_lag_seconds": 3.5,
+              "tick": 1789047900
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 37,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 1212,
+                "median_lag_seconds": 1.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 4,
+                "median_lag_seconds": null,
+                "state": "unavailable"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 67,
+            "pageviews_30m": 347,
+            "pageviews_expected": 588,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789047900
+          }
+        },
+        {
+          "time": "2026-09-10T06:50:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 34,
+              "cart_median_lag_seconds": 3.0,
+              "pageview_deliveries": 1170,
+              "pageview_median_lag_seconds": 1.0,
+              "purchase_deliveries": 4,
+              "purchase_median_lag_seconds": 3.5,
+              "tick": 1789048200
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 34,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 1170,
+                "median_lag_seconds": 1.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 4,
+                "median_lag_seconds": null,
+                "state": "unavailable"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 68,
+            "pageviews_30m": 337,
+            "pageviews_expected": 608,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789048200
+          }
+        },
+        {
+          "time": "2026-09-10T06:55:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 28,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 1146,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 6,
+              "purchase_median_lag_seconds": 4.0,
+              "tick": 1789048500
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 28,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 1146,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 6,
+                "median_lag_seconds": 4.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 68,
+            "pageviews_30m": 338,
+            "pageviews_expected": 610,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789048500
+          }
+        },
+        {
+          "time": "2026-09-10T07:00:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 33,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 1090,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 8,
+              "purchase_median_lag_seconds": 4.0,
+              "tick": 1789048800
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 33,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 1090,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 8,
+                "median_lag_seconds": 4.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 71,
+            "pageviews_30m": 324,
+            "pageviews_expected": 607,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789048800
+          }
+        },
+        {
+          "time": "2026-09-10T07:05:00-07:00",
+          "detector": "cvr",
+          "values": {
+            "baseline_days": 0,
+            "baseline_state": "insufficient_history",
+            "calibration_eligible": false,
+            "cohort": 1214,
+            "converted": 0,
+            "detector": "cvr",
+            "expected": null,
+            "mode": "strict",
+            "mode_label": "contract result of record",
+            "numerator_availability": "unavailable_order_id_defect",
+            "p0": null,
+            "phi": null,
+            "rate": 0.0,
+            "raw_z": null,
+            "severity": null,
+            "state": "held",
+            "tick": 1789049100,
+            "time": "2026-09-10T07:05:00-07:00",
+            "unfiltered": {
+              "cohort_all": 1257,
+              "conv_any_all": 68,
+              "conv_eg_all": 0,
+              "excl_meta": 20,
+              "excl_nonus": 23,
+              "excl_screen": 0,
+              "protection_diff": 0
+            }
+          }
+        },
+        {
+          "time": "2026-09-10T07:05:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 32,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 1034,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 9,
+              "purchase_median_lag_seconds": 4.0,
+              "tick": 1789049100
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 32,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 1034,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 9,
+                "median_lag_seconds": 4.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 73,
+            "pageviews_30m": 323,
+            "pageviews_expected": 607,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789049100
+          }
+        },
+        {
+          "time": "2026-09-10T07:05:00-07:00",
+          "detector": "traffic",
+          "values": {
+            "detector": "traffic",
+            "direction": null,
+            "expected": 820,
+            "mode": "strict",
+            "mode_label": "contract result of record",
+            "ratio": 0.5829268292682926,
+            "severity": null,
+            "state": "ok",
+            "tick": 1789049100,
+            "time": "2026-09-10T07:05:00-07:00",
+            "visitors": 478
+          }
+        },
+        {
+          "time": "2026-09-10T07:10:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 33,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 1062,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 9,
+              "purchase_median_lag_seconds": 4.0,
+              "tick": 1789049400
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 33,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 1062,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 9,
+                "median_lag_seconds": 4.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 74,
+            "pageviews_30m": 339,
+            "pageviews_expected": 596,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789049400
+          }
+        },
+        {
+          "time": "2026-09-10T07:15:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 39,
+              "cart_median_lag_seconds": 3.0,
+              "pageview_deliveries": 1025,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 9,
+              "purchase_median_lag_seconds": 4.0,
+              "tick": 1789049700
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 39,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 1025,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 9,
+                "median_lag_seconds": 4.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 76,
+            "pageviews_30m": 328,
+            "pageviews_expected": 577,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789049700
+          }
+        },
+        {
+          "time": "2026-09-10T07:20:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 40,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 1053,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 8,
+              "purchase_median_lag_seconds": 4.0,
+              "tick": 1789050000
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 40,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 1053,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 8,
+                "median_lag_seconds": 4.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 76,
+            "pageviews_30m": 341,
+            "pageviews_expected": 565,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789050000
+          }
+        },
+        {
+          "time": "2026-09-10T07:25:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 41,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 985,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 7,
+              "purchase_median_lag_seconds": 4.0,
+              "tick": 1789050300
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 41,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 985,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 7,
+                "median_lag_seconds": 4.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 76,
+            "pageviews_30m": 355,
+            "pageviews_expected": 561,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789050300
+          }
+        },
+        {
+          "time": "2026-09-10T07:30:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 29,
+              "cart_median_lag_seconds": 3.0,
+              "pageview_deliveries": 973,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 4,
+              "purchase_median_lag_seconds": 4.0,
+              "tick": 1789050600
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 29,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 973,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 4,
+                "median_lag_seconds": null,
+                "state": "unavailable"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 74,
+            "pageviews_30m": 355,
+            "pageviews_expected": 587,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789050600
+          }
+        },
+        {
+          "time": "2026-09-10T07:35:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 38,
+              "cart_median_lag_seconds": 3.0,
+              "pageview_deliveries": 978,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 3,
+              "purchase_median_lag_seconds": 4.0,
+              "tick": 1789050900
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 38,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 978,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 3,
+                "median_lag_seconds": null,
+                "state": "unavailable"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 75,
+            "pageviews_30m": 382,
+            "pageviews_expected": 612,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789050900
+          }
+        },
+        {
+          "time": "2026-09-10T07:40:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 46,
+              "cart_median_lag_seconds": 3.0,
+              "pageview_deliveries": 1074,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 8,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789051200
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 46,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 1074,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 8,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 80,
+            "pageviews_30m": 403,
+            "pageviews_expected": 626,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789051200
+          }
+        },
+        {
+          "time": "2026-09-10T07:45:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 61,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 1191,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 12,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789051500
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 61,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 1191,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 12,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 78,
+            "pageviews_30m": 415,
+            "pageviews_expected": 631,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789051500
+          }
+        },
+        {
+          "time": "2026-09-10T07:50:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 50,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 1292,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 14,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789051800
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 50,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 1292,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 14,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 80,
+            "pageviews_30m": 423,
+            "pageviews_expected": 633,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789051800
+          }
+        },
+        {
+          "time": "2026-09-10T07:55:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 44,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 1271,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 8,
+              "purchase_median_lag_seconds": 3.5,
+              "tick": 1789052100
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 44,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 1271,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 8,
+                "median_lag_seconds": 3.5,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 76,
+            "pageviews_30m": 430,
+            "pageviews_expected": 651,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789052100
+          }
+        },
+        {
+          "time": "2026-09-10T08:00:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 35,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 1193,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 10,
+              "purchase_median_lag_seconds": 3.5,
+              "tick": 1789052400
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 35,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 1193,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 10,
+                "median_lag_seconds": 3.5,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 79,
+            "pageviews_30m": 453,
+            "pageviews_expected": 631,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789052400
+          }
+        },
+        {
+          "time": "2026-09-10T08:05:00-07:00",
+          "detector": "cvr",
+          "values": {
+            "baseline_days": 0,
+            "baseline_state": "insufficient_history",
+            "calibration_eligible": false,
+            "cohort": 1380,
+            "converted": 0,
+            "detector": "cvr",
+            "expected": null,
+            "mode": "strict",
+            "mode_label": "contract result of record",
+            "numerator_availability": "unavailable_order_id_defect",
+            "p0": null,
+            "phi": null,
+            "rate": 0.0,
+            "raw_z": null,
+            "severity": null,
+            "state": "held",
+            "tick": 1789052700,
+            "time": "2026-09-10T08:05:00-07:00",
+            "unfiltered": {
+              "cohort_all": 1417,
+              "conv_any_all": 69,
+              "conv_eg_all": 0,
+              "excl_meta": 16,
+              "excl_nonus": 21,
+              "excl_screen": 0,
+              "protection_diff": 0
+            }
+          }
+        },
+        {
+          "time": "2026-09-10T08:05:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 34,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 1028,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 10,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789052700
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 34,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 1028,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 10,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 77,
+            "pageviews_30m": 416,
+            "pageviews_expected": 578,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789052700
+          }
+        },
+        {
+          "time": "2026-09-10T08:05:00-07:00",
+          "detector": "traffic",
+          "values": {
+            "detector": "traffic",
+            "direction": null,
+            "expected": 828,
+            "mode": "strict",
+            "mode_label": "contract result of record",
+            "ratio": 0.6666666666666666,
+            "severity": null,
+            "state": "ok",
+            "tick": 1789052700,
+            "time": "2026-09-10T08:05:00-07:00",
+            "visitors": 552
+          }
+        },
+        {
+          "time": "2026-09-10T08:10:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 59,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 961,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 12,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789053000
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 59,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 961,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 12,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 78,
+            "pageviews_30m": 399,
+            "pageviews_expected": 568,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789053000
+          }
+        },
+        {
+          "time": "2026-09-10T08:15:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 87,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 963,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 12,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789053300
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 87,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 963,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 12,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 80,
+            "pageviews_30m": 391,
+            "pageviews_expected": 546,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789053300
+          }
+        },
+        {
+          "time": "2026-09-10T08:20:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 97,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 1007,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 11,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789053600
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 97,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 1007,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 11,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 80,
+            "pageviews_30m": 376,
+            "pageviews_expected": 545,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789053600
+          }
+        },
+        {
+          "time": "2026-09-10T08:25:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 68,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 1017,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 11,
+              "purchase_median_lag_seconds": 4.0,
+              "tick": 1789053900
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 68,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 1017,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 11,
+                "median_lag_seconds": 4.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 78,
+            "pageviews_30m": 317,
+            "pageviews_expected": 526,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789053900
+          }
+        },
+        {
+          "time": "2026-09-10T08:30:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 46,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 981,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 7,
+              "purchase_median_lag_seconds": 4.0,
+              "tick": 1789054200
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 46,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 981,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 7,
+                "median_lag_seconds": 4.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 76,
+            "pageviews_30m": 247,
+            "pageviews_expected": 502,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789054200
+          }
+        },
+        {
+          "time": "2026-09-10T08:35:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 53,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 974,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 4,
+              "purchase_median_lag_seconds": 4.0,
+              "tick": 1789054500
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 53,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 974,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 4,
+                "median_lag_seconds": null,
+                "state": "unavailable"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 74,
+            "pageviews_30m": 215,
+            "pageviews_expected": 524,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789054500
+          }
+        },
+        {
+          "time": "2026-09-10T08:40:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 62,
+              "cart_median_lag_seconds": 1.5,
+              "pageview_deliveries": 945,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 4,
+              "purchase_median_lag_seconds": 3.5,
+              "tick": 1789054800
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 62,
+                "median_lag_seconds": 1.5,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 945,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 4,
+                "median_lag_seconds": null,
+                "state": "unavailable"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 71,
+            "pageviews_30m": 160,
+            "pageviews_expected": 494,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789054800
+          }
+        },
+        {
+          "time": "2026-09-10T08:45:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 70,
+              "cart_median_lag_seconds": 3.0,
+              "pageview_deliveries": 950,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 5,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789055100
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 70,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 950,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 5,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 72,
+            "pageviews_30m": 99,
+            "pageviews_expected": 471,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789055100
+          }
+        },
+        {
+          "time": "2026-09-10T08:50:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 53,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 945,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 5,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789055400
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 53,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 945,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 5,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 69,
+            "pageviews_30m": 56,
+            "pageviews_expected": 464,
+            "reasons": [
+              "capture_unavailable_order_id_defect",
+              "pageview_loss_availability_check"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789055400
+          }
+        },
+        {
+          "time": "2026-09-10T08:55:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 55,
+              "cart_median_lag_seconds": 3.0,
+              "pageview_deliveries": 963,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 5,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789055700
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 55,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 963,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 5,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 69,
+            "pageviews_30m": 62,
+            "pageviews_expected": 442,
+            "reasons": [
+              "capture_unavailable_order_id_defect",
+              "pageview_loss_availability_check"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789055700
+          }
+        },
+        {
+          "time": "2026-09-10T09:00:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 34,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 912,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 6,
+              "purchase_median_lag_seconds": 3.5,
+              "tick": 1789056000
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 34,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 912,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 6,
+                "median_lag_seconds": 3.5,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 68,
+            "pageviews_30m": 71,
+            "pageviews_expected": 421,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789056000
+          }
+        },
+        {
+          "time": "2026-09-10T09:05:00-07:00",
+          "detector": "cvr",
+          "values": {
+            "baseline_days": 0,
+            "baseline_state": "insufficient_history",
+            "calibration_eligible": false,
+            "cohort": 1169,
+            "converted": 0,
+            "detector": "cvr",
+            "expected": null,
+            "mode": "strict",
+            "mode_label": "contract result of record",
+            "numerator_availability": "unavailable_order_id_defect",
+            "p0": null,
+            "phi": null,
+            "rate": 0.0,
+            "raw_z": null,
+            "severity": null,
+            "state": "held",
+            "tick": 1789056300,
+            "time": "2026-09-10T09:05:00-07:00",
+            "unfiltered": {
+              "cohort_all": 1209,
+              "conv_any_all": 54,
+              "conv_eg_all": 0,
+              "excl_meta": 21,
+              "excl_nonus": 19,
+              "excl_screen": 0,
+              "protection_diff": 0
+            }
+          }
+        },
+        {
+          "time": "2026-09-10T09:05:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 34,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 872,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 9,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789056300
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 34,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 872,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 9,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 68,
+            "pageviews_30m": 73,
+            "pageviews_expected": 415,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789056300
+          }
+        },
+        {
+          "time": "2026-09-10T09:05:00-07:00",
+          "detector": "traffic",
+          "values": {
+            "detector": "traffic",
+            "diagnostics": {
+              "page": [
+                [
+                  "https://deals.beautyco.example/eg10-main-shopify",
+                  877,
+                  0
+                ],
+                [
+                  "https://deals.beautyco.example/eg41-bof",
+                  291,
+                  0
+                ],
+                [
+                  "https://deals.beautyco.example/eg41-bof-otp-gifts",
+                  1,
+                  0
+                ]
+              ],
+              "utm_campaign": [
+                [
+                  "Male - EyeG - TOF - Bidcap",
+                  314,
+                  0
+                ],
+                [
+                  "TOF - EyeG - #2 SCALING - TOP ADS - USA - CBO",
+                  246,
+                  0
+                ],
+                [
+                  "BOF - EyeG - Retargeting - USA - CBO",
+                  218,
+                  0
+                ],
+                [
+                  "Credibility - EyeG - INFLUENCERS - USA - CBO - NEW PIXEL EVENT - existingcustomerpurchase",
+                  125,
+                  0
+                ],
+                [
+                  "EyeG - USA - TOF - CREATIVE TESTING - ABO",
+                  54,
+                  0
+                ]
+              ]
+            },
+            "direction": "collapse",
+            "expected": 679,
+            "mode": "strict",
+            "mode_label": "contract result of record",
+            "ratio": 0.3328424153166421,
+            "severity": "P2",
+            "state": "alert",
+            "tick": 1789056300,
+            "time": "2026-09-10T09:05:00-07:00",
+            "visitors": 226
+          }
+        },
+        {
+          "time": "2026-09-10T09:10:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 34,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 837,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 9,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789056600
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 34,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 837,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 9,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 66,
+            "pageviews_30m": 72,
+            "pageviews_expected": 415,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789056600
+          }
+        },
+        {
+          "time": "2026-09-10T09:15:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 44,
+              "cart_median_lag_seconds": 3.0,
+              "pageview_deliveries": 824,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 6,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789056900
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 44,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 824,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 6,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 63,
+            "pageviews_30m": 79,
+            "pageviews_expected": 400,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789056900
+          }
+        },
+        {
+          "time": "2026-09-10T09:20:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 39,
+              "cart_median_lag_seconds": 3.0,
+              "pageview_deliveries": 821,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 4,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789057200
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 39,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 821,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 4,
+                "median_lag_seconds": null,
+                "state": "unavailable"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 61,
+            "pageviews_30m": 81,
+            "pageviews_expected": 428,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789057200
+          }
+        },
+        {
+          "time": "2026-09-10T09:25:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 32,
+              "cart_median_lag_seconds": 2.5,
+              "pageview_deliveries": 831,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 4,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789057500
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 32,
+                "median_lag_seconds": 2.5,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 831,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 4,
+                "median_lag_seconds": null,
+                "state": "unavailable"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 61,
+            "pageviews_30m": 76,
+            "pageviews_expected": 399,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789057500
+          }
+        },
+        {
+          "time": "2026-09-10T09:30:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 29,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 832,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 6,
+              "purchase_median_lag_seconds": 3.5,
+              "tick": 1789057800
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 29,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 832,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 6,
+                "median_lag_seconds": 3.5,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 60,
+            "pageviews_30m": 72,
+            "pageviews_expected": 403,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789057800
+          }
+        },
+        {
+          "time": "2026-09-10T09:35:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 41,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 890,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 5,
+              "purchase_median_lag_seconds": 4.0,
+              "tick": 1789058100
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 41,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 890,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 5,
+                "median_lag_seconds": 4.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 58,
+            "pageviews_30m": 71,
+            "pageviews_expected": 394,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789058100
+          }
+        },
+        {
+          "time": "2026-09-10T09:40:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 44,
+              "cart_median_lag_seconds": 3.0,
+              "pageview_deliveries": 915,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 6,
+              "purchase_median_lag_seconds": 3.5,
+              "tick": 1789058400
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 44,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 915,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 6,
+                "median_lag_seconds": 3.5,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 59,
+            "pageviews_30m": 77,
+            "pageviews_expected": 385,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789058400
+          }
+        },
+        {
+          "time": "2026-09-10T09:45:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 35,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 885,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 3,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789058700
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 35,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 885,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 3,
+                "median_lag_seconds": null,
+                "state": "unavailable"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 59,
+            "pageviews_30m": 68,
+            "pageviews_expected": 403,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789058700
+          }
+        },
+        {
+          "time": "2026-09-10T09:50:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 23,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 800,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 4,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789059000
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 23,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 800,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 4,
+                "median_lag_seconds": null,
+                "state": "unavailable"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 58,
+            "pageviews_30m": 67,
+            "pageviews_expected": 388,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789059000
+          }
+        },
+        {
+          "time": "2026-09-10T09:55:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 18,
+              "cart_median_lag_seconds": 3.0,
+              "pageview_deliveries": 752,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 2,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789059300
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 18,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 752,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 2,
+                "median_lag_seconds": null,
+                "state": "unavailable"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 57,
+            "pageviews_30m": 61,
+            "pageviews_expected": 380,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789059300
+          }
+        },
+        {
+          "time": "2026-09-10T10:00:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 37,
+              "cart_median_lag_seconds": 3.0,
+              "pageview_deliveries": 778,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 5,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789059600
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 37,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 778,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 5,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 55,
+            "pageviews_30m": 55,
+            "pageviews_expected": 369,
+            "reasons": [
+              "capture_unavailable_order_id_defect",
+              "pageview_loss_availability_check"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789059600
+          }
+        },
+        {
+          "time": "2026-09-10T10:05:00-07:00",
+          "detector": "cvr",
+          "values": {
+            "baseline_days": 0,
+            "baseline_state": "insufficient_history",
+            "calibration_eligible": false,
+            "cohort": 818,
+            "converted": 0,
+            "detector": "cvr",
+            "expected": null,
+            "mode": "strict",
+            "mode_label": "contract result of record",
+            "numerator_availability": "unavailable_order_id_defect",
+            "p0": null,
+            "phi": null,
+            "rate": 0.0,
+            "raw_z": null,
+            "severity": null,
+            "state": "held",
+            "tick": 1789059900,
+            "time": "2026-09-10T10:05:00-07:00",
+            "unfiltered": {
+              "cohort_all": 851,
+              "conv_any_all": 35,
+              "conv_eg_all": 0,
+              "excl_meta": 20,
+              "excl_nonus": 13,
+              "excl_screen": 0,
+              "protection_diff": 0
+            }
+          }
+        },
+        {
+          "time": "2026-09-10T10:05:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 52,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 815,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 4,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789059900
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 52,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 815,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 4,
+                "median_lag_seconds": null,
+                "state": "unavailable"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 52,
+            "pageviews_30m": 56,
+            "pageviews_expected": 398,
+            "reasons": [
+              "capture_unavailable_order_id_defect",
+              "pageview_loss_availability_check"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789059900
+          }
+        },
+        {
+          "time": "2026-09-10T10:05:00-07:00",
+          "detector": "traffic",
+          "values": {
+            "detector": "traffic",
+            "diagnostics": {
+              "page": [
+                [
+                  "https://deals.beautyco.example/eg10-main-shopify",
+                  540,
+                  0
+                ],
+                [
+                  "https://deals.beautyco.example/eg41-bof",
+                  277,
+                  0
+                ],
+                [
+                  "https://deals.beautyco.example/eg41-bof-otp-gifts",
+                  1,
+                  0
+                ]
+              ],
+              "utm_campaign": [
+                [
+                  "BOF - EyeG - Retargeting - USA - CBO",
+                  214,
+                  0
+                ],
+                [
+                  "TOF - EyeG - #2 SCALING - TOP ADS - USA - CBO",
+                  178,
+                  0
+                ],
+                [
+                  "Male - EyeG - TOF - Bidcap",
+                  177,
+                  0
+                ],
+                [
+                  "Credibility - EyeG - INFLUENCERS - USA - CBO - NEW PIXEL EVENT - existingcustomerpurchase",
+                  63,
+                  0
+                ],
+                [
+                  "Efficacy - EyeG - #2 SCALING - TOP ADS - USA - CBO - NEW PIXEL EVENT - existingcustomerpurchase",
+                  36,
+                  0
+                ]
+              ]
+            },
+            "direction": "collapse",
+            "expected": 550,
+            "mode": "strict",
+            "mode_label": "contract result of record",
+            "ratio": 0.18727272727272729,
+            "severity": "P2",
+            "state": "alert",
+            "tick": 1789059900,
+            "time": "2026-09-10T10:05:00-07:00",
+            "visitors": 103
+          }
+        },
+        {
+          "time": "2026-09-10T10:10:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 62,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 849,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 9,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789060200
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 62,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 849,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 9,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 50,
+            "pageviews_30m": 55,
+            "pageviews_expected": 383,
+            "reasons": [
+              "capture_unavailable_order_id_defect",
+              "pageview_loss_availability_check"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789060200
+          }
+        },
+        {
+          "time": "2026-09-10T10:15:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 51,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 839,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 10,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789060500
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 51,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 839,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 10,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 49,
+            "pageviews_30m": 52,
+            "pageviews_expected": 394,
+            "reasons": [
+              "capture_unavailable_order_id_defect",
+              "pageview_loss_availability_check"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789060500
+          }
+        },
+        {
+          "time": "2026-09-10T10:20:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 75,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 927,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 11,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789060800
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 75,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 927,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 11,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 47,
+            "pageviews_30m": 50,
+            "pageviews_expected": 399,
+            "reasons": [
+              "capture_unavailable_order_id_defect",
+              "pageview_loss_availability_check"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789060800
+          }
+        },
+        {
+          "time": "2026-09-10T10:25:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 163,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 1086,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 10,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789061100
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 163,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 1086,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 10,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 46,
+            "pageviews_30m": 54,
+            "pageviews_expected": 419,
+            "reasons": [
+              "capture_unavailable_order_id_defect",
+              "pageview_loss_availability_check"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789061100
+          }
+        },
+        {
+          "time": "2026-09-10T10:30:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 221,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 1253,
+              "pageview_median_lag_seconds": 1.0,
+              "purchase_deliveries": 13,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789061400
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 221,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 1253,
+                "median_lag_seconds": 1.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 13,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 47,
+            "pageviews_30m": 57,
+            "pageviews_expected": 424,
+            "reasons": [
+              "capture_unavailable_order_id_defect",
+              "pageview_loss_availability_check"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789061400
+          }
+        },
+        {
+          "time": "2026-09-10T10:35:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 203,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 1207,
+              "pageview_median_lag_seconds": 1.0,
+              "purchase_deliveries": 18,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789061700
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 203,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 1207,
+                "median_lag_seconds": 1.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 18,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 44,
+            "pageviews_30m": 53,
+            "pageviews_expected": 407,
+            "reasons": [
+              "capture_unavailable_order_id_defect",
+              "pageview_loss_availability_check"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789061700
+          }
+        },
+        {
+          "time": "2026-09-10T10:40:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 126,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 1084,
+              "pageview_median_lag_seconds": 1.0,
+              "purchase_deliveries": 14,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789062000
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 126,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 1084,
+                "median_lag_seconds": 1.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 14,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 39,
+            "pageviews_30m": 48,
+            "pageviews_expected": 416,
+            "reasons": [
+              "capture_unavailable_order_id_defect",
+              "pageview_loss_availability_check"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789062000
+          }
+        },
+        {
+          "time": "2026-09-10T10:45:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 121,
+              "cart_median_lag_seconds": 3.0,
+              "pageview_deliveries": 1012,
+              "pageview_median_lag_seconds": 1.0,
+              "purchase_deliveries": 10,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789062300
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 121,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 1012,
+                "median_lag_seconds": 1.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 10,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 38,
+            "pageviews_30m": 45,
+            "pageviews_expected": 405,
+            "reasons": [
+              "capture_unavailable_order_id_defect",
+              "pageview_loss_availability_check"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789062300
+          }
+        },
+        {
+          "time": "2026-09-10T10:50:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 141,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 1045,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 7,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789062600
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 141,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 1045,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 7,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 34,
+            "pageviews_30m": 45,
+            "pageviews_expected": 399,
+            "reasons": [
+              "capture_unavailable_order_id_defect",
+              "pageview_loss_availability_check"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789062600
+          }
+        },
+        {
+          "time": "2026-09-10T10:55:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 181,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 1051,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 10,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789062900
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 181,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 1051,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 10,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 35,
+            "pageviews_30m": 47,
+            "pageviews_expected": 383,
+            "reasons": [
+              "capture_unavailable_order_id_defect",
+              "pageview_loss_availability_check"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789062900
+          }
+        },
+        {
+          "time": "2026-09-10T11:00:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 164,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 1017,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 10,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789063200
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 164,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 1017,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 10,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 29,
+            "pageviews_30m": 46,
+            "pageviews_expected": 378,
+            "reasons": [
+              "capture_unavailable_order_id_defect",
+              "pageview_loss_availability_check"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789063200
+          }
+        },
+        {
+          "time": "2026-09-10T11:05:00-07:00",
+          "detector": "cvr",
+          "values": {
+            "baseline_days": 0,
+            "baseline_state": "insufficient_history",
+            "calibration_eligible": false,
+            "cohort": 383,
+            "converted": 0,
+            "detector": "cvr",
+            "expected": null,
+            "mode": "strict",
+            "mode_label": "contract result of record",
+            "numerator_availability": "unavailable_order_id_defect",
+            "p0": null,
+            "phi": null,
+            "rate": 0.0,
+            "raw_z": null,
+            "severity": null,
+            "state": "held",
+            "tick": 1789063500,
+            "time": "2026-09-10T11:05:00-07:00",
+            "unfiltered": {
+              "cohort_all": 404,
+              "conv_any_all": 11,
+              "conv_eg_all": 0,
+              "excl_meta": 14,
+              "excl_nonus": 7,
+              "excl_screen": 0,
+              "protection_diff": 0
+            }
+          }
+        },
+        {
+          "time": "2026-09-10T11:05:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 165,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 1020,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 9,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789063500
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 165,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 1020,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 9,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 26,
+            "pageviews_30m": 49,
+            "pageviews_expected": 387,
+            "reasons": [
+              "capture_unavailable_order_id_defect",
+              "pageview_loss_availability_check"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789063500
+          }
+        },
+        {
+          "time": "2026-09-10T11:05:00-07:00",
+          "detector": "traffic",
+          "values": {
+            "detector": "traffic",
+            "diagnostics": {
+              "page": [
+                [
+                  "https://deals.beautyco.example/eg41-bof",
+                  259,
+                  0
+                ],
+                [
+                  "https://deals.beautyco.example/eg10-main-shopify",
+                  123,
+                  0
+                ],
+                [
+                  "https://deals.beautyco.example/eg41-bof-otp-gifts",
+                  1,
+                  0
+                ]
+              ],
+              "utm_campaign": [
+                [
+                  "BOF - EyeG - Retargeting - USA - CBO",
+                  201,
+                  0
+                ],
+                [
+                  "Male - EyeG - TOF - Bidcap",
+                  43,
+                  0
+                ],
+                [
+                  "TOF - EyeG - #2 SCALING - TOP ADS - USA - CBO",
+                  41,
+                  0
+                ],
+                [
+                  "",
+                  17,
+                  0
+                ],
+                [
+                  "(US) - Welcome - Instant Lift Eye Gel - Funnel",
+                  17,
+                  0
+                ]
+              ]
+            },
+            "direction": "collapse",
+            "expected": 578,
+            "mode": "strict",
+            "mode_label": "contract result of record",
+            "ratio": 0.157439446366782,
+            "severity": "P2",
+            "state": "alert",
+            "tick": 1789063500,
+            "time": "2026-09-10T11:05:00-07:00",
+            "visitors": 91
+          }
+        },
+        {
+          "time": "2026-09-10T11:10:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 152,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 1000,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 10,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789063800
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 152,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 1000,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 10,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 24,
+            "pageviews_30m": 51,
+            "pageviews_expected": 381,
+            "reasons": [
+              "capture_unavailable_order_id_defect",
+              "pageview_loss_availability_check"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789063800
+          }
+        },
+        {
+          "time": "2026-09-10T11:15:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 132,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 983,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 10,
+              "purchase_median_lag_seconds": 3.5,
+              "tick": 1789064100
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 132,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 983,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 10,
+                "median_lag_seconds": 3.5,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 20,
+            "pageviews_30m": 57,
+            "pageviews_expected": 377,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789064100
+          }
+        },
+        {
+          "time": "2026-09-10T11:20:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 129,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 991,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 14,
+              "purchase_median_lag_seconds": 4.0,
+              "tick": 1789064400
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 129,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 991,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 14,
+                "median_lag_seconds": 4.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 20,
+            "pageviews_30m": 65,
+            "pageviews_expected": 362,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789064400
+          }
+        },
+        {
+          "time": "2026-09-10T11:25:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 96,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 957,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 12,
+              "purchase_median_lag_seconds": 3.5,
+              "tick": 1789064700
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 96,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 957,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 12,
+                "median_lag_seconds": 3.5,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 20,
+            "pageviews_30m": 58,
+            "pageviews_expected": 365,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789064700
+          }
+        },
+        {
+          "time": "2026-09-10T11:30:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 103,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 970,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 12,
+              "purchase_median_lag_seconds": 3.5,
+              "tick": 1789065000
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 103,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 970,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 12,
+                "median_lag_seconds": 3.5,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 21,
+            "pageviews_30m": 56,
+            "pageviews_expected": 378,
+            "reasons": [
+              "capture_unavailable_order_id_defect",
+              "pageview_loss_availability_check"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789065000
+          }
+        },
+        {
+          "time": "2026-09-10T11:35:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 109,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 909,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 8,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789065300
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 109,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 909,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 8,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 21,
+            "pageviews_30m": 54,
+            "pageviews_expected": 373,
+            "reasons": [
+              "capture_unavailable_order_id_defect",
+              "pageview_loss_availability_check"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789065300
+          }
+        },
+        {
+          "time": "2026-09-10T11:40:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 124,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 935,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 9,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789065600
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 124,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 935,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 9,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 21,
+            "pageviews_30m": 55,
+            "pageviews_expected": 375,
+            "reasons": [
+              "capture_unavailable_order_id_defect",
+              "pageview_loss_availability_check"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789065600
+          }
+        },
+        {
+          "time": "2026-09-10T11:45:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 103,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 955,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 9,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789065900
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 103,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 955,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 9,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 22,
+            "pageviews_30m": 59,
+            "pageviews_expected": 373,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789065900
+          }
+        },
+        {
+          "time": "2026-09-10T11:50:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 68,
+              "cart_median_lag_seconds": 2.0,
+              "pageview_deliveries": 919,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 8,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789066200
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 68,
+                "median_lag_seconds": 2.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 919,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 8,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 22,
+            "pageviews_30m": 53,
+            "pageviews_expected": 391,
+            "reasons": [
+              "capture_unavailable_order_id_defect",
+              "pageview_loss_availability_check"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789066200
+          }
+        },
+        {
+          "time": "2026-09-10T11:55:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 56,
+              "cart_median_lag_seconds": 3.0,
+              "pageview_deliveries": 870,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 7,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789066500
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 56,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 870,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 7,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 22,
+            "pageviews_30m": 55,
+            "pageviews_expected": 389,
+            "reasons": [
+              "capture_unavailable_order_id_defect",
+              "pageview_loss_availability_check"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789066500
+          }
+        },
+        {
+          "time": "2026-09-10T12:00:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 59,
+              "cart_median_lag_seconds": 3.0,
+              "pageview_deliveries": 783,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 6,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789066800
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 59,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 783,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 6,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 21,
+            "pageviews_30m": 53,
+            "pageviews_expected": 369,
+            "reasons": [
+              "capture_unavailable_order_id_defect",
+              "pageview_loss_availability_check"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789066800
+          }
+        },
+        {
+          "time": "2026-09-10T12:05:00-07:00",
+          "detector": "cvr",
+          "values": {
+            "baseline_days": 0,
+            "baseline_state": "insufficient_history",
+            "calibration_eligible": false,
+            "cohort": 248,
+            "converted": 0,
+            "detector": "cvr",
+            "expected": null,
+            "mode": "strict",
+            "mode_label": "contract result of record",
+            "numerator_availability": "unavailable_order_id_defect",
+            "p0": null,
+            "phi": null,
+            "rate": 0.0,
+            "raw_z": null,
+            "severity": null,
+            "state": "held",
+            "tick": 1789067100,
+            "time": "2026-09-10T12:05:00-07:00",
+            "unfiltered": {
+              "cohort_all": 255,
+              "conv_any_all": 8,
+              "conv_eg_all": 0,
+              "excl_meta": 3,
+              "excl_nonus": 4,
+              "excl_screen": 0,
+              "protection_diff": 0
+            }
+          }
+        },
+        {
+          "time": "2026-09-10T12:05:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "buyers_3h": 0,
+            "capture": null,
+            "capture_state": "unavailable",
+            "detector": "measurement",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "ingestion": {
+              "cart_deliveries": 51,
+              "cart_median_lag_seconds": 3.0,
+              "pageview_deliveries": 763,
+              "pageview_median_lag_seconds": 0.0,
+              "purchase_deliveries": 7,
+              "purchase_median_lag_seconds": 3.0,
+              "tick": 1789067100
+            },
+            "latency_evidence": {
+              "cart": {
+                "deliveries": 51,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              },
+              "pageview": {
+                "deliveries": 763,
+                "median_lag_seconds": 0.0,
+                "state": "available"
+              },
+              "purchase": {
+                "deliveries": 7,
+                "median_lag_seconds": 3.0,
+                "state": "available"
+              }
+            },
+            "linkage": null,
+            "matched_orders_3h": 0,
+            "orders_3h": 19,
+            "pageviews_30m": 54,
+            "pageviews_expected": 353,
+            "reasons": [
+              "capture_unavailable_order_id_defect"
+            ],
+            "severity": "P1",
+            "source_health_provenance": "SIMULATED successful polling and ingestion probes",
+            "state": "alert",
+            "tick": 1789067100
+          }
+        },
+        {
+          "time": "2026-09-10T12:05:00-07:00",
+          "detector": "traffic",
+          "values": {
+            "detector": "traffic",
+            "diagnostics": {
+              "page": [
+                [
+                  "https://deals.beautyco.example/eg41-bof",
+                  241,
+                  0
+                ],
+                [
+                  "https://deals.beautyco.example/eg10-main-shopify",
+                  7,
+                  0
+                ]
+              ],
+              "utm_campaign": [
+                [
+                  "BOF - EyeG - Retargeting - USA - CBO",
+                  188,
+                  0
+                ],
+                [
+                  "",
+                  13,
+                  0
+                ],
+                [
+                  "(US) - Welcome - Instant Lift Eye Gel - Funnel",
+                  12,
+                  0
+                ],
+                [
+                  "TOF - EyeG - #2 SCALING - TOP ADS - USA - CBO",
+                  4,
+                  0
+                ],
+                [
+                  "email_trigger_browse_EyeGel_T3",
+                  4,
+                  0
+                ]
+              ]
+            },
+            "direction": "collapse",
+            "expected": 515,
+            "mode": "strict",
+            "mode_label": "contract result of record",
+            "ratio": 0.17475728155339806,
+            "severity": "P2",
+            "state": "alert",
+            "tick": 1789067100,
+            "time": "2026-09-10T12:05:00-07:00",
+            "visitors": 90
+          }
+        }
+      ],
+      "scope": "Reconstructed monitor checks; historical API polling success is simulated. Later rows are retrospective. Human disruption annotations omitted."
+    },
+    "source": "replay/evidence replay/output/strict-checks.tsv",
+    "recorded": false
+  }
+]

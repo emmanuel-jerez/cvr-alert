@@ -1,0 +1,11 @@
+{
+  "framework": null,
+  "crons": [
+    {"path": "/api/cron/tick", "schedule": "*/5 * * * *"},
+    {"path": "/api/cron/investigate", "schedule": "2-59/5 * * * *"}
+  ],
+  "functions": {
+    "api/cron/tick.py": {"maxDuration": 240, "excludeFiles": "{replay/**,evidence/**,tests/**,.git/**}"},
+    "api/cron/investigate.py": {"maxDuration": 300, "excludeFiles": "{replay/**,evidence/**,tests/**,.git/**}"}
+  }
+}

@@ -1,0 +1,1847 @@
+[
+  {
+    "args": {
+      "window": {
+        "start": "2026-10-15T14:00:00-07:00",
+        "end": "2026-10-15T17:00:00-07:00"
+      }
+    },
+    "result": {
+      "rows": [
+        {
+          "time": "2026-10-15T14:00:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "reasons": [],
+            "capture_state": "available",
+            "capture": 0.942857,
+            "capture_rule": "wilson_upper",
+            "capture_bound": 0.963239,
+            "capture_floor": 0.75,
+            "capture_confidence": 0.9,
+            "matched_orders_3h": 132,
+            "orders_3h": 140,
+            "buyers_3h": 132,
+            "linkage": 1.0,
+            "pageviews_30m": 437,
+            "pageviews_expected": 423,
+            "healthy_ticks": 588,
+            "holds_cvr": false,
+            "latency_evidence": {
+              "pageview": {
+                "state": "available",
+                "median_lag_seconds": 0
+              },
+              "purchase": {
+                "state": "available",
+                "median_lag_seconds": 3
+              },
+              "cart": {
+                "state": "available",
+                "median_lag_seconds": 2
+              }
+            }
+          }
+        },
+        {
+          "time": "2026-10-15T14:00:00-07:00",
+          "detector": "order_outage",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "cart_people_60m": 143,
+            "orders_60m": 43
+          }
+        },
+        {
+          "time": "2026-10-15T14:05:00-07:00",
+          "detector": "cvr",
+          "values": {
+            "state": "ok",
+            "direction": "high",
+            "cohort": 1791,
+            "converted": 82,
+            "rate": 0.045784,
+            "expected": 69.427224,
+            "p0": 0.038765,
+            "z": 0.973378,
+            "raw_z": 1.539045,
+            "relative": 0.181093,
+            "baseline_days": 14,
+            "baseline_state": "ok",
+            "reconstructed": false
+          }
+        },
+        {
+          "time": "2026-10-15T14:05:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "reasons": [],
+            "capture_state": "available",
+            "capture": 0.948905,
+            "capture_rule": "wilson_upper",
+            "capture_bound": 0.968136,
+            "capture_floor": 0.75,
+            "capture_confidence": 0.9,
+            "matched_orders_3h": 130,
+            "orders_3h": 137,
+            "buyers_3h": 130,
+            "linkage": 1.0,
+            "pageviews_30m": 459,
+            "pageviews_expected": null,
+            "healthy_ticks": 589,
+            "holds_cvr": false,
+            "latency_evidence": {
+              "pageview": {
+                "state": "available",
+                "median_lag_seconds": 0
+              },
+              "purchase": {
+                "state": "available",
+                "median_lag_seconds": 3
+              },
+              "cart": {
+                "state": "available",
+                "median_lag_seconds": 2
+              }
+            }
+          }
+        },
+        {
+          "time": "2026-10-15T14:05:00-07:00",
+          "detector": "order_outage",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "cart_people_60m": 143,
+            "orders_60m": 41
+          }
+        },
+        {
+          "time": "2026-10-15T14:05:00-07:00",
+          "detector": "traffic",
+          "values": {
+            "state": "ok",
+            "direction": null,
+            "visitors": 689,
+            "expected": 593,
+            "ratio": 1.161889,
+            "reconstructed": false
+          }
+        },
+        {
+          "time": "2026-10-15T14:10:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "reasons": [],
+            "capture_state": "available",
+            "capture": 0.948148,
+            "capture_rule": "wilson_upper",
+            "capture_bound": 0.96766,
+            "capture_floor": 0.75,
+            "capture_confidence": 0.9,
+            "matched_orders_3h": 128,
+            "orders_3h": 135,
+            "buyers_3h": 128,
+            "linkage": 1.0,
+            "pageviews_30m": 506,
+            "pageviews_expected": 465,
+            "healthy_ticks": 590,
+            "holds_cvr": false,
+            "latency_evidence": {
+              "pageview": {
+                "state": "available",
+                "median_lag_seconds": 0
+              },
+              "purchase": {
+                "state": "available",
+                "median_lag_seconds": 3
+              },
+              "cart": {
+                "state": "available",
+                "median_lag_seconds": 2
+              }
+            }
+          }
+        },
+        {
+          "time": "2026-10-15T14:10:00-07:00",
+          "detector": "order_outage",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "cart_people_60m": 144,
+            "orders_60m": 40
+          }
+        },
+        {
+          "time": "2026-10-15T14:15:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "reasons": [],
+            "capture_state": "available",
+            "capture": 0.948905,
+            "capture_rule": "wilson_upper",
+            "capture_bound": 0.968136,
+            "capture_floor": 0.75,
+            "capture_confidence": 0.9,
+            "matched_orders_3h": 130,
+            "orders_3h": 137,
+            "buyers_3h": 130,
+            "linkage": 1.0,
+            "pageviews_30m": 530,
+            "pageviews_expected": 466,
+            "healthy_ticks": 591,
+            "holds_cvr": false,
+            "latency_evidence": {
+              "pageview": {
+                "state": "available",
+                "median_lag_seconds": 0
+              },
+              "purchase": {
+                "state": "available",
+                "median_lag_seconds": 4
+              },
+              "cart": {
+                "state": "available",
+                "median_lag_seconds": 2
+              }
+            }
+          }
+        },
+        {
+          "time": "2026-10-15T14:15:00-07:00",
+          "detector": "order_outage",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "cart_people_60m": 146,
+            "orders_60m": 41
+          }
+        },
+        {
+          "time": "2026-10-15T14:20:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "reasons": [],
+            "capture_state": "available",
+            "capture": 0.950355,
+            "capture_rule": "wilson_upper",
+            "capture_bound": 0.969047,
+            "capture_floor": 0.75,
+            "capture_confidence": 0.9,
+            "matched_orders_3h": 134,
+            "orders_3h": 141,
+            "buyers_3h": 134,
+            "linkage": 1.0,
+            "pageviews_30m": 548,
+            "pageviews_expected": 467,
+            "healthy_ticks": 592,
+            "holds_cvr": false,
+            "latency_evidence": {
+              "pageview": {
+                "state": "available",
+                "median_lag_seconds": 0
+              },
+              "purchase": {
+                "state": "available",
+                "median_lag_seconds": 3
+              },
+              "cart": {
+                "state": "available",
+                "median_lag_seconds": 2
+              }
+            }
+          }
+        },
+        {
+          "time": "2026-10-15T14:20:00-07:00",
+          "detector": "order_outage",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "cart_people_60m": 155,
+            "orders_60m": 46
+          }
+        },
+        {
+          "time": "2026-10-15T14:25:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "reasons": [],
+            "capture_state": "available",
+            "capture": 0.943662,
+            "capture_rule": "wilson_upper",
+            "capture_bound": 0.963761,
+            "capture_floor": 0.75,
+            "capture_confidence": 0.9,
+            "matched_orders_3h": 134,
+            "orders_3h": 142,
+            "buyers_3h": 134,
+            "linkage": 1.0,
+            "pageviews_30m": 546,
+            "pageviews_expected": 466,
+            "healthy_ticks": 593,
+            "holds_cvr": false,
+            "latency_evidence": {
+              "pageview": {
+                "state": "available",
+                "median_lag_seconds": 0
+              },
+              "purchase": {
+                "state": "available",
+                "median_lag_seconds": 3
+              },
+              "cart": {
+                "state": "available",
+                "median_lag_seconds": 2
+              }
+            }
+          }
+        },
+        {
+          "time": "2026-10-15T14:25:00-07:00",
+          "detector": "order_outage",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "cart_people_60m": 164,
+            "orders_60m": 51
+          }
+        },
+        {
+          "time": "2026-10-15T14:30:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "reasons": [],
+            "capture_state": "available",
+            "capture": 0.943262,
+            "capture_rule": "wilson_upper",
+            "capture_bound": 0.963501,
+            "capture_floor": 0.75,
+            "capture_confidence": 0.9,
+            "matched_orders_3h": 133,
+            "orders_3h": 141,
+            "buyers_3h": 133,
+            "linkage": 1.0,
+            "pageviews_30m": 558,
+            "pageviews_expected": 465,
+            "healthy_ticks": 594,
+            "holds_cvr": false,
+            "latency_evidence": {
+              "pageview": {
+                "state": "available",
+                "median_lag_seconds": 0
+              },
+              "purchase": {
+                "state": "available",
+                "median_lag_seconds": 3
+              },
+              "cart": {
+                "state": "available",
+                "median_lag_seconds": 2
+              }
+            }
+          }
+        },
+        {
+          "time": "2026-10-15T14:30:00-07:00",
+          "detector": "order_outage",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "cart_people_60m": 167,
+            "orders_60m": 50
+          }
+        },
+        {
+          "time": "2026-10-15T14:35:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "state": "held",
+            "severity": null,
+            "reasons": [],
+            "capture_state": "unavailable",
+            "healthy_ticks": 0,
+            "holds_cvr": true,
+            "latency_evidence": {
+              "pageview": {
+                "state": "available",
+                "median_lag_seconds": 0
+              },
+              "purchase": {
+                "state": "available",
+                "median_lag_seconds": 3
+              },
+              "cart": {
+                "state": "available",
+                "median_lag_seconds": 2
+              }
+            }
+          }
+        },
+        {
+          "time": "2026-10-15T14:35:00-07:00",
+          "detector": "order_outage",
+          "values": {
+            "state": "missing_data",
+            "reason": "source_not_complete_and_fresh"
+          }
+        },
+        {
+          "time": "2026-10-15T14:40:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "reasons": [],
+            "capture_state": "available",
+            "capture": 0.956835,
+            "capture_rule": "wilson_upper",
+            "capture_bound": 0.9741,
+            "capture_floor": 0.75,
+            "capture_confidence": 0.9,
+            "matched_orders_3h": 133,
+            "orders_3h": 139,
+            "buyers_3h": 133,
+            "linkage": 1.0,
+            "pageviews_30m": 539,
+            "pageviews_expected": 455,
+            "healthy_ticks": 1,
+            "holds_cvr": false,
+            "latency_evidence": {
+              "pageview": {
+                "state": "available",
+                "median_lag_seconds": 0
+              },
+              "purchase": {
+                "state": "available",
+                "median_lag_seconds": 3
+              },
+              "cart": {
+                "state": "available",
+                "median_lag_seconds": 2
+              }
+            }
+          }
+        },
+        {
+          "time": "2026-10-15T14:40:00-07:00",
+          "detector": "order_outage",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "cart_people_60m": 191,
+            "orders_60m": 45
+          }
+        },
+        {
+          "time": "2026-10-15T14:45:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "reasons": [],
+            "capture_state": "available",
+            "capture": 0.957143,
+            "capture_rule": "wilson_upper",
+            "capture_bound": 0.974286,
+            "capture_floor": 0.75,
+            "capture_confidence": 0.9,
+            "matched_orders_3h": 134,
+            "orders_3h": 140,
+            "buyers_3h": 134,
+            "linkage": 1.0,
+            "pageviews_30m": 533,
+            "pageviews_expected": 465,
+            "healthy_ticks": 2,
+            "holds_cvr": false,
+            "latency_evidence": {
+              "pageview": {
+                "state": "available",
+                "median_lag_seconds": 0
+              },
+              "purchase": {
+                "state": "available",
+                "median_lag_seconds": 3
+              },
+              "cart": {
+                "state": "available",
+                "median_lag_seconds": 2
+              }
+            }
+          }
+        },
+        {
+          "time": "2026-10-15T14:45:00-07:00",
+          "detector": "order_outage",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "cart_people_60m": 193,
+            "orders_60m": 46
+          }
+        },
+        {
+          "time": "2026-10-15T14:50:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "reasons": [],
+            "capture_state": "available",
+            "capture": 0.956835,
+            "capture_rule": "wilson_upper",
+            "capture_bound": 0.9741,
+            "capture_floor": 0.75,
+            "capture_confidence": 0.9,
+            "matched_orders_3h": 133,
+            "orders_3h": 139,
+            "buyers_3h": 133,
+            "linkage": 1.0,
+            "pageviews_30m": 506,
+            "pageviews_expected": 468,
+            "healthy_ticks": 3,
+            "holds_cvr": false,
+            "latency_evidence": {
+              "pageview": {
+                "state": "available",
+                "median_lag_seconds": 0
+              },
+              "purchase": {
+                "state": "available",
+                "median_lag_seconds": 3
+              },
+              "cart": {
+                "state": "available",
+                "median_lag_seconds": 2
+              }
+            }
+          }
+        },
+        {
+          "time": "2026-10-15T14:50:00-07:00",
+          "detector": "order_outage",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "cart_people_60m": 189,
+            "orders_60m": 43
+          }
+        },
+        {
+          "time": "2026-10-15T14:55:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "reasons": [],
+            "capture_state": "available",
+            "capture": 0.957746,
+            "capture_rule": "wilson_upper",
+            "capture_bound": 0.974651,
+            "capture_floor": 0.75,
+            "capture_confidence": 0.9,
+            "matched_orders_3h": 136,
+            "orders_3h": 142,
+            "buyers_3h": 136,
+            "linkage": 1.0,
+            "pageviews_30m": 534,
+            "pageviews_expected": 467,
+            "healthy_ticks": 4,
+            "holds_cvr": false,
+            "latency_evidence": {
+              "pageview": {
+                "state": "available",
+                "median_lag_seconds": 0
+              },
+              "purchase": {
+                "state": "available",
+                "median_lag_seconds": 3
+              },
+              "cart": {
+                "state": "available",
+                "median_lag_seconds": 2
+              }
+            }
+          }
+        },
+        {
+          "time": "2026-10-15T14:55:00-07:00",
+          "detector": "order_outage",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "cart_people_60m": 187,
+            "orders_60m": 47
+          }
+        },
+        {
+          "time": "2026-10-15T15:00:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "reasons": [],
+            "capture_state": "available",
+            "capture": 0.957447,
+            "capture_rule": "wilson_upper",
+            "capture_bound": 0.97447,
+            "capture_floor": 0.75,
+            "capture_confidence": 0.9,
+            "matched_orders_3h": 135,
+            "orders_3h": 141,
+            "buyers_3h": 135,
+            "linkage": 1.0,
+            "pageviews_30m": 523,
+            "pageviews_expected": null,
+            "healthy_ticks": 5,
+            "holds_cvr": false,
+            "latency_evidence": {
+              "pageview": {
+                "state": "available",
+                "median_lag_seconds": 0
+              },
+              "purchase": {
+                "state": "available",
+                "median_lag_seconds": 3
+              },
+              "cart": {
+                "state": "available",
+                "median_lag_seconds": 2
+              }
+            }
+          }
+        },
+        {
+          "time": "2026-10-15T15:00:00-07:00",
+          "detector": "order_outage",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "cart_people_60m": 201,
+            "orders_60m": 48
+          }
+        },
+        {
+          "time": "2026-10-15T15:05:00-07:00",
+          "detector": "cvr",
+          "values": {
+            "state": "ok",
+            "direction": "high",
+            "cohort": 1900,
+            "converted": 95,
+            "rate": 0.05,
+            "expected": 68.12008,
+            "p0": 0.035853,
+            "z": 2.097726,
+            "raw_z": 3.316796,
+            "relative": 0.394596,
+            "baseline_days": 14,
+            "baseline_state": "ok",
+            "reconstructed": false
+          }
+        },
+        {
+          "time": "2026-10-15T15:05:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "reasons": [],
+            "capture_state": "available",
+            "capture": 0.958333,
+            "capture_rule": "wilson_upper",
+            "capture_bound": 0.975005,
+            "capture_floor": 0.75,
+            "capture_confidence": 0.9,
+            "matched_orders_3h": 138,
+            "orders_3h": 144,
+            "buyers_3h": 138,
+            "linkage": 1.0,
+            "pageviews_30m": 527,
+            "pageviews_expected": 419,
+            "healthy_ticks": 6,
+            "holds_cvr": false,
+            "latency_evidence": {
+              "pageview": {
+                "state": "available",
+                "median_lag_seconds": 0
+              },
+              "purchase": {
+                "state": "available",
+                "median_lag_seconds": 3
+              },
+              "cart": {
+                "state": "available",
+                "median_lag_seconds": 2
+              }
+            }
+          }
+        },
+        {
+          "time": "2026-10-15T15:05:00-07:00",
+          "detector": "order_outage",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "cart_people_60m": 214,
+            "orders_60m": 51
+          }
+        },
+        {
+          "time": "2026-10-15T15:05:00-07:00",
+          "detector": "traffic",
+          "values": {
+            "state": "ok",
+            "direction": null,
+            "visitors": 804,
+            "expected": 622,
+            "ratio": 1.292605,
+            "reconstructed": false
+          }
+        },
+        {
+          "time": "2026-10-15T15:10:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "reasons": [],
+            "capture_state": "available",
+            "capture": 0.959459,
+            "capture_rule": "wilson_upper",
+            "capture_bound": 0.975685,
+            "capture_floor": 0.75,
+            "capture_confidence": 0.9,
+            "matched_orders_3h": 142,
+            "orders_3h": 148,
+            "buyers_3h": 142,
+            "linkage": 1.0,
+            "pageviews_30m": 519,
+            "pageviews_expected": 416,
+            "healthy_ticks": 7,
+            "holds_cvr": false,
+            "latency_evidence": {
+              "pageview": {
+                "state": "available",
+                "median_lag_seconds": 0
+              },
+              "purchase": {
+                "state": "available",
+                "median_lag_seconds": 3
+              },
+              "cart": {
+                "state": "available",
+                "median_lag_seconds": 2
+              }
+            }
+          }
+        },
+        {
+          "time": "2026-10-15T15:10:00-07:00",
+          "detector": "order_outage",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "cart_people_60m": 214,
+            "orders_60m": 56
+          }
+        },
+        {
+          "time": "2026-10-15T15:15:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "reasons": [],
+            "capture_state": "available",
+            "capture": 0.96,
+            "capture_rule": "wilson_upper",
+            "capture_bound": 0.976011,
+            "capture_floor": 0.75,
+            "capture_confidence": 0.9,
+            "matched_orders_3h": 144,
+            "orders_3h": 150,
+            "buyers_3h": 144,
+            "linkage": 1.0,
+            "pageviews_30m": 518,
+            "pageviews_expected": 389,
+            "healthy_ticks": 8,
+            "holds_cvr": false,
+            "latency_evidence": {
+              "pageview": {
+                "state": "available",
+                "median_lag_seconds": 0
+              },
+              "purchase": {
+                "state": "available",
+                "median_lag_seconds": 3
+              },
+              "cart": {
+                "state": "available",
+                "median_lag_seconds": 2
+              }
+            }
+          }
+        },
+        {
+          "time": "2026-10-15T15:15:00-07:00",
+          "detector": "order_outage",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "cart_people_60m": 222,
+            "orders_60m": 57
+          }
+        },
+        {
+          "time": "2026-10-15T15:20:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "reasons": [],
+            "capture_state": "available",
+            "capture": 0.946667,
+            "capture_rule": "wilson_upper",
+            "capture_bound": 0.965708,
+            "capture_floor": 0.75,
+            "capture_confidence": 0.9,
+            "matched_orders_3h": 142,
+            "orders_3h": 150,
+            "buyers_3h": 142,
+            "linkage": 1.0,
+            "pageviews_30m": 539,
+            "pageviews_expected": 425,
+            "healthy_ticks": 9,
+            "holds_cvr": false,
+            "latency_evidence": {
+              "pageview": {
+                "state": "available",
+                "median_lag_seconds": 0
+              },
+              "purchase": {
+                "state": "available",
+                "median_lag_seconds": 3
+              },
+              "cart": {
+                "state": "available",
+                "median_lag_seconds": 2
+              }
+            }
+          }
+        },
+        {
+          "time": "2026-10-15T15:20:00-07:00",
+          "detector": "order_outage",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "cart_people_60m": 222,
+            "orders_60m": 55
+          }
+        },
+        {
+          "time": "2026-10-15T15:25:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "reasons": [],
+            "capture_state": "available",
+            "capture": 0.926667,
+            "capture_rule": "wilson_upper",
+            "capture_bound": 0.949566,
+            "capture_floor": 0.75,
+            "capture_confidence": 0.9,
+            "matched_orders_3h": 139,
+            "orders_3h": 150,
+            "buyers_3h": 139,
+            "linkage": 1.0,
+            "pageviews_30m": 539,
+            "pageviews_expected": 422,
+            "healthy_ticks": 10,
+            "holds_cvr": false,
+            "latency_evidence": {
+              "pageview": {
+                "state": "available",
+                "median_lag_seconds": 0
+              },
+              "purchase": {
+                "state": "available",
+                "median_lag_seconds": 3
+              },
+              "cart": {
+                "state": "available",
+                "median_lag_seconds": 2
+              }
+            }
+          }
+        },
+        {
+          "time": "2026-10-15T15:25:00-07:00",
+          "detector": "order_outage",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "cart_people_60m": 220,
+            "orders_60m": 55
+          }
+        },
+        {
+          "time": "2026-10-15T15:30:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "reasons": [],
+            "capture_state": "available",
+            "capture": 0.939597,
+            "capture_rule": "wilson_upper",
+            "capture_bound": 0.960137,
+            "capture_floor": 0.75,
+            "capture_confidence": 0.9,
+            "matched_orders_3h": 140,
+            "orders_3h": 149,
+            "buyers_3h": 140,
+            "linkage": 1.0,
+            "pageviews_30m": 556,
+            "pageviews_expected": 415,
+            "healthy_ticks": 11,
+            "holds_cvr": false,
+            "latency_evidence": {
+              "pageview": {
+                "state": "available",
+                "median_lag_seconds": 0
+              },
+              "purchase": {
+                "state": "available",
+                "median_lag_seconds": 3
+              },
+              "cart": {
+                "state": "available",
+                "median_lag_seconds": 2
+              }
+            }
+          }
+        },
+        {
+          "time": "2026-10-15T15:30:00-07:00",
+          "detector": "order_outage",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "cart_people_60m": 220,
+            "orders_60m": 55
+          }
+        },
+        {
+          "time": "2026-10-15T15:35:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "reasons": [],
+            "capture_state": "available",
+            "capture": 0.9375,
+            "capture_rule": "wilson_upper",
+            "capture_bound": 0.958741,
+            "capture_floor": 0.75,
+            "capture_confidence": 0.9,
+            "matched_orders_3h": 135,
+            "orders_3h": 144,
+            "buyers_3h": 135,
+            "linkage": 1.0,
+            "pageviews_30m": 558,
+            "pageviews_expected": 418,
+            "healthy_ticks": 12,
+            "holds_cvr": false,
+            "latency_evidence": {
+              "pageview": {
+                "state": "available",
+                "median_lag_seconds": 0
+              },
+              "purchase": {
+                "state": "available",
+                "median_lag_seconds": 3
+              },
+              "cart": {
+                "state": "available",
+                "median_lag_seconds": 2
+              }
+            }
+          }
+        },
+        {
+          "time": "2026-10-15T15:35:00-07:00",
+          "detector": "order_outage",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "cart_people_60m": 209,
+            "orders_60m": 53
+          }
+        },
+        {
+          "time": "2026-10-15T15:40:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "reasons": [],
+            "capture_state": "available",
+            "capture": 0.938356,
+            "capture_rule": "wilson_upper",
+            "capture_bound": 0.959311,
+            "capture_floor": 0.75,
+            "capture_confidence": 0.9,
+            "matched_orders_3h": 137,
+            "orders_3h": 146,
+            "buyers_3h": 137,
+            "linkage": 1.0,
+            "pageviews_30m": 549,
+            "pageviews_expected": 405,
+            "healthy_ticks": 13,
+            "holds_cvr": false,
+            "latency_evidence": {
+              "pageview": {
+                "state": "available",
+                "median_lag_seconds": 0
+              },
+              "purchase": {
+                "state": "available",
+                "median_lag_seconds": 3
+              },
+              "cart": {
+                "state": "available",
+                "median_lag_seconds": 2
+              }
+            }
+          }
+        },
+        {
+          "time": "2026-10-15T15:40:00-07:00",
+          "detector": "order_outage",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "cart_people_60m": 200,
+            "orders_60m": 57
+          }
+        },
+        {
+          "time": "2026-10-15T15:45:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "reasons": [],
+            "capture_state": "available",
+            "capture": 0.92517,
+            "capture_rule": "wilson_upper",
+            "capture_bound": 0.948526,
+            "capture_floor": 0.75,
+            "capture_confidence": 0.9,
+            "matched_orders_3h": 136,
+            "orders_3h": 147,
+            "buyers_3h": 136,
+            "linkage": 1.0,
+            "pageviews_30m": 547,
+            "pageviews_expected": 412,
+            "healthy_ticks": 14,
+            "holds_cvr": false,
+            "latency_evidence": {
+              "pageview": {
+                "state": "available",
+                "median_lag_seconds": 0
+              },
+              "purchase": {
+                "state": "available",
+                "median_lag_seconds": 3
+              },
+              "cart": {
+                "state": "available",
+                "median_lag_seconds": 2
+              }
+            }
+          }
+        },
+        {
+          "time": "2026-10-15T15:45:00-07:00",
+          "detector": "order_outage",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "cart_people_60m": 204,
+            "orders_60m": 57
+          }
+        },
+        {
+          "time": "2026-10-15T15:50:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "reasons": [],
+            "capture_state": "available",
+            "capture": 0.932886,
+            "capture_rule": "wilson_upper",
+            "capture_bound": 0.954716,
+            "capture_floor": 0.75,
+            "capture_confidence": 0.9,
+            "matched_orders_3h": 139,
+            "orders_3h": 149,
+            "buyers_3h": 139,
+            "linkage": 1.0,
+            "pageviews_30m": 555,
+            "pageviews_expected": 393,
+            "healthy_ticks": 15,
+            "holds_cvr": false,
+            "latency_evidence": {
+              "pageview": {
+                "state": "available",
+                "median_lag_seconds": 0
+              },
+              "purchase": {
+                "state": "available",
+                "median_lag_seconds": 3
+              },
+              "cart": {
+                "state": "available",
+                "median_lag_seconds": 2
+              }
+            }
+          }
+        },
+        {
+          "time": "2026-10-15T15:50:00-07:00",
+          "detector": "order_outage",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "cart_people_60m": 214,
+            "orders_60m": 60
+          }
+        },
+        {
+          "time": "2026-10-15T15:55:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "reasons": [],
+            "capture_state": "available",
+            "capture": 0.938776,
+            "capture_rule": "wilson_upper",
+            "capture_bound": 0.95959,
+            "capture_floor": 0.75,
+            "capture_confidence": 0.9,
+            "matched_orders_3h": 138,
+            "orders_3h": 147,
+            "buyers_3h": 138,
+            "linkage": 1.0,
+            "pageviews_30m": 562,
+            "pageviews_expected": 427,
+            "healthy_ticks": 16,
+            "holds_cvr": false,
+            "latency_evidence": {
+              "pageview": {
+                "state": "available",
+                "median_lag_seconds": 0
+              },
+              "purchase": {
+                "state": "available",
+                "median_lag_seconds": 3
+              },
+              "cart": {
+                "state": "available",
+                "median_lag_seconds": 2
+              }
+            }
+          }
+        },
+        {
+          "time": "2026-10-15T15:55:00-07:00",
+          "detector": "order_outage",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "cart_people_60m": 215,
+            "orders_60m": 55
+          }
+        },
+        {
+          "time": "2026-10-15T16:00:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "reasons": [],
+            "capture_state": "available",
+            "capture": 0.938776,
+            "capture_rule": "wilson_upper",
+            "capture_bound": 0.95959,
+            "capture_floor": 0.75,
+            "capture_confidence": 0.9,
+            "matched_orders_3h": 138,
+            "orders_3h": 147,
+            "buyers_3h": 138,
+            "linkage": 1.0,
+            "pageviews_30m": 540,
+            "pageviews_expected": 424,
+            "healthy_ticks": 17,
+            "holds_cvr": false,
+            "latency_evidence": {
+              "pageview": {
+                "state": "available",
+                "median_lag_seconds": 0
+              },
+              "purchase": {
+                "state": "available",
+                "median_lag_seconds": 3
+              },
+              "cart": {
+                "state": "available",
+                "median_lag_seconds": 2
+              }
+            }
+          }
+        },
+        {
+          "time": "2026-10-15T16:00:00-07:00",
+          "detector": "order_outage",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "cart_people_60m": 205,
+            "orders_60m": 56
+          }
+        },
+        {
+          "time": "2026-10-15T16:05:00-07:00",
+          "detector": "cvr",
+          "values": {
+            "state": "ok",
+            "direction": "high",
+            "cohort": 2081,
+            "converted": 98,
+            "rate": 0.047093,
+            "expected": 77.08408,
+            "p0": 0.037042,
+            "z": 1.535398,
+            "raw_z": 2.427677,
+            "relative": 0.271339,
+            "baseline_days": 14,
+            "baseline_state": "ok",
+            "reconstructed": false
+          }
+        },
+        {
+          "time": "2026-10-15T16:05:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "reasons": [],
+            "capture_state": "available",
+            "capture": 0.932432,
+            "capture_rule": "wilson_upper",
+            "capture_bound": 0.954407,
+            "capture_floor": 0.75,
+            "capture_confidence": 0.9,
+            "matched_orders_3h": 138,
+            "orders_3h": 148,
+            "buyers_3h": 138,
+            "linkage": 1.0,
+            "pageviews_30m": 528,
+            "pageviews_expected": 411,
+            "healthy_ticks": 18,
+            "holds_cvr": false,
+            "latency_evidence": {
+              "pageview": {
+                "state": "available",
+                "median_lag_seconds": 0
+              },
+              "purchase": {
+                "state": "available",
+                "median_lag_seconds": 3
+              },
+              "cart": {
+                "state": "available",
+                "median_lag_seconds": 2
+              }
+            }
+          }
+        },
+        {
+          "time": "2026-10-15T16:05:00-07:00",
+          "detector": "order_outage",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "cart_people_60m": 198,
+            "orders_60m": 56
+          }
+        },
+        {
+          "time": "2026-10-15T16:05:00-07:00",
+          "detector": "traffic",
+          "values": {
+            "state": "ok",
+            "direction": null,
+            "visitors": 853,
+            "expected": 522,
+            "ratio": 1.6341,
+            "reconstructed": false
+          }
+        },
+        {
+          "time": "2026-10-15T16:10:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "reasons": [],
+            "capture_state": "available",
+            "capture": 0.939189,
+            "capture_rule": "wilson_upper",
+            "capture_bound": 0.959865,
+            "capture_floor": 0.75,
+            "capture_confidence": 0.9,
+            "matched_orders_3h": 139,
+            "orders_3h": 148,
+            "buyers_3h": 139,
+            "linkage": 1.0,
+            "pageviews_30m": 556,
+            "pageviews_expected": 406,
+            "healthy_ticks": 19,
+            "holds_cvr": false,
+            "latency_evidence": {
+              "pageview": {
+                "state": "available",
+                "median_lag_seconds": 0
+              },
+              "purchase": {
+                "state": "available",
+                "median_lag_seconds": 4
+              },
+              "cart": {
+                "state": "available",
+                "median_lag_seconds": 2
+              }
+            }
+          }
+        },
+        {
+          "time": "2026-10-15T16:10:00-07:00",
+          "detector": "order_outage",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "cart_people_60m": 203,
+            "orders_60m": 52
+          }
+        },
+        {
+          "time": "2026-10-15T16:15:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "reasons": [],
+            "capture_state": "available",
+            "capture": 0.94,
+            "capture_rule": "wilson_upper",
+            "capture_bound": 0.960405,
+            "capture_floor": 0.75,
+            "capture_confidence": 0.9,
+            "matched_orders_3h": 141,
+            "orders_3h": 150,
+            "buyers_3h": 141,
+            "linkage": 1.0,
+            "pageviews_30m": 543,
+            "pageviews_expected": 384,
+            "healthy_ticks": 20,
+            "holds_cvr": false,
+            "latency_evidence": {
+              "pageview": {
+                "state": "available",
+                "median_lag_seconds": 0
+              },
+              "purchase": {
+                "state": "available",
+                "median_lag_seconds": 3
+              },
+              "cart": {
+                "state": "available",
+                "median_lag_seconds": 2
+              }
+            }
+          }
+        },
+        {
+          "time": "2026-10-15T16:15:00-07:00",
+          "detector": "order_outage",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "cart_people_60m": 198,
+            "orders_60m": 52
+          }
+        },
+        {
+          "time": "2026-10-15T16:20:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "reasons": [],
+            "capture_state": "available",
+            "capture": 0.941935,
+            "capture_rule": "wilson_upper",
+            "capture_bound": 0.961693,
+            "capture_floor": 0.75,
+            "capture_confidence": 0.9,
+            "matched_orders_3h": 146,
+            "orders_3h": 155,
+            "buyers_3h": 146,
+            "linkage": 1.0,
+            "pageviews_30m": 521,
+            "pageviews_expected": 365,
+            "healthy_ticks": 21,
+            "holds_cvr": false,
+            "latency_evidence": {
+              "pageview": {
+                "state": "available",
+                "median_lag_seconds": 0
+              },
+              "purchase": {
+                "state": "available",
+                "median_lag_seconds": 3
+              },
+              "cart": {
+                "state": "available",
+                "median_lag_seconds": 2
+              }
+            }
+          }
+        },
+        {
+          "time": "2026-10-15T16:20:00-07:00",
+          "detector": "order_outage",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "cart_people_60m": 190,
+            "orders_60m": 54
+          }
+        },
+        {
+          "time": "2026-10-15T16:25:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "reasons": [],
+            "capture_state": "available",
+            "capture": 0.936306,
+            "capture_rule": "wilson_upper",
+            "capture_bound": 0.957044,
+            "capture_floor": 0.75,
+            "capture_confidence": 0.9,
+            "matched_orders_3h": 147,
+            "orders_3h": 157,
+            "buyers_3h": 147,
+            "linkage": 1.0,
+            "pageviews_30m": 519,
+            "pageviews_expected": 369,
+            "healthy_ticks": 22,
+            "holds_cvr": false,
+            "latency_evidence": {
+              "pageview": {
+                "state": "available",
+                "median_lag_seconds": 0
+              },
+              "purchase": {
+                "state": "available",
+                "median_lag_seconds": 3
+              },
+              "cart": {
+                "state": "available",
+                "median_lag_seconds": 2
+              }
+            }
+          }
+        },
+        {
+          "time": "2026-10-15T16:25:00-07:00",
+          "detector": "order_outage",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "cart_people_60m": 187,
+            "orders_60m": 51
+          }
+        },
+        {
+          "time": "2026-10-15T16:30:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "reasons": [],
+            "capture_state": "available",
+            "capture": 0.93865,
+            "capture_rule": "wilson_upper",
+            "capture_bound": 0.958638,
+            "capture_floor": 0.75,
+            "capture_confidence": 0.9,
+            "matched_orders_3h": 153,
+            "orders_3h": 163,
+            "buyers_3h": 153,
+            "linkage": 1.0,
+            "pageviews_30m": 552,
+            "pageviews_expected": 373,
+            "healthy_ticks": 23,
+            "holds_cvr": false,
+            "latency_evidence": {
+              "pageview": {
+                "state": "available",
+                "median_lag_seconds": 0
+              },
+              "purchase": {
+                "state": "available",
+                "median_lag_seconds": 4
+              },
+              "cart": {
+                "state": "available",
+                "median_lag_seconds": 2
+              }
+            }
+          }
+        },
+        {
+          "time": "2026-10-15T16:30:00-07:00",
+          "detector": "order_outage",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "cart_people_60m": 192,
+            "orders_60m": 58
+          }
+        },
+        {
+          "time": "2026-10-15T16:35:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "reasons": [],
+            "capture_state": "available",
+            "capture": 0.933735,
+            "capture_rule": "wilson_upper",
+            "capture_bound": 0.95447,
+            "capture_floor": 0.75,
+            "capture_confidence": 0.9,
+            "matched_orders_3h": 155,
+            "orders_3h": 166,
+            "buyers_3h": 155,
+            "linkage": 1.0,
+            "pageviews_30m": 571,
+            "pageviews_expected": 378,
+            "healthy_ticks": 24,
+            "holds_cvr": false,
+            "latency_evidence": {
+              "pageview": {
+                "state": "available",
+                "median_lag_seconds": 0
+              },
+              "purchase": {
+                "state": "available",
+                "median_lag_seconds": 4
+              },
+              "cart": {
+                "state": "available",
+                "median_lag_seconds": 2
+              }
+            }
+          }
+        },
+        {
+          "time": "2026-10-15T16:35:00-07:00",
+          "detector": "order_outage",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "cart_people_60m": 197,
+            "orders_60m": 62
+          }
+        },
+        {
+          "time": "2026-10-15T16:40:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "reasons": [],
+            "capture_state": "available",
+            "capture": 0.931677,
+            "capture_rule": "wilson_upper",
+            "capture_bound": 0.953043,
+            "capture_floor": 0.75,
+            "capture_confidence": 0.9,
+            "matched_orders_3h": 150,
+            "orders_3h": 161,
+            "buyers_3h": 150,
+            "linkage": 1.0,
+            "pageviews_30m": 555,
+            "pageviews_expected": 400,
+            "healthy_ticks": 25,
+            "holds_cvr": false,
+            "latency_evidence": {
+              "pageview": {
+                "state": "available",
+                "median_lag_seconds": 0
+              },
+              "purchase": {
+                "state": "available",
+                "median_lag_seconds": 4
+              },
+              "cart": {
+                "state": "available",
+                "median_lag_seconds": 2
+              }
+            }
+          }
+        },
+        {
+          "time": "2026-10-15T16:40:00-07:00",
+          "detector": "order_outage",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "cart_people_60m": 193,
+            "orders_60m": 59
+          }
+        },
+        {
+          "time": "2026-10-15T16:45:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "reasons": [],
+            "capture_state": "available",
+            "capture": 0.93038,
+            "capture_rule": "wilson_upper",
+            "capture_bound": 0.952143,
+            "capture_floor": 0.75,
+            "capture_confidence": 0.9,
+            "matched_orders_3h": 147,
+            "orders_3h": 158,
+            "buyers_3h": 147,
+            "linkage": 1.0,
+            "pageviews_30m": 557,
+            "pageviews_expected": 405,
+            "healthy_ticks": 26,
+            "holds_cvr": false,
+            "latency_evidence": {
+              "pageview": {
+                "state": "available",
+                "median_lag_seconds": 0
+              },
+              "purchase": {
+                "state": "available",
+                "median_lag_seconds": 3
+              },
+              "cart": {
+                "state": "available",
+                "median_lag_seconds": 2
+              }
+            }
+          }
+        },
+        {
+          "time": "2026-10-15T16:45:00-07:00",
+          "detector": "order_outage",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "cart_people_60m": 190,
+            "orders_60m": 55
+          }
+        },
+        {
+          "time": "2026-10-15T16:50:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "reasons": [],
+            "capture_state": "available",
+            "capture": 0.924528,
+            "capture_rule": "wilson_upper",
+            "capture_bound": 0.947247,
+            "capture_floor": 0.75,
+            "capture_confidence": 0.9,
+            "matched_orders_3h": 147,
+            "orders_3h": 159,
+            "buyers_3h": 147,
+            "linkage": 1.0,
+            "pageviews_30m": 570,
+            "pageviews_expected": 413,
+            "healthy_ticks": 27,
+            "holds_cvr": false,
+            "latency_evidence": {
+              "pageview": {
+                "state": "available",
+                "median_lag_seconds": 0
+              },
+              "purchase": {
+                "state": "available",
+                "median_lag_seconds": 3
+              },
+              "cart": {
+                "state": "available",
+                "median_lag_seconds": 2
+              }
+            }
+          }
+        },
+        {
+          "time": "2026-10-15T16:50:00-07:00",
+          "detector": "order_outage",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "cart_people_60m": 192,
+            "orders_60m": 56
+          }
+        },
+        {
+          "time": "2026-10-15T16:55:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "reasons": [],
+            "capture_state": "available",
+            "capture": 0.938272,
+            "capture_rule": "wilson_upper",
+            "capture_bound": 0.958381,
+            "capture_floor": 0.75,
+            "capture_confidence": 0.9,
+            "matched_orders_3h": 152,
+            "orders_3h": 162,
+            "buyers_3h": 152,
+            "linkage": 1.0,
+            "pageviews_30m": 544,
+            "pageviews_expected": 439,
+            "healthy_ticks": 28,
+            "holds_cvr": false,
+            "latency_evidence": {
+              "pageview": {
+                "state": "available",
+                "median_lag_seconds": 0
+              },
+              "purchase": {
+                "state": "available",
+                "median_lag_seconds": 3
+              },
+              "cart": {
+                "state": "available",
+                "median_lag_seconds": 2
+              }
+            }
+          }
+        },
+        {
+          "time": "2026-10-15T16:55:00-07:00",
+          "detector": "order_outage",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "cart_people_60m": 193,
+            "orders_60m": 60
+          }
+        },
+        {
+          "time": "2026-10-15T17:00:00-07:00",
+          "detector": "measurement",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "reasons": [],
+            "capture_state": "available",
+            "capture": 0.934524,
+            "capture_rule": "wilson_upper",
+            "capture_bound": 0.955017,
+            "capture_floor": 0.75,
+            "capture_confidence": 0.9,
+            "matched_orders_3h": 157,
+            "orders_3h": 168,
+            "buyers_3h": 157,
+            "linkage": 1.0,
+            "pageviews_30m": 557,
+            "pageviews_expected": null,
+            "healthy_ticks": 29,
+            "holds_cvr": false,
+            "latency_evidence": {
+              "pageview": {
+                "state": "available",
+                "median_lag_seconds": 0
+              },
+              "purchase": {
+                "state": "available",
+                "median_lag_seconds": 3
+              },
+              "cart": {
+                "state": "available",
+                "median_lag_seconds": 2
+              }
+            }
+          }
+        },
+        {
+          "time": "2026-10-15T17:00:00-07:00",
+          "detector": "order_outage",
+          "values": {
+            "state": "ok",
+            "severity": null,
+            "cart_people_60m": 205,
+            "orders_60m": 64
+          }
+        }
+      ],
+      "metric_scopes": [
+        {
+          "start": "2026-10-15T14:00:00-07:00",
+          "end": "2026-10-15T17:00:00-07:00",
+          "metric_revision": "five-pages-2026-10-01"
+        }
+      ],
+      "sampling": "every check",
+      "namespace_kind": "live",
+      "scope": "Monitor check history: five-minute measurement/order-outage checks and hourly H:05 CVR/traffic checks; measurement rows are overlapping trailing three-hour totals and must never be summed; CVR expected/p0 come from pooled matching windows over the prior 14 days and traffic expected is the median of the previous seven same-hour visitor counts. metric_scopes identifies the page-set revision for each time range; rows without a saved revision used the historical four-page scope. Do not compare counts across page-set revisions; calibration is intentionally retained across the October 1 expansion. Compact history: reason_legend expands reason codes; numeric values are rounded to six decimal places and median lag to whole seconds; counts and recorded rule states are retained.",
+      "reason_legend": {},
+      "status": "ok"
+    },
+    "recorded": true,
+    "source": "production run_log export (read-only)"
+  }
+]

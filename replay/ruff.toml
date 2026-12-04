@@ -1,0 +1,7 @@
+# Inherit correctness rules and file scope. The ban list below replaces, not extends,
+# the parent's: replay may import tests/evidence (dev data), but not msgspec/psycopg.
+extend = "../ruff.toml"
+
+[lint.flake8-tidy-imports.banned-api]
+"msgspec".msg = "Replay stays stdlib-only; do not import msgspec."
+"psycopg".msg = "Replay stays stdlib-only; do not import psycopg."

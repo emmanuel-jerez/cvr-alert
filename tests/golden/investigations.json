@@ -1,0 +1,33 @@
+{
+  "outcome": {
+    "state": "processed"
+  },
+  "investigations": {
+    "rows": [
+      {
+        "incident_id": "offline:strict-001",
+        "parent_ts": "1790280300.000000",
+        "detector": "measurement",
+        "payload": "{\"action\":\"initial\",\"context\":{},\"detector\":\"measurement\",\"incident_id\":\"offline:strict-001\",\"mode\":\"strict\",\"severity\":\"P1\",\"time\":1790280300,\"values\":{\"reasons\":[\"capture_unavailable_read\"],\"state\":\"alert\"}}",
+        "status": "sent",
+        "analysis_attempts": 1,
+        "delivery_attempts": 1,
+        "claim": null,
+        "claim_until": 0.0,
+        "next_attempt": 0.0,
+        "ambiguous": 0,
+        "answer": "{\"actions\":[{\"action\":\"Check purchase-event construction.\",\"owner\":\"analytics\",\"why\":\"Validate the measurement inputs.\"}],\"likely\":[],\"summary\":\"The cause remains undetermined.\",\"undetermined\":[{\"blocked_by\":\"Unavailable change history\",\"question\":\"What changed?\"}]}",
+        "execution_log": "[{\"args\":{\"window\":{\"end\":\"2026-09-24T13:05:00-07:00\",\"start\":\"2026-09-24T10:05:00-07:00\"}},\"duration_ms\":0,\"id\":\"t1\",\"name\":\"slack_context\",\"result_digest\":\"6ea4fece3217a00e24882c9c3d274fddeb2acf32278456ab087969c23efc6aa0\",\"status\":\"not_recorded\"}]",
+        "transport_meta": "{\"checked_at\":\"2026-09-24T13:05:00-07:00\",\"effort\":\"none\",\"model\":\"scripted\",\"transport\":\"scripted\"}",
+        "reply": "🔎 What we found\nThe cause remains undetermined.\nStill checking\n• What changed?\nNext steps\n• <@U0EXAMPLE01> will follow up on the technical checks.\nchecked 2026-09-24 1:05pm PT\n",
+        "reply_ts": "1.000000",
+        "error_code": null,
+        "created_at": 1790280300.0,
+        "updated_at": 1790280300.0
+      }
+    ]
+  },
+  "messages": [
+    "{\"key\":\"investigator:aaeb38886ef7874d6694162fecb29641196b2d3cca13c0efe8986fb0071181a9\",\"text\":\"🔎 What we found\\nThe cause remains undetermined.\\nStill checking\\n• What changed?\\nNext steps\\n• <@U0EXAMPLE01> will follow up on the technical checks.\\nchecked 2026-09-24 1:05pm PT\\n\",\"parent\":\"1790280300.000000\",\"ts\":\"1.000000\",\"blocks\":[{\"type\":\"header\",\"text\":{\"type\":\"plain_text\",\"text\":\"🔎 What we found\"}},{\"type\":\"section\",\"text\":{\"type\":\"mrkdwn\",\"text\":\"*The cause remains undetermined.*\"}},{\"type\":\"divider\"},{\"type\":\"context\",\"elements\":[{\"type\":\"mrkdwn\",\"text\":\"Still checking\"}]},{\"type\":\"section\",\"text\":{\"type\":\"mrkdwn\",\"text\":\"• What changed?\"}},{\"type\":\"context\",\"elements\":[{\"type\":\"mrkdwn\",\"text\":\"Next steps\"}]},{\"type\":\"section\",\"text\":{\"type\":\"mrkdwn\",\"text\":\"• <@U0EXAMPLE01> will follow up on the technical checks.\"}},{\"type\":\"context\",\"elements\":[{\"type\":\"mrkdwn\",\"text\":\"checked 2026-09-24 1:05pm PT\"}]}]}"
+  ]
+}

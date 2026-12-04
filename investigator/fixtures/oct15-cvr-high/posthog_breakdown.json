@@ -1,0 +1,458 @@
+[
+  {
+    "args": {
+      "dimension": "utm_campaign",
+      "window": {
+        "start": "2026-10-15T14:00:00-07:00",
+        "end": "2026-10-15T17:00:00-07:00"
+      }
+    },
+    "result": {
+      "rows": [
+        [
+          "Scaling - Female - EyeG - Bidcap",
+          760,
+          63
+        ],
+        [
+          "Male - EyeG - TOF - Bidcap",
+          452,
+          14
+        ],
+        [
+          "Scaling - Male - EyeG - TOF - Bidcap",
+          321,
+          14
+        ],
+        [
+          "Scaling - EyeG - Lowest Cost",
+          274,
+          2
+        ],
+        [
+          "BOF - EyeG - Bidcap",
+          177,
+          15
+        ],
+        [
+          "Retention - EyeG - Bidcap",
+          71,
+          2
+        ],
+        [
+          "(none)",
+          53,
+          2
+        ],
+        [
+          "EyeG - USA - TOF - CREATIVE TESTING - ABO",
+          43,
+          2
+        ],
+        [
+          "20261014_email_broadcast_Education_Leads",
+          27,
+          2
+        ],
+        [
+          "(other source)",
+          23,
+          1
+        ]
+      ],
+      "totals": {
+        "people": 2244,
+        "buyers": 124
+      },
+      "scope": "Filtered first-view cohort; qualifying Eye Gel buyers from live Shopify orders (same read as the monitor). Live buyers are current as of the order read at 2026-10-16T15:19:29-07:00, covering orders created before 2026-10-15T23:59:59-07:00. Warehouse counts can be incomplete for the last six hours.",
+      "observed_at": "2026-10-15T17:05:00-07:00",
+      "buyer_availability": "current as of order_read_at",
+      "buyer_source": "live Shopify orders (same read as the monitor)",
+      "live_order_read": "ok",
+      "order_read_at": "2026-10-16T15:19:29-07:00",
+      "order_read_cutoff": "2026-10-15T23:59:59-07:00",
+      "status": "ok"
+    },
+    "recorded": true,
+    "source": "live read-only API"
+  },
+  {
+    "args": {
+      "dimension": "utm_content",
+      "window": {
+        "start": "2026-10-15T14:00:00-07:00",
+        "end": "2026-10-15T17:00:00-07:00"
+      }
+    },
+    "result": {
+      "rows": [
+        [
+          "INF_ID0169_Julie Miller_Fast Results_Before/After_EyeGel_EyeG Flip Game OP_Video_WL - Copy",
+          522,
+          50
+        ],
+        [
+          "ATTS_ID0161_Phil Cowley_Best Value_67% Off_EyeGel_EyeG Flip Game OP_Video_WL_V1 - Copy",
+          272,
+          11
+        ],
+        [
+          "ATTS_C31969_Joe Hodnicki_Aging Skin_Instant Blur_No filter. No AI. Judge yourself_Eye Gel_EyeG 7 Reasons ADVT_Video_WL_C",
+          217,
+          6
+        ],
+        [
+          "ATTS_C28757_Stephen Harrison_Best Value_Instant Blur_this is witchcraft_Eye Gel_EyeG 7 Reasons ADVT_Video_WL_COMPLIANT -",
+          150,
+          5
+        ],
+        [
+          "(none)",
+          114,
+          10
+        ],
+        [
+          "ATTS_C31794_Jyll Wozniak_Fast Results_Under Eye Bags__No need to say anything_Eye Gel_EyeG 7 Reasons ADVT_Video_WL_COMPL",
+          109,
+          2
+        ],
+        [
+          "(other source)",
+          86,
+          5
+        ],
+        [
+          "ATTS_C31845_Marcus Contreras_Aging Skin_Under Eye Bags_Looksmaxing my dad_Eye Gel_EyeG 7 Reasons ADVT_Video_WL_COMPLIANT",
+          76,
+          3
+        ],
+        [
+          "ATTS_C26453_Bianca Davies_Fast Results_I look 20 years younger_Eye Gel_EyeG 7 Reasons ADVT_Video_WL - Copy 3",
+          51,
+          0
+        ],
+        [
+          "ATTS_C30188_Danielle Bailor_Fast Results_Under Eye Bags_clearly we're both obsessed_Eye Gel_EyeG 7 Reasons ADVT_Video_WL",
+          48,
+          0
+        ]
+      ],
+      "totals": {
+        "people": 2244,
+        "buyers": 124
+      },
+      "scope": "Filtered first-view cohort; qualifying Eye Gel buyers from live Shopify orders (same read as the monitor). Live buyers are current as of the order read at 2026-10-16T15:19:29-07:00, covering orders created before 2026-10-15T23:59:59-07:00. Warehouse counts can be incomplete for the last six hours.",
+      "observed_at": "2026-10-15T17:05:00-07:00",
+      "buyer_availability": "current as of order_read_at",
+      "buyer_source": "live Shopify orders (same read as the monitor)",
+      "live_order_read": "ok",
+      "order_read_at": "2026-10-16T15:19:29-07:00",
+      "order_read_cutoff": "2026-10-15T23:59:59-07:00",
+      "status": "ok"
+    },
+    "recorded": true,
+    "source": "live read-only API"
+  },
+  {
+    "args": {
+      "dimension": "utm_source_medium",
+      "window": {
+        "start": "2026-10-15T14:00:00-07:00",
+        "end": "2026-10-15T17:00:00-07:00"
+      }
+    },
+    "result": {
+      "rows": [
+        [
+          "fb / paid social",
+          1385,
+          84
+        ],
+        [
+          "ig / paid social",
+          710,
+          29
+        ],
+        [
+          "(none)",
+          53,
+          2
+        ],
+        [
+          "Klaviyo / email",
+          36,
+          3
+        ],
+        [
+          "facebook / paid",
+          30,
+          1
+        ],
+        [
+          "postscript / sms",
+          25,
+          5
+        ],
+        [
+          "(other source)",
+          5,
+          0
+        ]
+      ],
+      "totals": {
+        "people": 2244,
+        "buyers": 124
+      },
+      "scope": "Filtered first-view cohort; qualifying Eye Gel buyers from live Shopify orders (same read as the monitor). Live buyers are current as of the order read at 2026-10-16T15:19:29-07:00, covering orders created before 2026-10-15T23:59:59-07:00. Warehouse counts can be incomplete for the last six hours.",
+      "observed_at": "2026-10-15T17:05:00-07:00",
+      "buyer_availability": "current as of order_read_at",
+      "buyer_source": "live Shopify orders (same read as the monitor)",
+      "live_order_read": "ok",
+      "order_read_at": "2026-10-16T15:19:29-07:00",
+      "order_read_cutoff": "2026-10-15T23:59:59-07:00",
+      "status": "ok"
+    },
+    "recorded": true,
+    "source": "live read-only API"
+  },
+  {
+    "args": {
+      "dimension": "device_type",
+      "window": {
+        "start": "2026-10-15T14:00:00-07:00",
+        "end": "2026-10-15T17:00:00-07:00"
+      }
+    },
+    "result": {
+      "rows": [
+        [
+          "Mobile",
+          2168,
+          123
+        ],
+        [
+          "Tablet",
+          48,
+          0
+        ],
+        [
+          "Desktop",
+          28,
+          1
+        ]
+      ],
+      "totals": {
+        "people": 2244,
+        "buyers": 124
+      },
+      "scope": "Filtered first-view cohort; qualifying Eye Gel buyers from live Shopify orders (same read as the monitor). Live buyers are current as of the order read at 2026-10-16T15:19:29-07:00, covering orders created before 2026-10-15T23:59:59-07:00. Warehouse counts can be incomplete for the last six hours.",
+      "observed_at": "2026-10-15T17:05:00-07:00",
+      "buyer_availability": "current as of order_read_at",
+      "buyer_source": "live Shopify orders (same read as the monitor)",
+      "live_order_read": "ok",
+      "order_read_at": "2026-10-16T15:19:29-07:00",
+      "order_read_cutoff": "2026-10-15T23:59:59-07:00",
+      "status": "ok"
+    },
+    "recorded": true,
+    "source": "live read-only API"
+  },
+  {
+    "args": {
+      "dimension": "browser",
+      "window": {
+        "start": "2026-10-15T14:00:00-07:00",
+        "end": "2026-10-15T17:00:00-07:00"
+      }
+    },
+    "result": {
+      "rows": [
+        [
+          "Facebook Mobile",
+          983,
+          60
+        ],
+        [
+          "Mobile Safari",
+          672,
+          29
+        ],
+        [
+          "Chrome",
+          565,
+          33
+        ],
+        [
+          "Chrome iOS",
+          9,
+          1
+        ],
+        [
+          "Samsung Internet",
+          8,
+          1
+        ],
+        [
+          "Microsoft Edge",
+          4,
+          0
+        ],
+        [
+          "Safari",
+          3,
+          0
+        ]
+      ],
+      "totals": {
+        "people": 2244,
+        "buyers": 124
+      },
+      "scope": "Filtered first-view cohort; qualifying Eye Gel buyers from live Shopify orders (same read as the monitor). Live buyers are current as of the order read at 2026-10-16T15:19:29-07:00, covering orders created before 2026-10-15T23:59:59-07:00. Warehouse counts can be incomplete for the last six hours.",
+      "observed_at": "2026-10-15T17:05:00-07:00",
+      "buyer_availability": "current as of order_read_at",
+      "buyer_source": "live Shopify orders (same read as the monitor)",
+      "live_order_read": "ok",
+      "order_read_at": "2026-10-16T15:19:29-07:00",
+      "order_read_cutoff": "2026-10-15T23:59:59-07:00",
+      "status": "ok"
+    },
+    "recorded": true,
+    "source": "live read-only API"
+  },
+  {
+    "args": {
+      "dimension": "country",
+      "window": {
+        "start": "2026-10-15T14:00:00-07:00",
+        "end": "2026-10-15T17:00:00-07:00"
+      }
+    },
+    "result": {
+      "rows": [
+        [
+          "US",
+          2237,
+          124
+        ],
+        [
+          "PE",
+          2,
+          0
+        ],
+        [
+          "CA",
+          1,
+          0
+        ],
+        [
+          "IE",
+          1,
+          0
+        ],
+        [
+          "JP",
+          1,
+          0
+        ],
+        [
+          "MX",
+          1,
+          0
+        ],
+        [
+          "PT",
+          1,
+          0
+        ]
+      ],
+      "totals": {
+        "people": 2244,
+        "buyers": 124
+      },
+      "scope": "Filtered first-view cohort; qualifying Eye Gel buyers from live Shopify orders (same read as the monitor). Live buyers are current as of the order read at 2026-10-16T15:19:29-07:00, covering orders created before 2026-10-15T23:59:59-07:00. Warehouse counts can be incomplete for the last six hours.",
+      "observed_at": "2026-10-15T17:05:00-07:00",
+      "buyer_availability": "current as of order_read_at",
+      "buyer_source": "live Shopify orders (same read as the monitor)",
+      "live_order_read": "ok",
+      "order_read_at": "2026-10-16T15:19:29-07:00",
+      "order_read_cutoff": "2026-10-15T23:59:59-07:00",
+      "status": "ok"
+    },
+    "recorded": true,
+    "source": "live read-only API"
+  },
+  {
+    "args": {
+      "dimension": "landing_page",
+      "window": {
+        "start": "2026-10-15T14:00:00-07:00",
+        "end": "2026-10-15T17:00:00-07:00"
+      }
+    },
+    "result": {
+      "rows": [
+        [
+          "https://deals.beautyco.example/eg10-main-shopify",
+          1137,
+          37
+        ],
+        [
+          "https://deals.beautyco.example/eg41-bof",
+          1107,
+          87
+        ]
+      ],
+      "totals": {
+        "people": 2244,
+        "buyers": 124
+      },
+      "scope": "Filtered first-view cohort; qualifying Eye Gel buyers from live Shopify orders (same read as the monitor). Live buyers are current as of the order read at 2026-10-16T15:19:29-07:00, covering orders created before 2026-10-15T23:59:59-07:00. Warehouse counts can be incomplete for the last six hours.",
+      "observed_at": "2026-10-15T17:05:00-07:00",
+      "buyer_availability": "current as of order_read_at",
+      "buyer_source": "live Shopify orders (same read as the monitor)",
+      "live_order_read": "ok",
+      "order_read_at": "2026-10-16T15:19:29-07:00",
+      "order_read_cutoff": "2026-10-15T23:59:59-07:00",
+      "status": "ok"
+    },
+    "recorded": true,
+    "source": "live read-only API"
+  },
+  {
+    "args": {
+      "dimension": "new_vs_returning",
+      "window": {
+        "start": "2026-10-15T14:00:00-07:00",
+        "end": "2026-10-15T17:00:00-07:00"
+      }
+    },
+    "result": {
+      "rows": [
+        [
+          "new",
+          1535,
+          68
+        ],
+        [
+          "returning",
+          709,
+          56
+        ]
+      ],
+      "totals": {
+        "people": 2244,
+        "buyers": 124
+      },
+      "scope": "Filtered first-view cohort; qualifying Eye Gel buyers from live Shopify orders (same read as the monitor). Live buyers are current as of the order read at 2026-10-16T15:19:29-07:00, covering orders created before 2026-10-15T23:59:59-07:00. Warehouse counts can be incomplete for the last six hours. Returning means the person viewed one of the five monitored pages in the 30 days before the window start.",
+      "observed_at": "2026-10-15T17:05:00-07:00",
+      "buyer_availability": "current as of order_read_at",
+      "buyer_source": "live Shopify orders (same read as the monitor)",
+      "live_order_read": "ok",
+      "order_read_at": "2026-10-16T15:19:29-07:00",
+      "order_read_cutoff": "2026-10-15T23:59:59-07:00",
+      "status": "ok"
+    },
+    "recorded": true,
+    "source": "live read-only API"
+  }
+]

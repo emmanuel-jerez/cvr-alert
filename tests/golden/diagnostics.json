@@ -1,0 +1,3670 @@
+{
+  "posthog:envelope-none": {
+    "outcome": {
+      "exception": "AttributeError",
+      "message": "'NoneType' object has no attribute 'get'"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "AttributeError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"AttributeError\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "posthog:envelope-list": {
+    "outcome": {
+      "exception": "AttributeError",
+      "message": "'list' object has no attribute 'get'"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "AttributeError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"AttributeError\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "posthog:envelope-string": {
+    "outcome": {
+      "exception": "AttributeError",
+      "message": "'str' object has no attribute 'get'"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "AttributeError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"AttributeError\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "posthog:error": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "event query incomplete or cached"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "ReadFailure",
+        "detail_code": "event_incomplete_or_cached",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"event_incomplete_or_cached\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "posthog:hasMore": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "event query incomplete or cached"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "ReadFailure",
+        "detail_code": "event_incomplete_or_cached",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"event_incomplete_or_cached\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "posthog:has_more": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "event query incomplete or cached"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "ReadFailure",
+        "detail_code": "event_incomplete_or_cached",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"event_incomplete_or_cached\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "posthog:is_cached": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "event query incomplete or cached"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "ReadFailure",
+        "detail_code": "event_incomplete_or_cached",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"event_incomplete_or_cached\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "posthog:backend-159": {
+    "outcome": {
+      "exception": "DeliveryFailure",
+      "message": "delivery failed"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "DeliveryFailure",
+        "detail_code": "posthog_timeout",
+        "transport_kind": "posthog_timeout",
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": true,
+        "skip_reason": null,
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 10,
+        "remaining_budget_s": 900.0
+      },
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "DeliveryFailure",
+        "detail_code": "posthog_timeout",
+        "transport_kind": "posthog_timeout",
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 2,
+        "retried": true,
+        "skip_reason": null,
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 10,
+        "remaining_budget_s": 900.0
+      },
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "DeliveryFailure",
+        "detail_code": "posthog_timeout",
+        "transport_kind": "posthog_timeout",
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 3,
+        "retried": false,
+        "skip_reason": "retry_exhausted",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"posthog_timeout\", \"elapsed_s\": 0.0, \"error_class\": \"DeliveryFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": true, \"retry_after_s\": 0, \"retry_wait_s\": 10, \"skip_reason\": null, \"transport_kind\": \"posthog_timeout\"}",
+      "{\"attempt\": 2, \"detail_code\": \"posthog_timeout\", \"elapsed_s\": 0.0, \"error_class\": \"DeliveryFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": true, \"retry_after_s\": 0, \"retry_wait_s\": 10, \"skip_reason\": null, \"transport_kind\": \"posthog_timeout\"}",
+      "{\"attempt\": 3, \"detail_code\": \"posthog_timeout\", \"elapsed_s\": 0.0, \"error_class\": \"DeliveryFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"retry_exhausted\", \"transport_kind\": \"posthog_timeout\"}"
+    ]
+  },
+  "posthog:backend-202": {
+    "outcome": {
+      "exception": "DeliveryFailure",
+      "message": "delivery failed"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "DeliveryFailure",
+        "detail_code": "posthog_concurrency",
+        "transport_kind": "posthog_concurrency",
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": true,
+        "skip_reason": null,
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 10,
+        "remaining_budget_s": 900.0
+      },
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "DeliveryFailure",
+        "detail_code": "posthog_concurrency",
+        "transport_kind": "posthog_concurrency",
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 2,
+        "retried": true,
+        "skip_reason": null,
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 10,
+        "remaining_budget_s": 900.0
+      },
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "DeliveryFailure",
+        "detail_code": "posthog_concurrency",
+        "transport_kind": "posthog_concurrency",
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 3,
+        "retried": false,
+        "skip_reason": "retry_exhausted",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"posthog_concurrency\", \"elapsed_s\": 0.0, \"error_class\": \"DeliveryFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": true, \"retry_after_s\": 0, \"retry_wait_s\": 10, \"skip_reason\": null, \"transport_kind\": \"posthog_concurrency\"}",
+      "{\"attempt\": 2, \"detail_code\": \"posthog_concurrency\", \"elapsed_s\": 0.0, \"error_class\": \"DeliveryFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": true, \"retry_after_s\": 0, \"retry_wait_s\": 10, \"skip_reason\": null, \"transport_kind\": \"posthog_concurrency\"}",
+      "{\"attempt\": 3, \"detail_code\": \"posthog_concurrency\", \"elapsed_s\": 0.0, \"error_class\": \"DeliveryFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"retry_exhausted\", \"transport_kind\": \"posthog_concurrency\"}"
+    ]
+  },
+  "posthog:missing-results": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "event query incomplete"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "ReadFailure",
+        "detail_code": "event_incomplete",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"event_incomplete\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "posthog:missing-columns": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "event query incomplete"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "ReadFailure",
+        "detail_code": "event_incomplete",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"event_incomplete\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "posthog:results-object": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "event query incomplete"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "ReadFailure",
+        "detail_code": "event_incomplete",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"event_incomplete\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "posthog:columns-object": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "event query incomplete"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "ReadFailure",
+        "detail_code": "event_incomplete",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"event_incomplete\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "posthog:wrong-columns": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "unexpected aggregate schema"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "ReadFailure",
+        "detail_code": "aggregate_schema",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"aggregate_schema\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "posthog:duplicate-columns": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "unexpected aggregate schema"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "ReadFailure",
+        "detail_code": "aggregate_schema",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"aggregate_schema\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "posthog:unhashable-column": {
+    "outcome": {
+      "exception": "TypeError",
+      "message": "unhashable type: 'list'"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "TypeError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"TypeError\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "posthog:row-width": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "event query malformed"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "ReadFailure",
+        "detail_code": "event_malformed",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"event_malformed\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "posthog:row-none": {
+    "outcome": {
+      "exception": "TypeError",
+      "message": "object of type 'NoneType' has no len()"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "TypeError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"TypeError\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "posthog:empty-grid": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "event grid incomplete"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "ReadFailure",
+        "detail_code": "event_grid",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"event_grid\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "posthog:multiple-grid": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "event grid incomplete"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "ReadFailure",
+        "detail_code": "event_grid",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"event_grid\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "posthog:wrong-tick": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "event grid incomplete"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "ReadFailure",
+        "detail_code": "event_grid",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"event_grid\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "posthog:tick-string": {
+    "outcome": {
+      "exception": "ValueError",
+      "message": "invalid literal for int() with base 10: 'bad'"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "ValueError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"ValueError\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "posthog:tick-none": {
+    "outcome": {
+      "exception": "TypeError",
+      "message": "int() argument must be a string, a bytes-like object or a real number, not 'NoneType'"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "TypeError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"TypeError\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "posthog:tick-nan": {
+    "outcome": {
+      "exception": "ValueError",
+      "message": "cannot convert float NaN to integer"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "ValueError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"ValueError\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "posthog:tick-inf": {
+    "outcome": {
+      "exception": "OverflowError",
+      "message": "cannot convert float infinity to integer"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "OverflowError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"OverflowError\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "posthog:value-string": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "invalid aggregate value"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "ReadFailure",
+        "detail_code": "aggregate_value",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"aggregate_value\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "posthog:value-none": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "invalid aggregate value"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "ReadFailure",
+        "detail_code": "aggregate_value",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"aggregate_value\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "posthog:value-nan": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "invalid aggregate value"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "ReadFailure",
+        "detail_code": "aggregate_value",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"aggregate_value\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "posthog:value-inf": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "invalid aggregate value"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "ReadFailure",
+        "detail_code": "aggregate_value",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"aggregate_value\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "posthog:value-negative": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "negative count"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "ReadFailure",
+        "detail_code": "negative_count",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"negative_count\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "posthog:value-huge": {
+    "outcome": {
+      "exception": "OverflowError",
+      "message": "int too large to convert to float"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "OverflowError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"OverflowError\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "posthog:bool-accepted": {
+    "outcome": {
+      "returned": {
+        "buyers_3h": true,
+        "cart_ingested": 1,
+        "cart_people_60m": 1,
+        "eg_orders_60m": 1,
+        "last_order": 1,
+        "linked_buyers_3h": 1,
+        "matched_orders_3h": 1,
+        "orders_3h": 1,
+        "pageview_ingested": 1,
+        "pageviews_30m": 1,
+        "purchase_events_3h": 1,
+        "purchase_ingested": 1,
+        "tick": 1790280300,
+        "unclassified_orders_3h": 1,
+        "valid_purchase_events_3h": 1
+      }
+    },
+    "failures": [],
+    "logs": []
+  },
+  "posthog:diagnostic-json": {
+    "outcome": {
+      "exception": "JSONDecodeError",
+      "message": "Expecting property name enclosed in double quotes: line 1 column 2 (char 1)"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "diagnostics",
+        "error_class": "JSONDecodeError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"JSONDecodeError\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"diagnostics\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "posthog:diagnostic-none": {
+    "outcome": {
+      "exception": "TypeError",
+      "message": "the JSON object must be str, bytes or bytearray, not NoneType"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "diagnostics",
+        "error_class": "TypeError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"TypeError\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"diagnostics\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "posthog:diagnostic-nonstring": {
+    "outcome": {
+      "exception": "TypeError",
+      "message": "the JSON object must be str, bytes or bytearray, not dict"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "diagnostics",
+        "error_class": "TypeError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"TypeError\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"diagnostics\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "posthog:diagnostic-scalar-accepted": {
+    "outcome": {
+      "returned": {
+        "page": true
+      }
+    },
+    "failures": [],
+    "logs": []
+  },
+  "posthog:negative-lag-accepted": {
+    "outcome": {
+      "returned": {
+        "cart_deliveries": 1,
+        "cart_median_lag_seconds": -1,
+        "pageview_deliveries": 1,
+        "pageview_median_lag_seconds": -1,
+        "purchase_deliveries": 1,
+        "purchase_median_lag_seconds": -1,
+        "tick": 1790280300
+      }
+    },
+    "failures": [],
+    "logs": []
+  },
+  "posthog:diagnostic-unhashable-dimension": {
+    "outcome": {
+      "exception": "TypeError",
+      "message": "unhashable type: 'list'"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "diagnostics",
+        "error_class": "TypeError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"TypeError\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"diagnostics\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:token-none": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "invalid access token response"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "ReadFailure",
+        "detail_code": "token_response",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"token_response\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:token-list": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "invalid access token response"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "ReadFailure",
+        "detail_code": "token_response",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"token_response\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:token-missing": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "invalid access token response"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "ReadFailure",
+        "detail_code": "token_response",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"token_response\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:token-empty": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "invalid access token response"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "ReadFailure",
+        "detail_code": "token_response",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"token_response\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:token-whitespace": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "invalid access token response"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "ReadFailure",
+        "detail_code": "token_response",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"token_response\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:token-numeric": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "invalid access token response"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "ReadFailure",
+        "detail_code": "token_response",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"token_response\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:expiry-none": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "invalid access token expiry"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "ReadFailure",
+        "detail_code": "token_expiry",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"token_expiry\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:expiry-zero": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "invalid access token expiry"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "ReadFailure",
+        "detail_code": "token_expiry",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"token_expiry\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:expiry-negative": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "invalid access token expiry"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "ReadFailure",
+        "detail_code": "token_expiry",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"token_expiry\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:expiry-string": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "invalid access token expiry"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "ReadFailure",
+        "detail_code": "token_expiry",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"token_expiry\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:expiry-bool": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "invalid access token expiry"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "ReadFailure",
+        "detail_code": "token_expiry",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"token_expiry\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:expiry-inf": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "invalid access token expiry"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "ReadFailure",
+        "detail_code": "token_expiry",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"token_expiry\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:expiry-nan": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "invalid access token expiry"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "ReadFailure",
+        "detail_code": "token_expiry",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"token_expiry\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:expiry-huge": {
+    "outcome": {
+      "exception": "OverflowError",
+      "message": "int too large to convert to float"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "OverflowError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"OverflowError\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:authentication-budget": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "order read budget exceeded"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "ReadFailure",
+        "detail_code": "order_budget",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"order_budget\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:request-budget": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "order read budget exceeded"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "ReadFailure",
+        "detail_code": "order_budget",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"order_budget\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:query-none": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "order query incomplete"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "ReadFailure",
+        "detail_code": "order_incomplete",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"order_incomplete\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:query-list": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "order query incomplete"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "ReadFailure",
+        "detail_code": "order_incomplete",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"order_incomplete\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:query-missing": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "order query incomplete"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "ReadFailure",
+        "detail_code": "order_incomplete",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"order_incomplete\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:query-errors": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "order query incomplete"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "ReadFailure",
+        "detail_code": "order_incomplete",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"order_incomplete\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:query-empty-data": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "order query incomplete"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "ReadFailure",
+        "detail_code": "order_incomplete",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"order_incomplete\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:query-data-list": {
+    "outcome": {
+      "exception": "TypeError",
+      "message": "list indices must be integers or slices, not str"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "TypeError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"TypeError\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:query-extensions-none": {
+    "outcome": {
+      "exception": "AttributeError",
+      "message": "'NoneType' object has no attribute 'get'"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "AttributeError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"AttributeError\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:query-search-warning": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "order search filter not understood"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "ReadFailure",
+        "detail_code": "search_warning",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"search_warning\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:query-search-item-none": {
+    "outcome": {
+      "exception": "AttributeError",
+      "message": "'NoneType' object has no attribute 'get'"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "AttributeError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"AttributeError\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:query-errors-wrong-type": {
+    "outcome": {
+      "exception": "TypeError",
+      "message": "'bool' object is not iterable"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "TypeError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"TypeError\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:throttled-exhausted": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "order read throttled"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "ReadFailure",
+        "detail_code": "order_throttled",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"order_throttled\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:throttled-budget": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "order read throttled"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "ReadFailure",
+        "detail_code": "order_throttled",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 0.5
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"order_throttled\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 0.5, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:throttled-cost-type": {
+    "outcome": {
+      "exception": "TypeError",
+      "message": "unsupported operand type(s) for -: 'str' and 'int'"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "TypeError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"TypeError\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:orders-missing": {
+    "outcome": {
+      "exception": "KeyError",
+      "message": "'orders'"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "KeyError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"KeyError\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:orders-none": {
+    "outcome": {
+      "exception": "TypeError",
+      "message": "'NoneType' object is not subscriptable"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "TypeError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"TypeError\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:nodes-missing": {
+    "outcome": {
+      "exception": "KeyError",
+      "message": "'nodes'"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "KeyError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"KeyError\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:nodes-none": {
+    "outcome": {
+      "exception": "TypeError",
+      "message": "'NoneType' object is not iterable"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "TypeError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"TypeError\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:pageinfo-missing": {
+    "outcome": {
+      "exception": "KeyError",
+      "message": "'pageInfo'"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "KeyError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"KeyError\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:nextpage-missing": {
+    "outcome": {
+      "exception": "KeyError",
+      "message": "'hasNextPage'"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "KeyError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"KeyError\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:order-cursor-missing": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "order pagination incomplete"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "ReadFailure",
+        "detail_code": "order_cursor",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"order_cursor\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:order-cursor-repeat": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "order pagination incomplete"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "ReadFailure",
+        "detail_code": "order_cursor",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"order_cursor\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:identifier": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "malformed identifier"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "ReadFailure",
+        "detail_code": "identifier",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"identifier\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:created-string": {
+    "outcome": {
+      "exception": "ValueError",
+      "message": "Invalid isoformat string: 'bad'"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "ValueError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"ValueError\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:created-none": {
+    "outcome": {
+      "exception": "AttributeError",
+      "message": "'NoneType' object has no attribute 'replace'"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "AttributeError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"AttributeError\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:tags-none": {
+    "outcome": {
+      "exception": "TypeError",
+      "message": "'NoneType' object is not iterable"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "TypeError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"TypeError\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:tag-number": {
+    "outcome": {
+      "exception": "TypeError",
+      "message": "argument of type 'int' is not iterable"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "TypeError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"TypeError\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:app-identifier": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "malformed identifier"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "ReadFailure",
+        "detail_code": "identifier",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"identifier\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:lineitems-none": {
+    "outcome": {
+      "exception": "TypeError",
+      "message": "'NoneType' object is not subscriptable"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "TypeError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"TypeError\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:nodes-number": {
+    "outcome": {
+      "exception": "AttributeError",
+      "message": "'int' object has no attribute 'get'"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "AttributeError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"AttributeError\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:missing-legacyResourceId": {
+    "outcome": {
+      "exception": "KeyError",
+      "message": "'legacyResourceId'"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "KeyError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"KeyError\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:missing-createdAt": {
+    "outcome": {
+      "exception": "KeyError",
+      "message": "'createdAt'"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "KeyError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"KeyError\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:missing-lineItems": {
+    "outcome": {
+      "exception": "KeyError",
+      "message": "'lineItems'"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "KeyError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"KeyError\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:missing-test": {
+    "outcome": {
+      "exception": "KeyError",
+      "message": "'test'"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "KeyError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"KeyError\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:missing-tags": {
+    "outcome": {
+      "exception": "KeyError",
+      "message": "'tags'"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "KeyError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"KeyError\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:product-identifier": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "malformed identifier"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "ReadFailure",
+        "detail_code": "identifier",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"identifier\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:product-identifier-missing": {
+    "outcome": {
+      "returned": {
+        "at": 1790280300,
+        "success": true,
+        "pagination_complete": true,
+        "orders_count": 0,
+        "unclassified": 0
+      }
+    },
+    "failures": [],
+    "logs": []
+  },
+  "shopify:line-cursor-missing": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "line pagination incomplete"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "ReadFailure",
+        "detail_code": "line_cursor",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"line_cursor\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:line-cursor-repeat": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "line pagination incomplete"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "ReadFailure",
+        "detail_code": "line_cursor",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"line_cursor\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:line-order-missing": {
+    "outcome": {
+      "exception": "KeyError",
+      "message": "'order'"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "KeyError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"KeyError\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:line-order-none": {
+    "outcome": {
+      "exception": "TypeError",
+      "message": "'NoneType' object is not subscriptable"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "TypeError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"TypeError\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:lineitems-missing": {
+    "outcome": {
+      "exception": "KeyError",
+      "message": "'lineItems'"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "KeyError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"KeyError\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "shopify:line-nodes-none": {
+    "outcome": {
+      "exception": "TypeError",
+      "message": "'NoneType' object is not iterable"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "orders",
+        "error_class": "TypeError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"TypeError\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"orders\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "current:read": {
+    "outcome": {
+      "exception": "ReadFailure",
+      "message": "source budget exhausted"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "ReadFailure",
+        "detail_code": "source_budget",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"source_budget\", \"elapsed_s\": 0.0, \"error_class\": \"ReadFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "current:sub-read": {
+    "outcome": {
+      "exception": "SubReadFailure",
+      "message": "source budget exhausted"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "other",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"other\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "current:key": {
+    "outcome": {
+      "exception": "KeyError",
+      "message": "'missing'"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "KeyError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"KeyError\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "current:type": {
+    "outcome": {
+      "exception": "TypeError",
+      "message": "synthetic type"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "TypeError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"TypeError\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "current:value": {
+    "outcome": {
+      "exception": "ValueError",
+      "message": "synthetic value"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "ValueError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"ValueError\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "current:overflow": {
+    "outcome": {
+      "exception": "OverflowError",
+      "message": "synthetic overflow"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "OverflowError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"OverflowError\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "current:attribute": {
+    "outcome": {
+      "exception": "AttributeError",
+      "message": "synthetic attribute"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "AttributeError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"AttributeError\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "current:sub-value": {
+    "outcome": {
+      "exception": "SubValueError",
+      "message": "synthetic value"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "other",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"other\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "current:json": {
+    "outcome": {
+      "exception": "JSONDecodeError",
+      "message": "synthetic JSON: line 1 column 1 (char 0)"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "JSONDecodeError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"JSONDecodeError\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "current:unicode": {
+    "outcome": {
+      "exception": "UnicodeDecodeError",
+      "message": "'utf-8' codec can't decode byte 0xff in position 0: invalid start byte"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "UnicodeDecodeError",
+        "detail_code": "other",
+        "transport_kind": null,
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"other\", \"elapsed_s\": 0.0, \"error_class\": \"UnicodeDecodeError\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": null}"
+    ]
+  },
+  "current:timeout": {
+    "outcome": {
+      "exception": "DeliveryFailure",
+      "message": "delivery failed"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "DeliveryFailure",
+        "detail_code": "timeout",
+        "transport_kind": "timeout",
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": true,
+        "skip_reason": null,
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 10,
+        "remaining_budget_s": 900.0
+      },
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "DeliveryFailure",
+        "detail_code": "timeout",
+        "transport_kind": "timeout",
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 2,
+        "retried": true,
+        "skip_reason": null,
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 10,
+        "remaining_budget_s": 900.0
+      },
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "DeliveryFailure",
+        "detail_code": "timeout",
+        "transport_kind": "timeout",
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 3,
+        "retried": false,
+        "skip_reason": "retry_exhausted",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"timeout\", \"elapsed_s\": 0.0, \"error_class\": \"DeliveryFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": true, \"retry_after_s\": 0, \"retry_wait_s\": 10, \"skip_reason\": null, \"transport_kind\": \"timeout\"}",
+      "{\"attempt\": 2, \"detail_code\": \"timeout\", \"elapsed_s\": 0.0, \"error_class\": \"DeliveryFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": true, \"retry_after_s\": 0, \"retry_wait_s\": 10, \"skip_reason\": null, \"transport_kind\": \"timeout\"}",
+      "{\"attempt\": 3, \"detail_code\": \"timeout\", \"elapsed_s\": 0.0, \"error_class\": \"DeliveryFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"retry_exhausted\", \"transport_kind\": \"timeout\"}"
+    ]
+  },
+  "current:connection": {
+    "outcome": {
+      "exception": "DeliveryFailure",
+      "message": "delivery failed"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "DeliveryFailure",
+        "detail_code": "connection",
+        "transport_kind": "connection",
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": true,
+        "skip_reason": null,
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 10,
+        "remaining_budget_s": 900.0
+      },
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "DeliveryFailure",
+        "detail_code": "connection",
+        "transport_kind": "connection",
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 2,
+        "retried": true,
+        "skip_reason": null,
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 10,
+        "remaining_budget_s": 900.0
+      },
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "DeliveryFailure",
+        "detail_code": "connection",
+        "transport_kind": "connection",
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 3,
+        "retried": false,
+        "skip_reason": "retry_exhausted",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"connection\", \"elapsed_s\": 0.0, \"error_class\": \"DeliveryFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": true, \"retry_after_s\": 0, \"retry_wait_s\": 10, \"skip_reason\": null, \"transport_kind\": \"connection\"}",
+      "{\"attempt\": 2, \"detail_code\": \"connection\", \"elapsed_s\": 0.0, \"error_class\": \"DeliveryFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": true, \"retry_after_s\": 0, \"retry_wait_s\": 10, \"skip_reason\": null, \"transport_kind\": \"connection\"}",
+      "{\"attempt\": 3, \"detail_code\": \"connection\", \"elapsed_s\": 0.0, \"error_class\": \"DeliveryFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"retry_exhausted\", \"transport_kind\": \"connection\"}"
+    ]
+  },
+  "current:posthog_timeout": {
+    "outcome": {
+      "exception": "DeliveryFailure",
+      "message": "delivery failed"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "DeliveryFailure",
+        "detail_code": "posthog_timeout",
+        "transport_kind": "posthog_timeout",
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": true,
+        "skip_reason": null,
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 10,
+        "remaining_budget_s": 900.0
+      },
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "DeliveryFailure",
+        "detail_code": "posthog_timeout",
+        "transport_kind": "posthog_timeout",
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 2,
+        "retried": true,
+        "skip_reason": null,
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 10,
+        "remaining_budget_s": 900.0
+      },
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "DeliveryFailure",
+        "detail_code": "posthog_timeout",
+        "transport_kind": "posthog_timeout",
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 3,
+        "retried": false,
+        "skip_reason": "retry_exhausted",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"posthog_timeout\", \"elapsed_s\": 0.0, \"error_class\": \"DeliveryFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": true, \"retry_after_s\": 0, \"retry_wait_s\": 10, \"skip_reason\": null, \"transport_kind\": \"posthog_timeout\"}",
+      "{\"attempt\": 2, \"detail_code\": \"posthog_timeout\", \"elapsed_s\": 0.0, \"error_class\": \"DeliveryFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": true, \"retry_after_s\": 0, \"retry_wait_s\": 10, \"skip_reason\": null, \"transport_kind\": \"posthog_timeout\"}",
+      "{\"attempt\": 3, \"detail_code\": \"posthog_timeout\", \"elapsed_s\": 0.0, \"error_class\": \"DeliveryFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"retry_exhausted\", \"transport_kind\": \"posthog_timeout\"}"
+    ]
+  },
+  "current:posthog_concurrency": {
+    "outcome": {
+      "exception": "DeliveryFailure",
+      "message": "delivery failed"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "DeliveryFailure",
+        "detail_code": "posthog_concurrency",
+        "transport_kind": "posthog_concurrency",
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": true,
+        "skip_reason": null,
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 10,
+        "remaining_budget_s": 900.0
+      },
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "DeliveryFailure",
+        "detail_code": "posthog_concurrency",
+        "transport_kind": "posthog_concurrency",
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 2,
+        "retried": true,
+        "skip_reason": null,
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 10,
+        "remaining_budget_s": 900.0
+      },
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "DeliveryFailure",
+        "detail_code": "posthog_concurrency",
+        "transport_kind": "posthog_concurrency",
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 3,
+        "retried": false,
+        "skip_reason": "retry_exhausted",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"posthog_concurrency\", \"elapsed_s\": 0.0, \"error_class\": \"DeliveryFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": true, \"retry_after_s\": 0, \"retry_wait_s\": 10, \"skip_reason\": null, \"transport_kind\": \"posthog_concurrency\"}",
+      "{\"attempt\": 2, \"detail_code\": \"posthog_concurrency\", \"elapsed_s\": 0.0, \"error_class\": \"DeliveryFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": true, \"retry_after_s\": 0, \"retry_wait_s\": 10, \"skip_reason\": null, \"transport_kind\": \"posthog_concurrency\"}",
+      "{\"attempt\": 3, \"detail_code\": \"posthog_concurrency\", \"elapsed_s\": 0.0, \"error_class\": \"DeliveryFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"retry_exhausted\", \"transport_kind\": \"posthog_concurrency\"}"
+    ]
+  },
+  "current:malformed_response": {
+    "outcome": {
+      "exception": "DeliveryFailure",
+      "message": "delivery failed"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "DeliveryFailure",
+        "detail_code": "malformed_response",
+        "transport_kind": "malformed_response",
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"malformed_response\", \"elapsed_s\": 0.0, \"error_class\": \"DeliveryFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": \"malformed_response\"}"
+    ]
+  },
+  "current:http-400": {
+    "outcome": {
+      "exception": "DeliveryFailure",
+      "message": "delivery failed"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "DeliveryFailure",
+        "detail_code": "http",
+        "transport_kind": "http",
+        "http_status": 400,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"http\", \"elapsed_s\": 0.0, \"error_class\": \"DeliveryFailure\", \"http_status\": 400, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": \"http\"}"
+    ]
+  },
+  "current:http-429": {
+    "outcome": {
+      "exception": "DeliveryFailure",
+      "message": "delivery failed"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "DeliveryFailure",
+        "detail_code": "http",
+        "transport_kind": "http",
+        "http_status": 429,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": true,
+        "skip_reason": null,
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 10,
+        "remaining_budget_s": 900.0
+      },
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "DeliveryFailure",
+        "detail_code": "http",
+        "transport_kind": "http",
+        "http_status": 429,
+        "elapsed_s": 0.0,
+        "attempt": 2,
+        "retried": true,
+        "skip_reason": null,
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 10,
+        "remaining_budget_s": 900.0
+      },
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "DeliveryFailure",
+        "detail_code": "http",
+        "transport_kind": "http",
+        "http_status": 429,
+        "elapsed_s": 0.0,
+        "attempt": 3,
+        "retried": false,
+        "skip_reason": "retry_exhausted",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"http\", \"elapsed_s\": 0.0, \"error_class\": \"DeliveryFailure\", \"http_status\": 429, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": true, \"retry_after_s\": 0, \"retry_wait_s\": 10, \"skip_reason\": null, \"transport_kind\": \"http\"}",
+      "{\"attempt\": 2, \"detail_code\": \"http\", \"elapsed_s\": 0.0, \"error_class\": \"DeliveryFailure\", \"http_status\": 429, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": true, \"retry_after_s\": 0, \"retry_wait_s\": 10, \"skip_reason\": null, \"transport_kind\": \"http\"}",
+      "{\"attempt\": 3, \"detail_code\": \"http\", \"elapsed_s\": 0.0, \"error_class\": \"DeliveryFailure\", \"http_status\": 429, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"retry_exhausted\", \"transport_kind\": \"http\"}"
+    ]
+  },
+  "current:http-500": {
+    "outcome": {
+      "exception": "DeliveryFailure",
+      "message": "delivery failed"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "DeliveryFailure",
+        "detail_code": "http",
+        "transport_kind": "http",
+        "http_status": 500,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": true,
+        "skip_reason": null,
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 10,
+        "remaining_budget_s": 900.0
+      },
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "DeliveryFailure",
+        "detail_code": "http",
+        "transport_kind": "http",
+        "http_status": 500,
+        "elapsed_s": 0.0,
+        "attempt": 2,
+        "retried": true,
+        "skip_reason": null,
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 10,
+        "remaining_budget_s": 900.0
+      },
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "DeliveryFailure",
+        "detail_code": "http",
+        "transport_kind": "http",
+        "http_status": 500,
+        "elapsed_s": 0.0,
+        "attempt": 3,
+        "retried": false,
+        "skip_reason": "retry_exhausted",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"http\", \"elapsed_s\": 0.0, \"error_class\": \"DeliveryFailure\", \"http_status\": 500, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": true, \"retry_after_s\": 0, \"retry_wait_s\": 10, \"skip_reason\": null, \"transport_kind\": \"http\"}",
+      "{\"attempt\": 2, \"detail_code\": \"http\", \"elapsed_s\": 0.0, \"error_class\": \"DeliveryFailure\", \"http_status\": 500, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": true, \"retry_after_s\": 0, \"retry_wait_s\": 10, \"skip_reason\": null, \"transport_kind\": \"http\"}",
+      "{\"attempt\": 3, \"detail_code\": \"http\", \"elapsed_s\": 0.0, \"error_class\": \"DeliveryFailure\", \"http_status\": 500, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"retry_exhausted\", \"transport_kind\": \"http\"}"
+    ]
+  },
+  "current:http-503": {
+    "outcome": {
+      "exception": "DeliveryFailure",
+      "message": "delivery failed"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "DeliveryFailure",
+        "detail_code": "http",
+        "transport_kind": "http",
+        "http_status": 503,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": true,
+        "skip_reason": null,
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 10,
+        "remaining_budget_s": 900.0
+      },
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "DeliveryFailure",
+        "detail_code": "http",
+        "transport_kind": "http",
+        "http_status": 503,
+        "elapsed_s": 0.0,
+        "attempt": 2,
+        "retried": true,
+        "skip_reason": null,
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 10,
+        "remaining_budget_s": 900.0
+      },
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "DeliveryFailure",
+        "detail_code": "http",
+        "transport_kind": "http",
+        "http_status": 503,
+        "elapsed_s": 0.0,
+        "attempt": 3,
+        "retried": false,
+        "skip_reason": "retry_exhausted",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"http\", \"elapsed_s\": 0.0, \"error_class\": \"DeliveryFailure\", \"http_status\": 503, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": true, \"retry_after_s\": 0, \"retry_wait_s\": 10, \"skip_reason\": null, \"transport_kind\": \"http\"}",
+      "{\"attempt\": 2, \"detail_code\": \"http\", \"elapsed_s\": 0.0, \"error_class\": \"DeliveryFailure\", \"http_status\": 503, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": true, \"retry_after_s\": 0, \"retry_wait_s\": 10, \"skip_reason\": null, \"transport_kind\": \"http\"}",
+      "{\"attempt\": 3, \"detail_code\": \"http\", \"elapsed_s\": 0.0, \"error_class\": \"DeliveryFailure\", \"http_status\": 503, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"retry_exhausted\", \"transport_kind\": \"http\"}"
+    ]
+  },
+  "current:posthog-cap": {
+    "outcome": {
+      "exception": "DeliveryFailure",
+      "message": "delivery failed"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "DeliveryFailure",
+        "detail_code": "timeout",
+        "transport_kind": "timeout",
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "retry_after_exceeds_cap",
+        "recovered": false,
+        "retry_after_s": 61,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"timeout\", \"elapsed_s\": 0.0, \"error_class\": \"DeliveryFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 61, \"retry_wait_s\": 0, \"skip_reason\": \"retry_after_exceeds_cap\", \"transport_kind\": \"timeout\"}"
+    ]
+  },
+  "current:shopify-cap": {
+    "outcome": {
+      "exception": "DeliveryFailure",
+      "message": "delivery failed"
+    },
+    "failures": [
+      {
+        "provider": "shopify",
+        "query_kind": "health",
+        "error_class": "DeliveryFailure",
+        "detail_code": "timeout",
+        "transport_kind": "timeout",
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "retry_after_exceeds_cap",
+        "recovered": false,
+        "retry_after_s": 31,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"timeout\", \"elapsed_s\": 0.0, \"error_class\": \"DeliveryFailure\", \"http_status\": null, \"provider\": \"shopify\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 31, \"retry_wait_s\": 0, \"skip_reason\": \"retry_after_exceeds_cap\", \"transport_kind\": \"timeout\"}"
+    ]
+  },
+  "current:budget": {
+    "outcome": {
+      "exception": "DeliveryFailure",
+      "message": "delivery failed"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "DeliveryFailure",
+        "detail_code": "timeout",
+        "transport_kind": "timeout",
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "budget",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 30.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"timeout\", \"elapsed_s\": 0.0, \"error_class\": \"DeliveryFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 30.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"budget\", \"transport_kind\": \"timeout\"}"
+    ]
+  },
+  "current:infinite-retry": {
+    "outcome": {
+      "exception": "DeliveryFailure",
+      "message": "delivery failed"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "DeliveryFailure",
+        "detail_code": "timeout",
+        "transport_kind": "timeout",
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "retry_after_exceeds_cap",
+        "recovered": false,
+        "retry_after_s": null,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"timeout\", \"elapsed_s\": 0.0, \"error_class\": \"DeliveryFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": null, \"retry_wait_s\": 0, \"skip_reason\": \"retry_after_exceeds_cap\", \"transport_kind\": \"timeout\"}"
+    ]
+  },
+  "current:nan-jitter": {
+    "outcome": {
+      "exception": "DeliveryFailure",
+      "message": "delivery failed"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "DeliveryFailure",
+        "detail_code": "timeout",
+        "transport_kind": "timeout",
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "retry_after_exceeds_cap",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"timeout\", \"elapsed_s\": 0.0, \"error_class\": \"DeliveryFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"retry_after_exceeds_cap\", \"transport_kind\": \"timeout\"}"
+    ]
+  },
+  "current:unbounded-deadline": {
+    "outcome": {
+      "exception": "DeliveryFailure",
+      "message": "delivery failed"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "DeliveryFailure",
+        "detail_code": "timeout",
+        "transport_kind": "timeout",
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": true,
+        "skip_reason": null,
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 10,
+        "remaining_budget_s": null
+      },
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "DeliveryFailure",
+        "detail_code": "timeout",
+        "transport_kind": "timeout",
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 2,
+        "retried": true,
+        "skip_reason": null,
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 10,
+        "remaining_budget_s": null
+      },
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "DeliveryFailure",
+        "detail_code": "timeout",
+        "transport_kind": "timeout",
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 3,
+        "retried": false,
+        "skip_reason": "retry_exhausted",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": null
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"timeout\", \"elapsed_s\": 0.0, \"error_class\": \"DeliveryFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": null, \"retried\": true, \"retry_after_s\": 0, \"retry_wait_s\": 10, \"skip_reason\": null, \"transport_kind\": \"timeout\"}",
+      "{\"attempt\": 2, \"detail_code\": \"timeout\", \"elapsed_s\": 0.0, \"error_class\": \"DeliveryFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": null, \"retried\": true, \"retry_after_s\": 0, \"retry_wait_s\": 10, \"skip_reason\": null, \"transport_kind\": \"timeout\"}",
+      "{\"attempt\": 3, \"detail_code\": \"timeout\", \"elapsed_s\": 0.0, \"error_class\": \"DeliveryFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": null, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"retry_exhausted\", \"transport_kind\": \"timeout\"}"
+    ]
+  },
+  "current:recovered": {
+    "outcome": {
+      "returned": {
+        "ok": true
+      }
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "DeliveryFailure",
+        "detail_code": "timeout",
+        "transport_kind": "timeout",
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": true,
+        "skip_reason": null,
+        "recovered": true,
+        "retry_after_s": 0,
+        "retry_wait_s": 10,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"timeout\", \"elapsed_s\": 0.0, \"error_class\": \"DeliveryFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": true, \"remaining_budget_s\": 900.0, \"retried\": true, \"retry_after_s\": 0, \"retry_wait_s\": 10, \"skip_reason\": null, \"transport_kind\": \"timeout\"}"
+    ]
+  },
+  "current:scheduler-budget": {
+    "outcome": {
+      "exception": "DeliveryFailure",
+      "message": "delivery failed"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "DeliveryFailure",
+        "detail_code": "timeout",
+        "transport_kind": "timeout",
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "budget",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 10,
+        "remaining_budget_s": 45.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"timeout\", \"elapsed_s\": 0.0, \"error_class\": \"DeliveryFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 45.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 10, \"skip_reason\": \"budget\", \"transport_kind\": \"timeout\"}"
+    ]
+  },
+  "current:http-json": {
+    "outcome": {
+      "exception": "DeliveryFailure",
+      "message": "delivery failed"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "DeliveryFailure",
+        "detail_code": "malformed_response",
+        "transport_kind": "malformed_response",
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"malformed_response\", \"elapsed_s\": 0.0, \"error_class\": \"DeliveryFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": \"malformed_response\"}"
+    ]
+  },
+  "current:http-unicode": {
+    "outcome": {
+      "exception": "DeliveryFailure",
+      "message": "delivery failed"
+    },
+    "failures": [
+      {
+        "provider": "posthog",
+        "query_kind": "health",
+        "error_class": "DeliveryFailure",
+        "detail_code": "malformed_response",
+        "transport_kind": "malformed_response",
+        "http_status": null,
+        "elapsed_s": 0.0,
+        "attempt": 1,
+        "retried": false,
+        "skip_reason": "non_transient",
+        "recovered": false,
+        "retry_after_s": 0,
+        "retry_wait_s": 0,
+        "remaining_budget_s": 900.0
+      }
+    ],
+    "logs": [
+      "{\"attempt\": 1, \"detail_code\": \"malformed_response\", \"elapsed_s\": 0.0, \"error_class\": \"DeliveryFailure\", \"http_status\": null, \"provider\": \"posthog\", \"query_kind\": \"health\", \"recovered\": false, \"remaining_budget_s\": 900.0, \"retried\": false, \"retry_after_s\": 0, \"retry_wait_s\": 0, \"skip_reason\": \"non_transient\", \"transport_kind\": \"malformed_response\"}"
+    ]
+  }
+}

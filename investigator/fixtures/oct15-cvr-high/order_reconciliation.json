@@ -1,0 +1,185 @@
+[
+  {
+    "args": {
+      "dimension": "checkout_surface",
+      "window": {
+        "start": "2026-10-15T14:00:00-07:00",
+        "end": "2026-10-15T17:00:00-07:00"
+      }
+    },
+    "result": {
+      "dimension": "checkout_surface",
+      "rows_scope": "all Eye Gel orders",
+      "rows": [
+        {
+          "label": "website: Headless",
+          "matched": 157,
+          "unmatched": 11
+        },
+        {
+          "label": "non_website: Draft Orders",
+          "matched": 0,
+          "unmatched": 1
+        },
+        {
+          "label": "non_website: Gorgias \u2011 Live Chat & Helpdesk",
+          "matched": 0,
+          "unmatched": 1
+        }
+      ],
+      "totals": {
+        "qualifying_website": {
+          "orders": 168,
+          "matched": 157,
+          "unmatched": 11
+        },
+        "all_eye_gel": {
+          "orders": 170,
+          "matched": 157,
+          "unmatched": 13
+        }
+      },
+      "observed_at": "2026-10-16T11:20:44.534803-07:00",
+      "scope": "Live Shopify Eye Gel orders created in the window, excluding test and recurring subscription orders, matched to browser purchase events carrying the same order ID inside the window as of observed_at; events arriving after the alert may now match. Only website orders count toward the monitor order match rate; non-website orders normally have no browser event, device is known only from the browser event, and checkout/payment labels are Shopify app and payment gateway names (sourceName when app name is absent).",
+      "status": "ok"
+    },
+    "recorded": true,
+    "source": "live read-only API"
+  },
+  {
+    "args": {
+      "dimension": "payment_method",
+      "window": {
+        "start": "2026-10-15T14:00:00-07:00",
+        "end": "2026-10-15T17:00:00-07:00"
+      }
+    },
+    "result": {
+      "dimension": "payment_method",
+      "rows_scope": "qualifying website orders",
+      "rows": [
+        {
+          "label": "shopify_payments",
+          "matched": 146,
+          "unmatched": 11
+        },
+        {
+          "label": "paypal",
+          "matched": 11,
+          "unmatched": 0
+        }
+      ],
+      "totals": {
+        "qualifying_website": {
+          "orders": 168,
+          "matched": 157,
+          "unmatched": 11
+        },
+        "all_eye_gel": {
+          "orders": 170,
+          "matched": 157,
+          "unmatched": 13
+        }
+      },
+      "observed_at": "2026-10-16T11:20:57.773631-07:00",
+      "scope": "Live Shopify Eye Gel orders created in the window, excluding test and recurring subscription orders, matched to browser purchase events carrying the same order ID inside the window as of observed_at; events arriving after the alert may now match. Only website orders count toward the monitor order match rate; non-website orders normally have no browser event, device is known only from the browser event, and checkout/payment labels are Shopify app and payment gateway names (sourceName when app name is absent).",
+      "status": "ok"
+    },
+    "recorded": true,
+    "source": "live read-only API"
+  },
+  {
+    "args": {
+      "dimension": "device",
+      "window": {
+        "start": "2026-10-15T14:00:00-07:00",
+        "end": "2026-10-15T17:00:00-07:00"
+      }
+    },
+    "result": {
+      "dimension": "device",
+      "rows_scope": "qualifying website orders",
+      "rows": [
+        {
+          "label": "Mobile",
+          "matched": 155,
+          "unmatched": 0
+        },
+        {
+          "label": "(no browser event)",
+          "matched": 0,
+          "unmatched": 11
+        },
+        {
+          "label": "Desktop",
+          "matched": 1,
+          "unmatched": 0
+        },
+        {
+          "label": "Tablet",
+          "matched": 1,
+          "unmatched": 0
+        }
+      ],
+      "totals": {
+        "qualifying_website": {
+          "orders": 168,
+          "matched": 157,
+          "unmatched": 11
+        },
+        "all_eye_gel": {
+          "orders": 170,
+          "matched": 157,
+          "unmatched": 13
+        }
+      },
+      "observed_at": "2026-10-16T11:21:15.449642-07:00",
+      "scope": "Live Shopify Eye Gel orders created in the window, excluding test and recurring subscription orders, matched to browser purchase events carrying the same order ID inside the window as of observed_at; events arriving after the alert may now match. Only website orders count toward the monitor order match rate; non-website orders normally have no browser event, device is known only from the browser event, and checkout/payment labels are Shopify app and payment gateway names (sourceName when app name is absent).",
+      "status": "ok"
+    },
+    "recorded": true,
+    "source": "live read-only API"
+  },
+  {
+    "args": {
+      "dimension": "new_vs_returning",
+      "window": {
+        "start": "2026-10-15T14:00:00-07:00",
+        "end": "2026-10-15T17:00:00-07:00"
+      }
+    },
+    "result": {
+      "dimension": "new_vs_returning",
+      "rows_scope": "qualifying website orders",
+      "rows": [
+        {
+          "label": "new",
+          "matched": 153,
+          "unmatched": 10
+        },
+        {
+          "label": "returning",
+          "matched": 4,
+          "unmatched": 1
+        }
+      ],
+      "totals": {
+        "qualifying_website": {
+          "orders": 168,
+          "matched": 157,
+          "unmatched": 11
+        },
+        "all_eye_gel": {
+          "orders": 170,
+          "matched": 157,
+          "unmatched": 13
+        }
+      },
+      "observed_at": "2026-10-16T11:21:26.869835-07:00",
+      "scope": "Live Shopify Eye Gel orders created in the window, excluding test and recurring subscription orders, matched to browser purchase events carrying the same order ID inside the window as of observed_at; events arriving after the alert may now match. Only website orders count toward the monitor order match rate; non-website orders normally have no browser event, device is known only from the browser event, and checkout/payment labels are Shopify app and payment gateway names (sourceName when app name is absent).",
+      "status": "ok"
+    },
+    "recorded": true,
+    "source": "live read-only API"
+  }
+]

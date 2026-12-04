@@ -1,0 +1,10 @@
+{
+  "source_unavailable": "🚨 ACTION NEEDED: Sales tracking down · Eye Gel\n*Sales tracking is down, so conversion numbers can't be trusted right now.*\nLatest reporting data missing or incomplete · Not evidence that sales dropped; conversion alerts paused.\n<!here> · <@U0EXAMPLE01> is looking into it · <https://us.posthog.com/project/00000|Dashboard>",
+  "low_match_rate": "🧪 *Low order match rate · Eye Gel* · 7 of 13 orders matched (53.85%) in the last 3 h\nOrder events are still flowing. Conversion alerts paused. <@U0EXAMPLE01> is checking · <https://us.posthog.com/project/00000|Dashboard>",
+  "match_rate_recovery": "✅ *Order match rate resolved* · order match rate back above the threshold; conversion alerts resumed · 15 min",
+  "outage_recovery": "✅ *Sales tracking resolved* · sales reporting working again; conversion alerts resumed · 15 min",
+  "cvr_low": "🚨 ACTION NEEDED: Conversion rate LOW · Eye Gel\n*Conversion rate dropped to 1.46% vs 3.2% usual (10am–1pm PT).*\n51 of 3,482 visitors bought · sales tracking working normally\n<!here> · Media buyer / funnel owner: check campaign delivery, placements and landing-page links · <https://us.posthog.com/project/00000|Dashboard>",
+  "traffic_drop": "📉 *Traffic down · Eye Gel* · 103 visitors vs 550 usual (0.19×) · 12pm–1pm PT\n2nd low hour in a row · check ad delivery and landing-page links · <https://us.posthog.com/project/00000|Dashboard>",
+  "order_outage": "🚨 ACTION NEEDED: Possible checkout issue · Eye Gel\n*No Eye Gel orders in the last hour, but 47 visitors added to cart.*\nOrder report up to date (0 min old) · Cart activity alone doesn't prove checkout is down.\n<!here> · <@U0EXAMPLE01> is checking checkout and order reporting · <https://us.posthog.com/project/00000|Dashboard>",
+  "watchdog": "🛠️ *Monitor issue · Eye Gel* · stopped checking for 15 min 1 s\nAlerts may be missed until it's fixed. <@U0EXAMPLE01> is looking into it · <https://us.posthog.com/project/00000|Dashboard> · Sent by a separate check of the monitor"
+}

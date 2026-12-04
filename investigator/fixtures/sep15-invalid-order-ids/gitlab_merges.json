@@ -1,0 +1,15 @@
+[
+  {
+    "args": {
+      "window": {
+        "start": "2026-09-14T21:00:00-07:00",
+        "end": "2026-09-15T00:00:00-07:00"
+      }
+    },
+    "result": {
+      "status": "not_recorded"
+    },
+    "recorded": true,
+    "source": "live read-only API"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "include": ["monitor", "investigator", "api", "src", "replay", "tests", "devtools"],
+  "exclude": ["**/__pycache__", "evidence", "investigator/output", "investigator/fixtures", "replay/output", "replay/data"],
+  "pythonVersion": "3.12",
+  "typeCheckingMode": "all",
+  "failOnWarnings": true,
+  "enableTypeIgnoreComments": false,
+  "reportIgnoreCommentWithoutRule": "error",
+  "reportUnnecessaryTypeIgnoreComment": "error",
+  "executionEnvironments": [
+    {"root": "tests", "extraPaths": [".", "tests"]},
+    {"root": "."}
+  ]
+}

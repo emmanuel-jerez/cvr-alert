@@ -1,0 +1,385 @@
+[
+  {
+    "args": {
+      "dimension": "utm_campaign",
+      "window": {
+        "start": "2026-09-22T10:00:00-07:00",
+        "end": "2026-09-22T13:00:00-07:00"
+      }
+    },
+    "result": {
+      "rows": [
+        [
+          "Scaling - EyeG - Bidcap",
+          2828,
+          33
+        ],
+        [
+          "BOF - EyeG - Bidcap",
+          186,
+          7
+        ],
+        [
+          "20260922_email_broadcast_Maxlift3Education",
+          124,
+          1
+        ],
+        [
+          "Retention - BOF - EyeG",
+          68,
+          0
+        ],
+        [
+          "Female - EyeG - Bidcap - Whitelist",
+          65,
+          0
+        ],
+        [
+          "Retention - EyeG - Bidcap",
+          50,
+          4
+        ],
+        [
+          "",
+          33,
+          0
+        ],
+        [
+          "Retention - EyeG - LC",
+          28,
+          0
+        ],
+        [
+          "EyeG - USA - TOF - CREATIVE TESTING - ABO",
+          21,
+          0
+        ],
+        [
+          "no value",
+          15,
+          3
+        ]
+      ],
+      "totals": {
+        "people": 3482,
+        "buyers": 51
+      },
+      "scope": "Filtered first-view cohort; qualifying Eye Gel buyers. Warehouse order history refreshes every six hours; current-window buyers may be incomplete.",
+      "observed_at": "2026-09-22T13:05:00-07:00",
+      "buyer_availability": "warehouse history; freshness limited",
+      "buyer_source": "eg_orders_warehouse (historical recording only)",
+      "status": "ok"
+    },
+    "recorded": true,
+    "source": "live read-only API"
+  },
+  {
+    "args": {
+      "dimension": "utm_source_medium",
+      "window": {
+        "start": "2026-09-22T10:00:00-07:00",
+        "end": "2026-09-22T13:00:00-07:00"
+      }
+    },
+    "result": {
+      "rows": [
+        [
+          "fb / paid social",
+          1762,
+          29
+        ],
+        [
+          "ig / paid social",
+          1444,
+          15
+        ],
+        [
+          "Klaviyo / email",
+          152,
+          2
+        ],
+        [
+          "facebook / paid",
+          46,
+          0
+        ],
+        [
+          "postscript / sms",
+          38,
+          5
+        ],
+        [
+          " / ",
+          33,
+          0
+        ],
+        [
+          "th / paid social",
+          5,
+          0
+        ],
+        [
+          "wa / paid social",
+          1,
+          0
+        ],
+        [
+          "{{site_source_name}} / paid social",
+          1,
+          0
+        ]
+      ],
+      "totals": {
+        "people": 3482,
+        "buyers": 51
+      },
+      "scope": "Filtered first-view cohort; qualifying Eye Gel buyers. Warehouse order history refreshes every six hours; current-window buyers may be incomplete.",
+      "observed_at": "2026-09-22T13:05:00-07:00",
+      "buyer_availability": "warehouse history; freshness limited",
+      "buyer_source": "eg_orders_warehouse (historical recording only)",
+      "status": "ok"
+    },
+    "recorded": true,
+    "source": "live read-only API"
+  },
+  {
+    "args": {
+      "dimension": "device_type",
+      "window": {
+        "start": "2026-09-22T10:00:00-07:00",
+        "end": "2026-09-22T13:00:00-07:00"
+      }
+    },
+    "result": {
+      "rows": [
+        [
+          "Mobile",
+          3332,
+          48
+        ],
+        [
+          "Desktop",
+          86,
+          2
+        ],
+        [
+          "Tablet",
+          64,
+          1
+        ]
+      ],
+      "totals": {
+        "people": 3482,
+        "buyers": 51
+      },
+      "scope": "Filtered first-view cohort; qualifying Eye Gel buyers. Warehouse order history refreshes every six hours; current-window buyers may be incomplete.",
+      "observed_at": "2026-09-22T13:05:00-07:00",
+      "buyer_availability": "warehouse history; freshness limited",
+      "buyer_source": "eg_orders_warehouse (historical recording only)",
+      "status": "ok"
+    },
+    "recorded": true,
+    "source": "live read-only API"
+  },
+  {
+    "args": {
+      "dimension": "browser",
+      "window": {
+        "start": "2026-09-22T10:00:00-07:00",
+        "end": "2026-09-22T13:00:00-07:00"
+      }
+    },
+    "result": {
+      "rows": [
+        [
+          "Mobile Safari",
+          1280,
+          17
+        ],
+        [
+          "Facebook Mobile",
+          1142,
+          16
+        ],
+        [
+          "Chrome",
+          972,
+          15
+        ],
+        [
+          "Chrome iOS",
+          37,
+          2
+        ],
+        [
+          "Samsung Internet",
+          18,
+          0
+        ],
+        [
+          "Safari",
+          16,
+          0
+        ],
+        [
+          "Microsoft Edge",
+          14,
+          1
+        ],
+        [
+          "Firefox",
+          3,
+          0
+        ]
+      ],
+      "totals": {
+        "people": 3482,
+        "buyers": 51
+      },
+      "scope": "Filtered first-view cohort; qualifying Eye Gel buyers. Warehouse order history refreshes every six hours; current-window buyers may be incomplete.",
+      "observed_at": "2026-09-22T13:05:00-07:00",
+      "buyer_availability": "warehouse history; freshness limited",
+      "buyer_source": "eg_orders_warehouse (historical recording only)",
+      "status": "ok"
+    },
+    "recorded": true,
+    "source": "live read-only API"
+  },
+  {
+    "args": {
+      "dimension": "country",
+      "window": {
+        "start": "2026-09-22T10:00:00-07:00",
+        "end": "2026-09-22T13:00:00-07:00"
+      }
+    },
+    "result": {
+      "rows": [
+        [
+          "US",
+          3474,
+          51
+        ],
+        [
+          "DE",
+          2,
+          0
+        ],
+        [
+          "BG",
+          1,
+          0
+        ],
+        [
+          "DO",
+          1,
+          0
+        ],
+        [
+          "HN",
+          1,
+          0
+        ],
+        [
+          "IN",
+          1,
+          0
+        ],
+        [
+          "MX",
+          1,
+          0
+        ],
+        [
+          "NZ",
+          1,
+          0
+        ]
+      ],
+      "totals": {
+        "people": 3482,
+        "buyers": 51
+      },
+      "scope": "Filtered first-view cohort; qualifying Eye Gel buyers. Warehouse order history refreshes every six hours; current-window buyers may be incomplete.",
+      "observed_at": "2026-09-22T13:05:00-07:00",
+      "buyer_availability": "warehouse history; freshness limited",
+      "buyer_source": "eg_orders_warehouse (historical recording only)",
+      "status": "ok"
+    },
+    "recorded": true,
+    "source": "live read-only API"
+  },
+  {
+    "args": {
+      "dimension": "landing_page",
+      "window": {
+        "start": "2026-09-22T10:00:00-07:00",
+        "end": "2026-09-22T13:00:00-07:00"
+      }
+    },
+    "result": {
+      "rows": [
+        [
+          "https://deals.beautyco.example/eg10-main-shopify",
+          3150,
+          38
+        ],
+        [
+          "https://deals.beautyco.example/eg41-bof",
+          331,
+          13
+        ],
+        [
+          "https://deals.beautyco.example/eg41-bof-gifts",
+          1,
+          0
+        ]
+      ],
+      "totals": {
+        "people": 3482,
+        "buyers": 51
+      },
+      "scope": "Filtered first-view cohort; qualifying Eye Gel buyers. Warehouse order history refreshes every six hours; current-window buyers may be incomplete.",
+      "observed_at": "2026-09-22T13:05:00-07:00",
+      "buyer_availability": "warehouse history; freshness limited",
+      "buyer_source": "eg_orders_warehouse (historical recording only)",
+      "status": "ok"
+    },
+    "recorded": true,
+    "source": "live read-only API"
+  },
+  {
+    "args": {
+      "dimension": "new_vs_returning",
+      "window": {
+        "start": "2026-09-22T10:00:00-07:00",
+        "end": "2026-09-22T13:00:00-07:00"
+      }
+    },
+    "result": {
+      "rows": [
+        [
+          "new",
+          2953,
+          37
+        ],
+        [
+          "returning",
+          529,
+          14
+        ]
+      ],
+      "totals": {
+        "people": 3482,
+        "buyers": 51
+      },
+      "scope": "Filtered first-view cohort; qualifying Eye Gel buyers. Warehouse order history refreshes every six hours; current-window buyers may be incomplete.",
+      "observed_at": "2026-09-22T13:05:00-07:00",
+      "buyer_availability": "warehouse history; freshness limited",
+      "buyer_source": "eg_orders_warehouse (historical recording only)",
+      "status": "ok"
+    },
+    "recorded": true,
+    "source": "live read-only API"
+  }
+]

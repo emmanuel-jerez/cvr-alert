@@ -1,0 +1,542 @@
+[
+  {
+    "name": "stopped-pst-hour",
+    "intent": {
+      "detector": "watchdog",
+      "action": "initial",
+      "severity": "P1",
+      "time": 1768500000,
+      "values": {
+        "reasons": [
+          "evaluation_stopped"
+        ],
+        "seconds_since_evaluation": 3661
+      }
+    },
+    "text": "🛠️ *Monitor issue · Eye Gel* · stopped checking for 1 h 1 min 1 s\nAlerts may be missed until it's fixed. <@U0EXAMPLE01> is looking into it · <https://us.posthog.com/project/00000|Dashboard> · Sent by a separate check of the monitor",
+    "blocks": [
+      {
+        "type": "section",
+        "text": {
+          "type": "mrkdwn",
+          "text": "🛠️ *Monitor issue · Eye Gel* · stopped checking for 1 h 1 min 1 s\nAlerts may be missed until it's fixed. <@U0EXAMPLE01> is looking into it · <https://us.posthog.com/project/00000|Dashboard> · Sent by a separate check of the monitor"
+        }
+      }
+    ]
+  },
+  {
+    "name": "delivery-pdt-minute",
+    "intent": {
+      "detector": "watchdog",
+      "action": "initial",
+      "severity": "P1",
+      "time": 1784138700,
+      "values": {
+        "reasons": [
+          "persistent_delivery_failure"
+        ]
+      }
+    },
+    "text": "🛠️ *Monitor issue · Eye Gel* · can't post alerts to Slack (15+ min)\nAlerts may be missed until it's fixed. <@U0EXAMPLE01> is looking into it · <https://us.posthog.com/project/00000|Dashboard> · Sent by a separate check of the monitor",
+    "blocks": [
+      {
+        "type": "section",
+        "text": {
+          "type": "mrkdwn",
+          "text": "🛠️ *Monitor issue · Eye Gel* · can't post alerts to Slack (15+ min)\nAlerts may be missed until it's fixed. <@U0EXAMPLE01> is looking into it · <https://us.posthog.com/project/00000|Dashboard> · Sent by a separate check of the monitor"
+        }
+      }
+    ]
+  },
+  {
+    "name": "both-pdt-hour",
+    "intent": {
+      "detector": "watchdog",
+      "action": "initial",
+      "severity": "P1",
+      "time": 1784138400,
+      "values": {
+        "reasons": [
+          "evaluation_stopped",
+          "persistent_delivery_failure"
+        ],
+        "seconds_since_evaluation": 901
+      }
+    },
+    "text": "🛠️ *Monitor issue · Eye Gel* · stopped checking for 15 min 1 s; can't post alerts to Slack (15+ min)\nAlerts may be missed until it's fixed. <@U0EXAMPLE01> is looking into it · <https://us.posthog.com/project/00000|Dashboard> · Sent by a separate check of the monitor",
+    "blocks": [
+      {
+        "type": "section",
+        "text": {
+          "type": "mrkdwn",
+          "text": "🛠️ *Monitor issue · Eye Gel* · stopped checking for 15 min 1 s; can't post alerts to Slack (15+ min)\nAlerts may be missed until it's fixed. <@U0EXAMPLE01> is looking into it · <https://us.posthog.com/project/00000|Dashboard> · Sent by a separate check of the monitor"
+        }
+      }
+    ]
+  },
+  {
+    "name": "stopped-unknown",
+    "intent": {
+      "detector": "watchdog",
+      "action": "initial",
+      "severity": "P1",
+      "time": 1768500300,
+      "values": {
+        "reasons": [
+          "evaluation_stopped"
+        ],
+        "seconds_since_evaluation": null
+      }
+    },
+    "text": "🛠️ *Monitor issue · Eye Gel* · stopped checking for at least 15 min\nAlerts may be missed until it's fixed. <@U0EXAMPLE01> is looking into it · <https://us.posthog.com/project/00000|Dashboard> · Sent by a separate check of the monitor",
+    "blocks": [
+      {
+        "type": "section",
+        "text": {
+          "type": "mrkdwn",
+          "text": "🛠️ *Monitor issue · Eye Gel* · stopped checking for at least 15 min\nAlerts may be missed until it's fixed. <@U0EXAMPLE01> is looking into it · <https://us.posthog.com/project/00000|Dashboard> · Sent by a separate check of the monitor"
+        }
+      }
+    ]
+  },
+  {
+    "name": "recovery-pst",
+    "intent": {
+      "detector": "watchdog",
+      "action": "recovery",
+      "severity": "P1",
+      "time": 1768500300,
+      "incident_start": 1768496700,
+      "values": {}
+    },
+    "text": "✅ *Monitor issue resolved* · monitor checking and posting alerts again · 1 h",
+    "blocks": [
+      {
+        "type": "section",
+        "text": {
+          "type": "mrkdwn",
+          "text": "✅ *Monitor issue resolved* · monitor checking and posting alerts again · 1 h"
+        }
+      }
+    ]
+  },
+  {
+    "name": "recovery-pdt",
+    "intent": {
+      "detector": "watchdog",
+      "action": "recovery",
+      "severity": "P1",
+      "time": 1784138400,
+      "incident_start": 1784138400,
+      "values": {}
+    },
+    "text": "✅ *Monitor issue resolved* · monitor checking and posting alerts again",
+    "blocks": [
+      {
+        "type": "section",
+        "text": {
+          "type": "mrkdwn",
+          "text": "✅ *Monitor issue resolved* · monitor checking and posting alerts again"
+        }
+      }
+    ]
+  },
+  {
+    "name": "stopped-pst-hour-late",
+    "intent": {
+      "detector": "watchdog",
+      "action": "initial",
+      "severity": "P1",
+      "time": 1768500000,
+      "values": {
+        "reasons": [
+          "evaluation_stopped"
+        ],
+        "seconds_since_evaluation": 3661
+      },
+      "late": true
+    },
+    "text": "🛠️ *Monitor issue · Eye Gel* · stopped checking for 1 h 1 min 1 s\nAlerts may be missed until it's fixed. <@U0EXAMPLE01> is looking into it · <https://us.posthog.com/project/00000|Dashboard> · Sent by a separate check of the monitor\n_Delayed alert about the 2026-01-15 10am PT check_",
+    "blocks": [
+      {
+        "type": "section",
+        "text": {
+          "type": "mrkdwn",
+          "text": "🛠️ *Monitor issue · Eye Gel* · stopped checking for 1 h 1 min 1 s\nAlerts may be missed until it's fixed. <@U0EXAMPLE01> is looking into it · <https://us.posthog.com/project/00000|Dashboard> · Sent by a separate check of the monitor"
+        }
+      },
+      {
+        "type": "context",
+        "elements": [
+          {
+            "type": "mrkdwn",
+            "text": "_Delayed alert about the 2026-01-15 10am PT check_"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "delivery-pdt-minute-late",
+    "intent": {
+      "detector": "watchdog",
+      "action": "initial",
+      "severity": "P1",
+      "time": 1784138700,
+      "values": {
+        "reasons": [
+          "persistent_delivery_failure"
+        ]
+      },
+      "late": true
+    },
+    "text": "🛠️ *Monitor issue · Eye Gel* · can't post alerts to Slack (15+ min)\nAlerts may be missed until it's fixed. <@U0EXAMPLE01> is looking into it · <https://us.posthog.com/project/00000|Dashboard> · Sent by a separate check of the monitor\n_Delayed alert about the 2026-07-15 11:05am PT check_",
+    "blocks": [
+      {
+        "type": "section",
+        "text": {
+          "type": "mrkdwn",
+          "text": "🛠️ *Monitor issue · Eye Gel* · can't post alerts to Slack (15+ min)\nAlerts may be missed until it's fixed. <@U0EXAMPLE01> is looking into it · <https://us.posthog.com/project/00000|Dashboard> · Sent by a separate check of the monitor"
+        }
+      },
+      {
+        "type": "context",
+        "elements": [
+          {
+            "type": "mrkdwn",
+            "text": "_Delayed alert about the 2026-07-15 11:05am PT check_"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "update-elapsed-59",
+    "intent": {
+      "detector": "watchdog",
+      "action": "update",
+      "time": 1784138400,
+      "incident_start": 1784138341,
+      "values": {}
+    },
+    "text": "🛠️ *Monitor issue update* · needs attention",
+    "blocks": [
+      {
+        "type": "section",
+        "text": {
+          "type": "mrkdwn",
+          "text": "🛠️ *Monitor issue update* · needs attention"
+        }
+      }
+    ]
+  },
+  {
+    "name": "update-elapsed-60",
+    "intent": {
+      "detector": "watchdog",
+      "action": "update",
+      "time": 1784138400,
+      "incident_start": 1784138340,
+      "values": {}
+    },
+    "text": "🛠️ *Monitor issue update* · needs attention · 1 min in",
+    "blocks": [
+      {
+        "type": "section",
+        "text": {
+          "type": "mrkdwn",
+          "text": "🛠️ *Monitor issue update* · needs attention · 1 min in"
+        }
+      }
+    ]
+  },
+  {
+    "name": "recovery-elapsed-59",
+    "intent": {
+      "detector": "watchdog",
+      "action": "recovery",
+      "time": 1784138400,
+      "incident_start": 1784138341,
+      "values": {}
+    },
+    "text": "✅ *Monitor issue resolved* · monitor checking and posting alerts again",
+    "blocks": [
+      {
+        "type": "section",
+        "text": {
+          "type": "mrkdwn",
+          "text": "✅ *Monitor issue resolved* · monitor checking and posting alerts again"
+        }
+      }
+    ]
+  },
+  {
+    "name": "recovery-elapsed-60",
+    "intent": {
+      "detector": "watchdog",
+      "action": "recovery",
+      "time": 1784138400,
+      "incident_start": 1784138340,
+      "values": {}
+    },
+    "text": "✅ *Monitor issue resolved* · monitor checking and posting alerts again · 1 min",
+    "blocks": [
+      {
+        "type": "section",
+        "text": {
+          "type": "mrkdwn",
+          "text": "✅ *Monitor issue resolved* · monitor checking and posting alerts again · 1 min"
+        }
+      }
+    ]
+  },
+  {
+    "name": "initial-late-False",
+    "intent": {
+      "detector": "watchdog",
+      "action": "initial",
+      "time": 1784138400,
+      "values": {},
+      "late": false
+    },
+    "text": "🛠️ *Monitor issue · Eye Gel* · needs attention\nAlerts may be missed until it's fixed. <@U0EXAMPLE01> is looking into it · <https://us.posthog.com/project/00000|Dashboard> · Sent by a separate check of the monitor",
+    "blocks": [
+      {
+        "type": "section",
+        "text": {
+          "type": "mrkdwn",
+          "text": "🛠️ *Monitor issue · Eye Gel* · needs attention\nAlerts may be missed until it's fixed. <@U0EXAMPLE01> is looking into it · <https://us.posthog.com/project/00000|Dashboard> · Sent by a separate check of the monitor"
+        }
+      }
+    ]
+  },
+  {
+    "name": "initial-late-True",
+    "intent": {
+      "detector": "watchdog",
+      "action": "initial",
+      "time": 1784138400,
+      "values": {},
+      "late": true
+    },
+    "text": "🛠️ *Monitor issue · Eye Gel* · needs attention\nAlerts may be missed until it's fixed. <@U0EXAMPLE01> is looking into it · <https://us.posthog.com/project/00000|Dashboard> · Sent by a separate check of the monitor\n_Delayed alert about the 2026-07-15 11am PT check_",
+    "blocks": [
+      {
+        "type": "section",
+        "text": {
+          "type": "mrkdwn",
+          "text": "🛠️ *Monitor issue · Eye Gel* · needs attention\nAlerts may be missed until it's fixed. <@U0EXAMPLE01> is looking into it · <https://us.posthog.com/project/00000|Dashboard> · Sent by a separate check of the monitor"
+        }
+      },
+      {
+        "type": "context",
+        "elements": [
+          {
+            "type": "mrkdwn",
+            "text": "_Delayed alert about the 2026-07-15 11am PT check_"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "update-late-False",
+    "intent": {
+      "detector": "watchdog",
+      "action": "update",
+      "time": 1784138400,
+      "values": {},
+      "late": false
+    },
+    "text": "🛠️ *Monitor issue update* · needs attention",
+    "blocks": [
+      {
+        "type": "section",
+        "text": {
+          "type": "mrkdwn",
+          "text": "🛠️ *Monitor issue update* · needs attention"
+        }
+      }
+    ]
+  },
+  {
+    "name": "update-late-True",
+    "intent": {
+      "detector": "watchdog",
+      "action": "update",
+      "time": 1784138400,
+      "values": {},
+      "late": true
+    },
+    "text": "🛠️ *Monitor issue update* · needs attention · delayed, checked 11am PT",
+    "blocks": [
+      {
+        "type": "section",
+        "text": {
+          "type": "mrkdwn",
+          "text": "🛠️ *Monitor issue update* · needs attention · delayed, checked 11am PT"
+        }
+      }
+    ]
+  },
+  {
+    "name": "attach-late-False",
+    "intent": {
+      "detector": "watchdog",
+      "action": "attach",
+      "time": 1784138400,
+      "values": {},
+      "late": false
+    },
+    "text": "🛠️ *Monitor issue update* · needs attention",
+    "blocks": [
+      {
+        "type": "section",
+        "text": {
+          "type": "mrkdwn",
+          "text": "🛠️ *Monitor issue update* · needs attention"
+        }
+      }
+    ]
+  },
+  {
+    "name": "attach-late-True",
+    "intent": {
+      "detector": "watchdog",
+      "action": "attach",
+      "time": 1784138400,
+      "values": {},
+      "late": true
+    },
+    "text": "🛠️ *Monitor issue update* · needs attention · delayed, checked 11am PT",
+    "blocks": [
+      {
+        "type": "section",
+        "text": {
+          "type": "mrkdwn",
+          "text": "🛠️ *Monitor issue update* · needs attention · delayed, checked 11am PT"
+        }
+      }
+    ]
+  },
+  {
+    "name": "thread_update-late-False",
+    "intent": {
+      "detector": "watchdog",
+      "action": "thread_update",
+      "time": 1784138400,
+      "values": {},
+      "late": false
+    },
+    "text": "🛠️ *Monitor issue update* · needs attention",
+    "blocks": [
+      {
+        "type": "section",
+        "text": {
+          "type": "mrkdwn",
+          "text": "🛠️ *Monitor issue update* · needs attention"
+        }
+      }
+    ]
+  },
+  {
+    "name": "thread_update-late-True",
+    "intent": {
+      "detector": "watchdog",
+      "action": "thread_update",
+      "time": 1784138400,
+      "values": {},
+      "late": true
+    },
+    "text": "🛠️ *Monitor issue update* · needs attention · delayed, checked 11am PT",
+    "blocks": [
+      {
+        "type": "section",
+        "text": {
+          "type": "mrkdwn",
+          "text": "🛠️ *Monitor issue update* · needs attention · delayed, checked 11am PT"
+        }
+      }
+    ]
+  },
+  {
+    "name": "escalation-late-False",
+    "intent": {
+      "detector": "watchdog",
+      "action": "escalation",
+      "time": 1784138400,
+      "values": {},
+      "late": false
+    },
+    "text": "🚨 *Monitor issue escalated* · needs attention",
+    "blocks": [
+      {
+        "type": "section",
+        "text": {
+          "type": "mrkdwn",
+          "text": "🚨 *Monitor issue escalated* · needs attention"
+        }
+      }
+    ]
+  },
+  {
+    "name": "escalation-late-True",
+    "intent": {
+      "detector": "watchdog",
+      "action": "escalation",
+      "time": 1784138400,
+      "values": {},
+      "late": true
+    },
+    "text": "🚨 *Monitor issue escalated* · needs attention · delayed, checked 11am PT",
+    "blocks": [
+      {
+        "type": "section",
+        "text": {
+          "type": "mrkdwn",
+          "text": "🚨 *Monitor issue escalated* · needs attention · delayed, checked 11am PT"
+        }
+      }
+    ]
+  },
+  {
+    "name": "recovery-late-False",
+    "intent": {
+      "detector": "watchdog",
+      "action": "recovery",
+      "time": 1784138400,
+      "values": {},
+      "late": false
+    },
+    "text": "✅ *Monitor issue resolved* · monitor checking and posting alerts again",
+    "blocks": [
+      {
+        "type": "section",
+        "text": {
+          "type": "mrkdwn",
+          "text": "✅ *Monitor issue resolved* · monitor checking and posting alerts again"
+        }
+      }
+    ]
+  },
+  {
+    "name": "recovery-late-True",
+    "intent": {
+      "detector": "watchdog",
+      "action": "recovery",
+      "time": 1784138400,
+      "values": {},
+      "late": true
+    },
+    "text": "✅ *Monitor issue resolved* · monitor checking and posting alerts again · delayed, checked 11am PT",
+    "blocks": [
+      {
+        "type": "section",
+        "text": {
+          "type": "mrkdwn",
+          "text": "✅ *Monitor issue resolved* · monitor checking and posting alerts again · delayed, checked 11am PT"
+        }
+      }
+    ]
+  }
+]

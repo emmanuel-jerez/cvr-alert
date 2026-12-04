@@ -1,0 +1,290 @@
+[
+  {
+    "args": {
+      "window": {
+        "start": "2026-10-15T14:00:00-07:00",
+        "end": "2026-10-15T17:00:00-07:00"
+      }
+    },
+    "result": {
+      "rows": [
+        {
+          "entry_page": "/eg41-flip-game",
+          "monitored": false,
+          "windows": {
+            "current": {
+              "people": 2395,
+              "reached_monitored": 1103,
+              "buyers": 91
+            },
+            "day_ago": {
+              "people": 1262,
+              "reached_monitored": 555,
+              "buyers": 28
+            },
+            "week_ago": {
+              "people": 169,
+              "reached_monitored": 85,
+              "buyers": 12
+            }
+          }
+        },
+        {
+          "entry_page": "/eg10-main-shopify",
+          "monitored": true,
+          "windows": {
+            "current": {
+              "people": 1317,
+              "reached_monitored": 1317,
+              "buyers": 38
+            },
+            "day_ago": {
+              "people": 1229,
+              "reached_monitored": 1229,
+              "buyers": 29
+            },
+            "week_ago": {
+              "people": 1307,
+              "reached_monitored": 1307,
+              "buyers": 31
+            }
+          }
+        },
+        {
+          "entry_page": "/nc10-featured-article",
+          "monitored": false,
+          "windows": {
+            "current": {
+              "people": 121,
+              "reached_monitored": 6,
+              "buyers": 2
+            },
+            "day_ago": {
+              "people": 48,
+              "reached_monitored": 3,
+              "buyers": 0
+            },
+            "week_ago": {
+              "people": 71,
+              "reached_monitored": 4,
+              "buyers": 0
+            }
+          }
+        },
+        {
+          "entry_page": "/eg41-bof",
+          "monitored": true,
+          "windows": {
+            "current": {
+              "people": 103,
+              "reached_monitored": 103,
+              "buyers": 6
+            },
+            "day_ago": {
+              "people": 83,
+              "reached_monitored": 83,
+              "buyers": 5
+            },
+            "week_ago": {
+              "people": 93,
+              "reached_monitored": 93,
+              "buyers": 6
+            }
+          }
+        },
+        {
+          "entry_page": "/eg41-bof-rd5",
+          "monitored": false,
+          "windows": {
+            "current": {
+              "people": 63,
+              "reached_monitored": 4,
+              "buyers": 2
+            },
+            "day_ago": {
+              "people": 52,
+              "reached_monitored": 5,
+              "buyers": 0
+            },
+            "week_ago": {
+              "people": 0,
+              "reached_monitored": 0,
+              "buyers": 0
+            }
+          }
+        },
+        {
+          "entry_page": "/nc41-newdesign",
+          "monitored": false,
+          "windows": {
+            "current": {
+              "people": 21,
+              "reached_monitored": 0,
+              "buyers": 4
+            },
+            "day_ago": {
+              "people": 13,
+              "reached_monitored": 1,
+              "buyers": 2
+            },
+            "week_ago": {
+              "people": 12,
+              "reached_monitored": 0,
+              "buyers": 1
+            }
+          }
+        },
+        {
+          "entry_page": "/nc41-redesign",
+          "monitored": false,
+          "windows": {
+            "current": {
+              "people": 20,
+              "reached_monitored": 2,
+              "buyers": 1
+            },
+            "day_ago": {
+              "people": 39,
+              "reached_monitored": 2,
+              "buyers": 1
+            },
+            "week_ago": {
+              "people": 33,
+              "reached_monitored": 3,
+              "buyers": 0
+            }
+          }
+        },
+        {
+          "entry_page": "/nc41-og",
+          "monitored": false,
+          "windows": {
+            "current": {
+              "people": 12,
+              "reached_monitored": 0,
+              "buyers": 0
+            },
+            "day_ago": {
+              "people": 0,
+              "reached_monitored": 0,
+              "buyers": 0
+            },
+            "week_ago": {
+              "people": 0,
+              "reached_monitored": 0,
+              "buyers": 0
+            }
+          }
+        },
+        {
+          "entry_page": "/nc41-bof-rd5",
+          "monitored": false,
+          "windows": {
+            "current": {
+              "people": 8,
+              "reached_monitored": 0,
+              "buyers": 0
+            },
+            "day_ago": {
+              "people": 0,
+              "reached_monitored": 0,
+              "buyers": 0
+            },
+            "week_ago": {
+              "people": 0,
+              "reached_monitored": 0,
+              "buyers": 0
+            }
+          }
+        },
+        {
+          "entry_page": "(other path)",
+          "monitored": null,
+          "windows": {
+            "current": {
+              "people": 6,
+              "reached_monitored": 3,
+              "buyers": 0
+            },
+            "day_ago": {
+              "people": 0,
+              "reached_monitored": 0,
+              "buyers": 0
+            },
+            "week_ago": {
+              "people": 2,
+              "reached_monitored": 2,
+              "buyers": 0
+            }
+          }
+        },
+        {
+          "entry_page": "(other entry pages)",
+          "monitored": null,
+          "windows": {
+            "current": {
+              "people": 3,
+              "reached_monitored": 0,
+              "buyers": 0
+            },
+            "day_ago": {
+              "people": 121,
+              "reached_monitored": 11,
+              "buyers": 2
+            },
+            "week_ago": {
+              "people": 54,
+              "reached_monitored": 3,
+              "buyers": 1
+            }
+          }
+        }
+      ],
+      "totals": {
+        "current": {
+          "people": 4069,
+          "reached_monitored": 2538,
+          "buyers": 144
+        },
+        "day_ago": {
+          "people": 2847,
+          "reached_monitored": 1889,
+          "buyers": 67
+        },
+        "week_ago": {
+          "people": 1741,
+          "reached_monitored": 1497,
+          "buyers": 51
+        }
+      },
+      "windows": {
+        "current": {
+          "start": "2026-10-15T14:00:00-07:00",
+          "end": "2026-10-15T17:00:00-07:00",
+          "cutoff": "2026-10-15T17:05:00-07:00"
+        },
+        "day_ago": {
+          "start": "2026-10-14T14:00:00-07:00",
+          "end": "2026-10-14T17:00:00-07:00",
+          "cutoff": "2026-10-14T17:05:00-07:00"
+        },
+        "week_ago": {
+          "start": "2026-10-08T14:00:00-07:00",
+          "end": "2026-10-08T17:00:00-07:00",
+          "cutoff": "2026-10-08T17:05:00-07:00"
+        }
+      },
+      "monitored_pages": [
+        "/eg10-main-shopify",
+        "/eg41-bof",
+        "/eg41-bof-gifts",
+        "/eg41-bof-otp-gifts",
+        "/eg41-redesign"
+      ],
+      "scope": "Entry page means the first deals.beautyco.example page viewed in the window. Reached monitored counts people who viewed one of the five monitored pages at or after entry, before the cutoff. Buyers are people with browser purchase events after entry for any product, not the monitor\u2019s Eye Gel buyer definition. Traffic is unfiltered: the monitor\u2019s bot, Meta-network and non-US exclusions are not applied. This is a diagnostic of where visitors land, not the monitor\u2019s metric and not an attribution model. Comparison windows shift by one and seven Pacific calendar days with the same delay from window end to cutoff. The spring clock change can leave a comparison window empty; the fall clock change can make a one-hour comparison cover two hours. Labels seen by fewer than five people in each of the three windows are combined as (other path). The monitored flag uses the monitor\u2019s full entry URL rule; it is unknown when entry URLs mix matching and nonmatching views. The remainder includes comparison-only entry pages; its monitored flag is unknown because it can mix pages.",
+      "status": "ok"
+    },
+    "recorded": true,
+    "source": "live read-only API"
+  }
+]

@@ -1,0 +1,206 @@
+{
+ "action": "initial",
+ "context": {
+  "cvr": {
+   "baseline_days": 14,
+   "baseline_state": "ok",
+   "calibration_eligible": true,
+   "cohort": 2244,
+   "converted": 124,
+   "direction": "high",
+   "expected": 78.91460079017062,
+   "metric_revision": "five-pages-2026-10-01",
+   "p0": 0.03516693439847176,
+   "phi": 2.5,
+   "rate": 0.05525846702317291,
+   "raw_z": 5.166912990878165,
+   "reconstructed": false,
+   "relative": 0.5713188530181994,
+   "short_history": false,
+   "state": "alert",
+   "unfiltered": {
+    "cohort_all": 2326,
+    "conv_any_all": 125,
+    "conv_eg_all": 124,
+    "excl_meta": 68,
+    "excl_nonus": 13,
+    "excl_screen": 1,
+    "protection_diff": 0
+   },
+   "z": 3.267842704617561
+  },
+  "diagnostics": {
+   "page": [
+    [
+     "https://deals.beautyco.example/eg10-main-shopify",
+     1137,
+     37
+    ],
+    [
+     "https://deals.beautyco.example/eg41-bof",
+     1107,
+     87
+    ]
+   ],
+   "utm_campaign": [
+    [
+     "Scaling - Female - EyeG - Bidcap",
+     760,
+     63
+    ],
+    [
+     "Male - EyeG - TOF - Bidcap",
+     452,
+     14
+    ],
+    [
+     "Scaling - Male - EyeG - TOF - Bidcap",
+     321,
+     14
+    ],
+    [
+     "Scaling - EyeG - Lowest Cost",
+     274,
+     2
+    ],
+    [
+     "BOF - EyeG - Bidcap",
+     177,
+     15
+    ]
+   ]
+  },
+  "health": {
+   "buyers_3h": 160,
+   "cart_ingested": 1792109094,
+   "cart_people_60m": 206,
+   "eg_orders_60m": 63,
+   "last_order": 1792108944,
+   "linked_buyers_3h": 160,
+   "matched_orders_3h": 160,
+   "orders_3h": 170,
+   "pageview_ingested": 1792109095,
+   "pageviews_30m": 559,
+   "purchase_events_3h": 222,
+   "purchase_ingested": 1792109065,
+   "tick": 1792109100,
+   "unclassified_orders_3h": 0,
+   "valid_purchase_events_3h": 205
+  },
+  "measurement": {
+   "buyers_3h": 160,
+   "capture": 0.9411764705882353,
+   "capture_bound": 0.9603552306405105,
+   "capture_confidence": 0.9,
+   "capture_floor": 0.75,
+   "capture_rule": "wilson_upper",
+   "capture_state": "available",
+   "failed_reads": [],
+   "healthy_ticks": 30,
+   "holds_cvr": false,
+   "ingestion": {
+    "cart_deliveries": 83,
+    "cart_median_lag_seconds": 2.0,
+    "pageview_deliveries": 1018,
+    "pageview_median_lag_seconds": 0.0,
+    "purchase_deliveries": 23,
+    "purchase_median_lag_seconds": 3.0,
+    "tick": 1792109100
+   },
+   "latency_evidence": {
+    "cart": {
+     "deliveries": 83,
+     "median_lag_seconds": 2.0,
+     "state": "available"
+    },
+    "pageview": {
+     "deliveries": 1018,
+     "median_lag_seconds": 0.0,
+     "state": "available"
+    },
+    "purchase": {
+     "deliveries": 23,
+     "median_lag_seconds": 3.0,
+     "state": "available"
+    }
+   },
+   "linkage": 1.0,
+   "matched_orders_3h": 160,
+   "metric_revision": "five-pages-2026-10-01",
+   "orders_3h": 170,
+   "pageviews_30m": 559,
+   "pageviews_expected": 463,
+   "read_failures": [],
+   "reasons": [],
+   "severity": null,
+   "source_health_provenance": "actual API poll times; historical availability reconstructed",
+   "state": "ok"
+  },
+  "observed_at": 1792109124,
+  "source": {
+   "ingestion_probe_at": 1792109156,
+   "ingestion_success": true,
+   "order_poll_at": 1792109135,
+   "order_poll_success": true,
+   "pagination_complete": true,
+   "provenance": "actual API poll times; historical availability reconstructed"
+  },
+  "traffic": {
+   "direction": null,
+   "expected": 604,
+   "metric_revision": "five-pages-2026-10-01",
+   "ratio": 1.4437086092715232,
+   "reconstructed": false,
+   "state": "ok",
+   "visitors": 872
+  },
+  "traffic_previous": {
+   "direction": null,
+   "expected": 522,
+   "ratio": 1.6340996168582376,
+   "reconstructed": false,
+   "state": "ok",
+   "time": 1792105500,
+   "visitors": 853
+  }
+ },
+ "detector": "cvr",
+ "incident_id": "live:strict:strict-008",
+ "incident_start": 1792109100,
+ "key": "live:strict:strict-008:initial:15",
+ "late": false,
+ "mode": "strict",
+ "previous": {},
+ "seq": 15,
+ "severity": "P2",
+ "state": "alert",
+ "time": 1792109100,
+ "values": {
+  "baseline_days": 14,
+  "baseline_state": "ok",
+  "calibration_eligible": true,
+  "cohort": 2244,
+  "converted": 124,
+  "direction": "high",
+  "expected": 78.91460079017062,
+  "metric_revision": "five-pages-2026-10-01",
+  "p0": 0.03516693439847176,
+  "phi": 2.5,
+  "rate": 0.05525846702317291,
+  "raw_z": 5.166912990878165,
+  "reconstructed": false,
+  "relative": 0.5713188530181994,
+  "short_history": false,
+  "state": "alert",
+  "unfiltered": {
+   "cohort_all": 2326,
+   "conv_any_all": 125,
+   "conv_eg_all": 124,
+   "excl_meta": 68,
+   "excl_nonus": 13,
+   "excl_screen": 1,
+   "protection_diff": 0
+  },
+  "z": 3.267842704617561
+ }
+}

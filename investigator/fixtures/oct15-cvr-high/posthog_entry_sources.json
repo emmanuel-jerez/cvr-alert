@@ -1,0 +1,824 @@
+[
+  {
+    "args": {
+      "split": "campaign",
+      "window": {
+        "start": "2026-10-15T14:00:00-07:00",
+        "end": "2026-10-15T17:00:00-07:00"
+      }
+    },
+    "result": {
+      "rows": [
+        {
+          "entry_page": "/eg41-flip-game",
+          "monitored": false,
+          "windows": {
+            "current": {
+              "people": 1169,
+              "reached_monitored": 565,
+              "buyers": 57
+            },
+            "day_ago": {
+              "people": 10,
+              "reached_monitored": 6,
+              "buyers": 1
+            },
+            "week_ago": {
+              "people": 0,
+              "reached_monitored": 0,
+              "buyers": 0
+            }
+          },
+          "source": "Scaling - Female - EyeG - Bidcap"
+        },
+        {
+          "entry_page": "/eg41-flip-game",
+          "monitored": false,
+          "windows": {
+            "current": {
+              "people": 702,
+              "reached_monitored": 295,
+              "buyers": 10
+            },
+            "day_ago": {
+              "people": 806,
+              "reached_monitored": 323,
+              "buyers": 11
+            },
+            "week_ago": {
+              "people": 0,
+              "reached_monitored": 0,
+              "buyers": 0
+            }
+          },
+          "source": "Scaling - Male - EyeG - TOF - Bidcap"
+        },
+        {
+          "entry_page": "/eg10-main-shopify",
+          "monitored": true,
+          "windows": {
+            "current": {
+              "people": 478,
+              "reached_monitored": 478,
+              "buyers": 14
+            },
+            "day_ago": {
+              "people": 307,
+              "reached_monitored": 307,
+              "buyers": 9
+            },
+            "week_ago": {
+              "people": 571,
+              "reached_monitored": 571,
+              "buyers": 20
+            }
+          },
+          "source": "Male - EyeG - TOF - Bidcap"
+        },
+        {
+          "entry_page": "(other pairs)",
+          "monitored": null,
+          "windows": {
+            "current": {
+              "people": 425,
+              "reached_monitored": 196,
+              "buyers": 20
+            },
+            "day_ago": {
+              "people": 520,
+              "reached_monitored": 266,
+              "buyers": 17
+            },
+            "week_ago": {
+              "people": 554,
+              "reached_monitored": 410,
+              "buyers": 13
+            }
+          },
+          "source": "(other pairs)"
+        },
+        {
+          "entry_page": "/eg41-flip-game",
+          "monitored": false,
+          "windows": {
+            "current": {
+              "people": 321,
+              "reached_monitored": 184,
+              "buyers": 20
+            },
+            "day_ago": {
+              "people": 231,
+              "reached_monitored": 136,
+              "buyers": 10
+            },
+            "week_ago": {
+              "people": 100,
+              "reached_monitored": 59,
+              "buyers": 10
+            }
+          },
+          "source": "BOF - EyeG - Bidcap"
+        },
+        {
+          "entry_page": "/eg10-main-shopify",
+          "monitored": true,
+          "windows": {
+            "current": {
+              "people": 310,
+              "reached_monitored": 310,
+              "buyers": 2
+            },
+            "day_ago": {
+              "people": 284,
+              "reached_monitored": 284,
+              "buyers": 5
+            },
+            "week_ago": {
+              "people": 198,
+              "reached_monitored": 198,
+              "buyers": 2
+            }
+          },
+          "source": "Scaling - EyeG - Lowest Cost"
+        },
+        {
+          "entry_page": "/eg10-main-shopify",
+          "monitored": true,
+          "windows": {
+            "current": {
+              "people": 256,
+              "reached_monitored": 256,
+              "buyers": 12
+            },
+            "day_ago": {
+              "people": 196,
+              "reached_monitored": 196,
+              "buyers": 7
+            },
+            "week_ago": {
+              "people": 153,
+              "reached_monitored": 153,
+              "buyers": 3
+            }
+          },
+          "source": "Scaling - Female - EyeG - Bidcap"
+        },
+        {
+          "entry_page": "/eg10-main-shopify",
+          "monitored": true,
+          "windows": {
+            "current": {
+              "people": 65,
+              "reached_monitored": 65,
+              "buyers": 2
+            },
+            "day_ago": {
+              "people": 66,
+              "reached_monitored": 66,
+              "buyers": 1
+            },
+            "week_ago": {
+              "people": 0,
+              "reached_monitored": 0,
+              "buyers": 0
+            }
+          },
+          "source": "EyeG - USA - TOF - CREATIVE TESTING - ABO"
+        },
+        {
+          "entry_page": "/nc10-featured-article",
+          "monitored": false,
+          "windows": {
+            "current": {
+              "people": 62,
+              "reached_monitored": 4,
+              "buyers": 2
+            },
+            "day_ago": {
+              "people": 26,
+              "reached_monitored": 2,
+              "buyers": 0
+            },
+            "week_ago": {
+              "people": 55,
+              "reached_monitored": 4,
+              "buyers": 0
+            }
+          },
+          "source": "TOF - NeckC - TOP SCALING ADS - USA - Shopify Funnel - CBO"
+        },
+        {
+          "entry_page": "/eg10-main-shopify",
+          "monitored": true,
+          "windows": {
+            "current": {
+              "people": 54,
+              "reached_monitored": 54,
+              "buyers": 2
+            },
+            "day_ago": {
+              "people": 66,
+              "reached_monitored": 66,
+              "buyers": 3
+            },
+            "week_ago": {
+              "people": 69,
+              "reached_monitored": 69,
+              "buyers": 2
+            }
+          },
+          "source": "Retention - EyeG - Bidcap"
+        },
+        {
+          "entry_page": "/eg41-flip-game",
+          "monitored": false,
+          "windows": {
+            "current": {
+              "people": 54,
+              "reached_monitored": 22,
+              "buyers": 0
+            },
+            "day_ago": {
+              "people": 148,
+              "reached_monitored": 57,
+              "buyers": 2
+            },
+            "week_ago": {
+              "people": 0,
+              "reached_monitored": 0,
+              "buyers": 0
+            }
+          },
+          "source": "Retention - EyeG - Bidcap"
+        },
+        {
+          "entry_page": "/eg41-flip-game",
+          "monitored": false,
+          "windows": {
+            "current": {
+              "people": 42,
+              "reached_monitored": 7,
+              "buyers": 1
+            },
+            "day_ago": {
+              "people": 7,
+              "reached_monitored": 3,
+              "buyers": 0
+            },
+            "week_ago": {
+              "people": 10,
+              "reached_monitored": 2,
+              "buyers": 0
+            }
+          },
+          "source": "(none)"
+        },
+        {
+          "entry_page": "/eg41-flip-game",
+          "monitored": false,
+          "windows": {
+            "current": {
+              "people": 37,
+              "reached_monitored": 8,
+              "buyers": 0
+            },
+            "day_ago": {
+              "people": 9,
+              "reached_monitored": 6,
+              "buyers": 1
+            },
+            "week_ago": {
+              "people": 0,
+              "reached_monitored": 0,
+              "buyers": 0
+            }
+          },
+          "source": "EyeG - USA - TOF - CREATIVE TESTING - ABO"
+        },
+        {
+          "entry_page": "/eg10-main-shopify",
+          "monitored": true,
+          "windows": {
+            "current": {
+              "people": 34,
+              "reached_monitored": 34,
+              "buyers": 0
+            },
+            "day_ago": {
+              "people": 45,
+              "reached_monitored": 45,
+              "buyers": 0
+            },
+            "week_ago": {
+              "people": 1,
+              "reached_monitored": 1,
+              "buyers": 0
+            }
+          },
+          "source": "EyeG - USA - TOF - TRYBE TESTING - ABO"
+        },
+        {
+          "entry_page": "/eg10-main-shopify",
+          "monitored": true,
+          "windows": {
+            "current": {
+              "people": 30,
+              "reached_monitored": 30,
+              "buyers": 0
+            },
+            "day_ago": {
+              "people": 126,
+              "reached_monitored": 126,
+              "buyers": 0
+            },
+            "week_ago": {
+              "people": 30,
+              "reached_monitored": 30,
+              "buyers": 1
+            }
+          },
+          "source": "(none)"
+        },
+        {
+          "entry_page": "/eg10-main-shopify",
+          "monitored": true,
+          "windows": {
+            "current": {
+              "people": 30,
+              "reached_monitored": 30,
+              "buyers": 2
+            },
+            "day_ago": {
+              "people": 0,
+              "reached_monitored": 0,
+              "buyers": 0
+            },
+            "week_ago": {
+              "people": 0,
+              "reached_monitored": 0,
+              "buyers": 0
+            }
+          },
+          "source": "20261014_email_broadcast_Education_Leads"
+        }
+      ],
+      "totals": {
+        "current": {
+          "people": 4069,
+          "reached_monitored": 2538,
+          "buyers": 144
+        },
+        "day_ago": {
+          "people": 2847,
+          "reached_monitored": 1889,
+          "buyers": 67
+        },
+        "week_ago": {
+          "people": 1741,
+          "reached_monitored": 1497,
+          "buyers": 51
+        }
+      },
+      "windows": {
+        "current": {
+          "start": "2026-10-15T14:00:00-07:00",
+          "end": "2026-10-15T17:00:00-07:00",
+          "cutoff": "2026-10-15T17:05:00-07:00"
+        },
+        "day_ago": {
+          "start": "2026-10-14T14:00:00-07:00",
+          "end": "2026-10-14T17:00:00-07:00",
+          "cutoff": "2026-10-14T17:05:00-07:00"
+        },
+        "week_ago": {
+          "start": "2026-10-08T14:00:00-07:00",
+          "end": "2026-10-08T17:00:00-07:00",
+          "cutoff": "2026-10-08T17:05:00-07:00"
+        }
+      },
+      "monitored_pages": [
+        "/eg10-main-shopify",
+        "/eg41-bof",
+        "/eg41-bof-gifts",
+        "/eg41-bof-otp-gifts",
+        "/eg41-redesign"
+      ],
+      "scope": "Entry page means the first deals.beautyco.example page viewed in the window. Reached monitored counts people who viewed one of the five monitored pages at or after entry, before the cutoff. Buyers are people with browser purchase events after entry for any product, not the monitor\u2019s Eye Gel buyer definition. Traffic is unfiltered: the monitor\u2019s bot, Meta-network and non-US exclusions are not applied. This is a diagnostic of where visitors land, not the monitor\u2019s metric and not an attribution model. Comparison windows shift by one and seven Pacific calendar days with the same delay from window end to cutoff. When the current or a comparison window covers a clock-change hour, their lengths can differ: one can be empty or twice as long as the other. Labels seen by fewer than five people in each of the three windows are combined as (other path). The monitored flag uses the monitor\u2019s full entry URL rule; it is unknown when entry URLs mix matching and nonmatching views. The remainder includes comparison-only (page, source) pairs; its monitored flag is unknown because it can mix pages. Source is the utm_campaign UTM value on the entry page view, with Unicode format characters stripped, whitespace and control characters collapsed, trimmed to 120 characters; missing or empty values use (none). Source labels with fewer than five people in every window are combined as (other source), counted across entry pages separately within each window. Rows are the top fifteen current entry page/source pairs plus an (other pairs) remainder, all sorted by current people; totals cover all pairs.",
+      "split": "campaign",
+      "status": "ok"
+    },
+    "recorded": true,
+    "source": "live read-only API"
+  },
+  {
+    "args": {
+      "split": "ad",
+      "window": {
+        "start": "2026-10-15T14:00:00-07:00",
+        "end": "2026-10-15T17:00:00-07:00"
+      }
+    },
+    "result": {
+      "rows": [
+        {
+          "entry_page": "/eg41-flip-game",
+          "monitored": false,
+          "windows": {
+            "current": {
+              "people": 1156,
+              "reached_monitored": 562,
+              "buyers": 57
+            },
+            "day_ago": {
+              "people": 0,
+              "reached_monitored": 0,
+              "buyers": 0
+            },
+            "week_ago": {
+              "people": 0,
+              "reached_monitored": 0,
+              "buyers": 0
+            }
+          },
+          "source": "INF_ID0169_Julie Miller_Fast Results_Before/After_EyeGel_EyeG Flip Game OP_Video_WL - Copy"
+        },
+        {
+          "entry_page": "(other pairs)",
+          "monitored": null,
+          "windows": {
+            "current": {
+              "people": 1057,
+              "reached_monitored": 642,
+              "buyers": 44
+            },
+            "day_ago": {
+              "people": 952,
+              "reached_monitored": 579,
+              "buyers": 34
+            },
+            "week_ago": {
+              "people": 754,
+              "reached_monitored": 539,
+              "buyers": 21
+            }
+          },
+          "source": "(other pairs)"
+        },
+        {
+          "entry_page": "/eg41-flip-game",
+          "monitored": false,
+          "windows": {
+            "current": {
+              "people": 685,
+              "reached_monitored": 286,
+              "buyers": 10
+            },
+            "day_ago": {
+              "people": 784,
+              "reached_monitored": 312,
+              "buyers": 11
+            },
+            "week_ago": {
+              "people": 0,
+              "reached_monitored": 0,
+              "buyers": 0
+            }
+          },
+          "source": "ATTS_ID0161_Phil Cowley_Best Value_67% Off_EyeGel_EyeG Flip Game OP_Video_WL_V1 - Copy"
+        },
+        {
+          "entry_page": "/eg10-main-shopify",
+          "monitored": true,
+          "windows": {
+            "current": {
+              "people": 229,
+              "reached_monitored": 229,
+              "buyers": 6
+            },
+            "day_ago": {
+              "people": 136,
+              "reached_monitored": 136,
+              "buyers": 2
+            },
+            "week_ago": {
+              "people": 337,
+              "reached_monitored": 337,
+              "buyers": 8
+            }
+          },
+          "source": "ATTS_C31969_Joe Hodnicki_Aging Skin_Instant Blur_No filter. No AI. Judge yourself_Eye Gel_EyeG 7 Reasons ADVT_Video_WL_C"
+        },
+        {
+          "entry_page": "/eg10-main-shopify",
+          "monitored": true,
+          "windows": {
+            "current": {
+              "people": 153,
+              "reached_monitored": 153,
+              "buyers": 5
+            },
+            "day_ago": {
+              "people": 106,
+              "reached_monitored": 106,
+              "buyers": 4
+            },
+            "week_ago": {
+              "people": 161,
+              "reached_monitored": 161,
+              "buyers": 9
+            }
+          },
+          "source": "ATTS_C28757_Stephen Harrison_Best Value_Instant Blur_this is witchcraft_Eye Gel_EyeG 7 Reasons ADVT_Video_WL_COMPLIANT -"
+        },
+        {
+          "entry_page": "/eg10-main-shopify",
+          "monitored": true,
+          "windows": {
+            "current": {
+              "people": 118,
+              "reached_monitored": 118,
+              "buyers": 2
+            },
+            "day_ago": {
+              "people": 108,
+              "reached_monitored": 108,
+              "buyers": 1
+            },
+            "week_ago": {
+              "people": 53,
+              "reached_monitored": 53,
+              "buyers": 1
+            }
+          },
+          "source": "ATTS_C31794_Jyll Wozniak_Fast Results_Under Eye Bags__No need to say anything_Eye Gel_EyeG 7 Reasons ADVT_Video_WL_COMPL"
+        },
+        {
+          "entry_page": "/eg10-main-shopify",
+          "monitored": true,
+          "windows": {
+            "current": {
+              "people": 91,
+              "reached_monitored": 91,
+              "buyers": 2
+            },
+            "day_ago": {
+              "people": 127,
+              "reached_monitored": 127,
+              "buyers": 0
+            },
+            "week_ago": {
+              "people": 39,
+              "reached_monitored": 39,
+              "buyers": 0
+            }
+          },
+          "source": "(other source)"
+        },
+        {
+          "entry_page": "/eg10-main-shopify",
+          "monitored": true,
+          "windows": {
+            "current": {
+              "people": 82,
+              "reached_monitored": 82,
+              "buyers": 3
+            },
+            "day_ago": {
+              "people": 48,
+              "reached_monitored": 48,
+              "buyers": 1
+            },
+            "week_ago": {
+              "people": 71,
+              "reached_monitored": 71,
+              "buyers": 3
+            }
+          },
+          "source": "ATTS_C31845_Marcus Contreras_Aging Skin_Under Eye Bags_Looksmaxing my dad_Eye Gel_EyeG 7 Reasons ADVT_Video_WL_COMPLIANT"
+        },
+        {
+          "entry_page": "/eg41-flip-game",
+          "monitored": false,
+          "windows": {
+            "current": {
+              "people": 82,
+              "reached_monitored": 22,
+              "buyers": 2
+            },
+            "day_ago": {
+              "people": 28,
+              "reached_monitored": 13,
+              "buyers": 1
+            },
+            "week_ago": {
+              "people": 32,
+              "reached_monitored": 11,
+              "buyers": 0
+            }
+          },
+          "source": "(other source)"
+        },
+        {
+          "entry_page": "/eg41-flip-game",
+          "monitored": false,
+          "windows": {
+            "current": {
+              "people": 73,
+              "reached_monitored": 42,
+              "buyers": 4
+            },
+            "day_ago": {
+              "people": 33,
+              "reached_monitored": 20,
+              "buyers": 2
+            },
+            "week_ago": {
+              "people": 22,
+              "reached_monitored": 14,
+              "buyers": 2
+            }
+          },
+          "source": "ATTS_IHCKEVIN_Phil Cowley_Best Value_Offer ad_67% Off Free Gifts_Eye Gel_EyeG Flip Game OP _VIDEO_WL_V12"
+        },
+        {
+          "entry_page": "/eg10-main-shopify",
+          "monitored": true,
+          "windows": {
+            "current": {
+              "people": 67,
+              "reached_monitored": 67,
+              "buyers": 2
+            },
+            "day_ago": {
+              "people": 219,
+              "reached_monitored": 219,
+              "buyers": 2
+            },
+            "week_ago": {
+              "people": 159,
+              "reached_monitored": 159,
+              "buyers": 3
+            }
+          },
+          "source": "(none)"
+        },
+        {
+          "entry_page": "/eg10-main-shopify",
+          "monitored": true,
+          "windows": {
+            "current": {
+              "people": 59,
+              "reached_monitored": 59,
+              "buyers": 0
+            },
+            "day_ago": {
+              "people": 47,
+              "reached_monitored": 47,
+              "buyers": 0
+            },
+            "week_ago": {
+              "people": 26,
+              "reached_monitored": 26,
+              "buyers": 0
+            }
+          },
+          "source": "ATTS_C26453_Bianca Davies_Fast Results_I look 20 years younger_Eye Gel_EyeG 7 Reasons ADVT_Video_WL - Copy 3"
+        },
+        {
+          "entry_page": "/eg41-bof",
+          "monitored": true,
+          "windows": {
+            "current": {
+              "people": 58,
+              "reached_monitored": 58,
+              "buyers": 5
+            },
+            "day_ago": {
+              "people": 35,
+              "reached_monitored": 35,
+              "buyers": 2
+            },
+            "week_ago": {
+              "people": 54,
+              "reached_monitored": 54,
+              "buyers": 4
+            }
+          },
+          "source": "(none)"
+        },
+        {
+          "entry_page": "/eg10-main-shopify",
+          "monitored": true,
+          "windows": {
+            "current": {
+              "people": 55,
+              "reached_monitored": 55,
+              "buyers": 0
+            },
+            "day_ago": {
+              "people": 31,
+              "reached_monitored": 31,
+              "buyers": 2
+            },
+            "week_ago": {
+              "people": 16,
+              "reached_monitored": 16,
+              "buyers": 0
+            }
+          },
+          "source": "ATTS_C30188_Danielle Bailor_Fast Results_Under Eye Bags_clearly we're both obsessed_Eye Gel_EyeG 7 Reasons ADVT_Video_WL"
+        },
+        {
+          "entry_page": "/eg41-flip-game",
+          "monitored": false,
+          "windows": {
+            "current": {
+              "people": 53,
+              "reached_monitored": 21,
+              "buyers": 0
+            },
+            "day_ago": {
+              "people": 142,
+              "reached_monitored": 57,
+              "buyers": 2
+            },
+            "week_ago": {
+              "people": 0,
+              "reached_monitored": 0,
+              "buyers": 0
+            }
+          },
+          "source": "ATTS_INF_ID0161_Phil Cowley_Best Value_67% Off_EyeGel_EyeG Flip Game OP_Video_WL_V1 - Copy 2"
+        },
+        {
+          "entry_page": "/eg10-main-shopify",
+          "monitored": true,
+          "windows": {
+            "current": {
+              "people": 51,
+              "reached_monitored": 51,
+              "buyers": 2
+            },
+            "day_ago": {
+              "people": 51,
+              "reached_monitored": 51,
+              "buyers": 3
+            },
+            "week_ago": {
+              "people": 17,
+              "reached_monitored": 17,
+              "buyers": 0
+            }
+          },
+          "source": "ATTS_C31803_Jyll Wozniak_Fast Results_Under Eye Bags__Eye lift magic_Eye Gel_EyeG 7 Reasons ADVT_Video_WL_COMPLIANT - Co"
+        }
+      ],
+      "totals": {
+        "current": {
+          "people": 4069,
+          "reached_monitored": 2538,
+          "buyers": 144
+        },
+        "day_ago": {
+          "people": 2847,
+          "reached_monitored": 1889,
+          "buyers": 67
+        },
+        "week_ago": {
+          "people": 1741,
+          "reached_monitored": 1497,
+          "buyers": 51
+        }
+      },
+      "windows": {
+        "current": {
+          "start": "2026-10-15T14:00:00-07:00",
+          "end": "2026-10-15T17:00:00-07:00",
+          "cutoff": "2026-10-15T17:05:00-07:00"
+        },
+        "day_ago": {
+          "start": "2026-10-14T14:00:00-07:00",
+          "end": "2026-10-14T17:00:00-07:00",
+          "cutoff": "2026-10-14T17:05:00-07:00"
+        },
+        "week_ago": {
+          "start": "2026-10-08T14:00:00-07:00",
+          "end": "2026-10-08T17:00:00-07:00",
+          "cutoff": "2026-10-08T17:05:00-07:00"
+        }
+      },
+      "monitored_pages": [
+        "/eg10-main-shopify",
+        "/eg41-bof",
+        "/eg41-bof-gifts",
+        "/eg41-bof-otp-gifts",
+        "/eg41-redesign"
+      ],
+      "scope": "Entry page means the first deals.beautyco.example page viewed in the window. Reached monitored counts people who viewed one of the five monitored pages at or after entry, before the cutoff. Buyers are people with browser purchase events after entry for any product, not the monitor\u2019s Eye Gel buyer definition. Traffic is unfiltered: the monitor\u2019s bot, Meta-network and non-US exclusions are not applied. This is a diagnostic of where visitors land, not the monitor\u2019s metric and not an attribution model. Comparison windows shift by one and seven Pacific calendar days with the same delay from window end to cutoff. When the current or a comparison window covers a clock-change hour, their lengths can differ: one can be empty or twice as long as the other. Labels seen by fewer than five people in each of the three windows are combined as (other path). The monitored flag uses the monitor\u2019s full entry URL rule; it is unknown when entry URLs mix matching and nonmatching views. The remainder includes comparison-only (page, source) pairs; its monitored flag is unknown because it can mix pages. Source is the utm_content UTM value on the entry page view, with Unicode format characters stripped, whitespace and control characters collapsed, trimmed to 120 characters; missing or empty values use (none). Source labels with fewer than five people in every window are combined as (other source), counted across entry pages separately within each window. Rows are the top fifteen current entry page/source pairs plus an (other pairs) remainder, all sorted by current people; totals cover all pairs.",
+      "split": "ad",
+      "status": "ok"
+    },
+    "recorded": true,
+    "source": "live read-only API"
+  }
+]

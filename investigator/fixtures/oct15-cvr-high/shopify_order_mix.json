@@ -1,0 +1,234 @@
+[
+  {
+    "args": {
+      "window": {
+        "start": "2026-10-15T14:00:00-07:00",
+        "end": "2026-10-15T17:00:00-07:00"
+      }
+    },
+    "result": {
+      "windows": {
+        "current": {
+          "start": "2026-10-15T14:00:00-07:00",
+          "end": "2026-10-15T17:00:00-07:00",
+          "qualifying_website": {
+            "orders": 168,
+            "average_order_before_discounts": 121.64,
+            "average_order_after_discounts": 41.39,
+            "discount_share": 0.65974,
+            "pack_mix": {
+              "1-pack": 51,
+              "2-pack": 65,
+              "3-pack": 52
+            },
+            "discount_codes": [
+              {
+                "code": "(other codes)",
+                "orders": 5
+              },
+              {
+                "code": "FIRSTORDERDISCOUNT-FP-1PACK",
+                "orders": 36
+              },
+              {
+                "code": "FIRSTORDERDISCOUNT-FP-2PACK",
+                "orders": 63
+              },
+              {
+                "code": "FIRSTORDERDISCOUNT-FP-3PACK",
+                "orders": 50
+              },
+              {
+                "code": "FREE-SHIPPING-FIRST-TIME",
+                "orders": 166
+              }
+            ]
+          },
+          "all_eye_gel": {
+            "orders": 170,
+            "average_order_before_discounts": 121.83,
+            "average_order_after_discounts": 40.9,
+            "discount_share": 0.664257,
+            "pack_mix": {
+              "1-pack": 51,
+              "2-pack": 66,
+              "3-pack": 53
+            },
+            "discount_codes": [
+              {
+                "code": "(other codes)",
+                "orders": 7
+              },
+              {
+                "code": "FIRSTORDERDISCOUNT-FP-1PACK",
+                "orders": 36
+              },
+              {
+                "code": "FIRSTORDERDISCOUNT-FP-2PACK",
+                "orders": 63
+              },
+              {
+                "code": "FIRSTORDERDISCOUNT-FP-3PACK",
+                "orders": 50
+              },
+              {
+                "code": "FREE-SHIPPING-FIRST-TIME",
+                "orders": 166
+              }
+            ]
+          }
+        },
+        "day_ago": {
+          "start": "2026-10-14T14:00:00-07:00",
+          "end": "2026-10-14T17:00:00-07:00",
+          "qualifying_website": {
+            "orders": 104,
+            "average_order_before_discounts": 117.29,
+            "average_order_after_discounts": 42.13,
+            "discount_share": 0.640787,
+            "pack_mix": {
+              "1-pack": 34,
+              "2-pack": 38,
+              "3-pack": 32
+            },
+            "discount_codes": [
+              {
+                "code": "(other codes)",
+                "orders": 7
+              },
+              {
+                "code": "FIRSTORDERDISCOUNT-FP-1PACK",
+                "orders": 23
+              },
+              {
+                "code": "FIRSTORDERDISCOUNT-FP-2PACK",
+                "orders": 36
+              },
+              {
+                "code": "FIRSTORDERDISCOUNT-FP-3PACK",
+                "orders": 29
+              },
+              {
+                "code": "FREE-SHIPPING-FIRST-TIME",
+                "orders": 100
+              }
+            ]
+          },
+          "all_eye_gel": {
+            "orders": 105,
+            "average_order_before_discounts": 117.5,
+            "average_order_after_discounts": 41.73,
+            "discount_share": 0.644862,
+            "pack_mix": {
+              "1-pack": 34,
+              "2-pack": 38,
+              "3-pack": 33
+            },
+            "discount_codes": [
+              {
+                "code": "(other codes)",
+                "orders": 8
+              },
+              {
+                "code": "FIRSTORDERDISCOUNT-FP-1PACK",
+                "orders": 23
+              },
+              {
+                "code": "FIRSTORDERDISCOUNT-FP-2PACK",
+                "orders": 36
+              },
+              {
+                "code": "FIRSTORDERDISCOUNT-FP-3PACK",
+                "orders": 29
+              },
+              {
+                "code": "FREE-SHIPPING-FIRST-TIME",
+                "orders": 100
+              }
+            ]
+          }
+        },
+        "week_ago": {
+          "start": "2026-10-08T14:00:00-07:00",
+          "end": "2026-10-08T17:00:00-07:00",
+          "qualifying_website": {
+            "orders": 53,
+            "average_order_before_discounts": 98.32,
+            "average_order_after_discounts": 38.87,
+            "discount_share": 0.604688,
+            "pack_mix": {
+              "1-pack": 27,
+              "2-pack": 11,
+              "3-pack": 15
+            },
+            "discount_codes": [
+              {
+                "code": "(other codes)",
+                "orders": 2
+              },
+              {
+                "code": "FIRSTORDERDISCOUNT-FP-1PACK",
+                "orders": 23
+              },
+              {
+                "code": "FIRSTORDERDISCOUNT-FP-2PACK",
+                "orders": 10
+              },
+              {
+                "code": "FIRSTORDERDISCOUNT-FP-3PACK",
+                "orders": 14
+              },
+              {
+                "code": "FREE-SHIPPING-FIRST-TIME",
+                "orders": 52
+              }
+            ]
+          },
+          "all_eye_gel": {
+            "orders": 55,
+            "average_order_before_discounts": 96.93,
+            "average_order_after_discounts": 38.55,
+            "discount_share": 0.602333,
+            "pack_mix": {
+              "1-pack": 27,
+              "2-pack": 13,
+              "3-pack": 15
+            },
+            "discount_codes": [
+              {
+                "code": "(no code)",
+                "orders": 1
+              },
+              {
+                "code": "(other codes)",
+                "orders": 3
+              },
+              {
+                "code": "FIRSTORDERDISCOUNT-FP-1PACK",
+                "orders": 23
+              },
+              {
+                "code": "FIRSTORDERDISCOUNT-FP-2PACK",
+                "orders": 10
+              },
+              {
+                "code": "FIRSTORDERDISCOUNT-FP-3PACK",
+                "orders": 14
+              },
+              {
+                "code": "FREE-SHIPPING-FIRST-TIME",
+                "orders": 52
+              }
+            ]
+          }
+        }
+      },
+      "currency_code": "USD",
+      "observed_at": "2026-10-16T16:35:29.350153-07:00",
+      "scope": "Eye Gel orders created inside each window, with at least one of the three monitor products, excluding test and recurring subscription orders, exactly as order_reconciliation. Qualifying website orders use the monitor source/app placements; all Eye Gel orders also include non-website and unclassified orders. Cancelled, unpaid and refunded orders are not excluded. Values cover the whole order, including gifts, other products and stacked codes: after discounts = subtotalPriceSet.shopMoney; before discounts = subtotalPriceSet.shopMoney + totalDiscountsSet.shopMoney; discount share = totalDiscountsSet / before-discount subtotal (a fraction). These are before returns. subtotalPriceSet excludes separately charged shipping/tax and includes tax when Shopify includes it in the subtotal. totalDiscountsSet includes order- and line-level discounts. Discounts can include shipping discounts and free-gift lines, so the before-discount average is not a product price. Money uses shopMoney in the shop currency, rounded to cents with halves up; empty averages and zero-denominator shares are null. Comparison windows shift one and seven calendar days in Pacific time, keeping wall-clock hours; a DST change hour can make windows differ in elapsed length. A shifted time within the repeated fall-back hour uses its first occurrence. Pack mix counts orders containing each product, once per product; multi-pack orders can appear in several rows. Codes below 5 orders within each window and population are folded into (other codes); orders without codes are (no code), including automatic discounts. For multiple codes, each code counts the order once; (other codes) counts an order once even with several rare codes. Discount-code rows are counts only; whole-order figures compare the alert window with the day and week before. You may compare the discount share between windows, but do not describe these whole-order figures as the discount customers received, a product price or a code's discount. This compares orders, not prices shown on pages before checkout; unchanged orders cannot rule out a page-only offer change.",
+      "status": "ok"
+    },
+    "recorded": true,
+    "source": "live read-only API"
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "description": "Synthetic aggregate-only regression mirroring Sep 30 01:35 PT; not a Production transcript.",
+  "packet": {"detector": "measurement", "time": "2026-09-30T01:35:00-07:00"},
+  "transport_meta": {"checked_at": "2026-09-30T01:35:00-07:00"},
+  "execution_log": [
+    {"id": "t1", "name": "posthog_series", "args": {"metric": "capture"}, "status": "ok", "duration_ms": 0, "result_digest": "synthetic-aggregate-fixture"}
+  ],
+  "answer": {
+    "summary": "Capture is 9 of 13 qualifying orders in a small overnight sample. Purchase ingestion is still flowing; four ordinary thank-you-page misses do not establish a tracking defect.",
+    "likely": [
+      {"claim": "The low capture may reflect four ordinary thank-you-page misses in this small overnight cohort, rather than a sales decline.", "evidence": ["t1"], "confidence": "medium"}
+    ],
+    "undetermined": [
+      {"question": "Will capture improve as more qualifying orders arrive?", "blocked_by": "The overnight sample is small."},
+      {"question": "Is linkage also lower for these visitors?", "blocked_by": "Purchase-to-visit matching has not been compared."}
+    ],
+    "actions": [
+      {"owner": "funnel owner", "action": "Watch capture as more qualifying orders arrive before treating this as a sales change.", "why": "Four misses have a large effect on a 13-order sample."},
+      {"owner": "analytics", "action": "Review capture and linkage for the unmatched orders.", "why": "Separate ordinary misses from a reporting defect."}
+    ]
+  }
+}

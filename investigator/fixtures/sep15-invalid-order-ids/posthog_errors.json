@@ -1,0 +1,22 @@
+[
+  {
+    "args": {
+      "window": {
+        "start": "2026-09-14T21:00:00-07:00",
+        "end": "2026-09-15T00:00:00-07:00"
+      }
+    },
+    "result": {
+      "issues": [
+        {
+          "title": "unclassified exception",
+          "occurrences": 172
+        }
+      ],
+      "scope": "Exception-type counts, not distinct error-tracking issue IDs; unclassified types require instrumentation review.",
+      "status": "ok"
+    },
+    "recorded": true,
+    "source": "live read-only API"
+  }
+]

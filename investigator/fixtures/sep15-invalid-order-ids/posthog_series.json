@@ -1,0 +1,254 @@
+[
+  {
+    "args": {
+      "metric": "purchase_events_with_valid_order_id",
+      "window": {
+        "start": "2026-09-14T21:00:00-07:00",
+        "end": "2026-09-15T03:00:00-07:00"
+      }
+    },
+    "result": {
+      "buckets": [
+        {
+          "checked_at": "2026-09-14T21:00:00-07:00",
+          "purchase_events_3h": 74,
+          "valid_purchase_events_3h": 0,
+          "matched_orders_3h": 0,
+          "orders_3h": 51
+        },
+        {
+          "checked_at": "2026-09-14T22:00:00-07:00",
+          "purchase_events_3h": 57,
+          "valid_purchase_events_3h": 0,
+          "matched_orders_3h": 0,
+          "orders_3h": 42
+        },
+        {
+          "checked_at": "2026-09-14T23:00:00-07:00",
+          "purchase_events_3h": 42,
+          "valid_purchase_events_3h": 0,
+          "matched_orders_3h": 0,
+          "orders_3h": 30
+        },
+        {
+          "checked_at": "2026-09-15T00:00:00-07:00",
+          "purchase_events_3h": 34,
+          "valid_purchase_events_3h": 0,
+          "matched_orders_3h": 0,
+          "orders_3h": 22
+        },
+        {
+          "checked_at": "2026-09-15T01:00:00-07:00",
+          "purchase_events_3h": 21,
+          "valid_purchase_events_3h": 0,
+          "matched_orders_3h": 0,
+          "orders_3h": 14
+        },
+        {
+          "checked_at": "2026-09-15T02:00:00-07:00",
+          "purchase_events_3h": 17,
+          "valid_purchase_events_3h": 0,
+          "matched_orders_3h": 0,
+          "orders_3h": 13
+        },
+        {
+          "checked_at": "2026-09-15T03:00:00-07:00",
+          "purchase_events_3h": 14,
+          "valid_purchase_events_3h": 0,
+          "matched_orders_3h": 0,
+          "orders_3h": 12
+        }
+      ],
+      "unit": "trailing-three-hour counts sampled hourly, overlapping; never sum",
+      "scope": "Purchase-event validity counts include all browser purchase events. Orders/matches are qualifying Eye Gel website orders. Later samples are retrospective."
+    },
+    "source": "replay/evidence replay/data/health-2026-09-14-delay0.tsv + replay/data/health-2026-09-15-delay0.tsv",
+    "recorded": false
+  },
+  {
+    "args": {
+      "metric": "purchases",
+      "window": {
+        "start": "2026-09-14T21:00:00-07:00",
+        "end": "2026-09-15T03:00:00-07:00"
+      }
+    },
+    "result": {
+      "buckets": [
+        {
+          "checked_at": "2026-09-14T21:00:00-07:00",
+          "purchase_events_3h": 74,
+          "valid_purchase_events_3h": 0,
+          "matched_orders_3h": 0,
+          "orders_3h": 51
+        },
+        {
+          "checked_at": "2026-09-14T22:00:00-07:00",
+          "purchase_events_3h": 57,
+          "valid_purchase_events_3h": 0,
+          "matched_orders_3h": 0,
+          "orders_3h": 42
+        },
+        {
+          "checked_at": "2026-09-14T23:00:00-07:00",
+          "purchase_events_3h": 42,
+          "valid_purchase_events_3h": 0,
+          "matched_orders_3h": 0,
+          "orders_3h": 30
+        },
+        {
+          "checked_at": "2026-09-15T00:00:00-07:00",
+          "purchase_events_3h": 34,
+          "valid_purchase_events_3h": 0,
+          "matched_orders_3h": 0,
+          "orders_3h": 22
+        },
+        {
+          "checked_at": "2026-09-15T01:00:00-07:00",
+          "purchase_events_3h": 21,
+          "valid_purchase_events_3h": 0,
+          "matched_orders_3h": 0,
+          "orders_3h": 14
+        },
+        {
+          "checked_at": "2026-09-15T02:00:00-07:00",
+          "purchase_events_3h": 17,
+          "valid_purchase_events_3h": 0,
+          "matched_orders_3h": 0,
+          "orders_3h": 13
+        },
+        {
+          "checked_at": "2026-09-15T03:00:00-07:00",
+          "purchase_events_3h": 14,
+          "valid_purchase_events_3h": 0,
+          "matched_orders_3h": 0,
+          "orders_3h": 12
+        }
+      ],
+      "unit": "trailing-three-hour counts sampled hourly, overlapping; never sum",
+      "scope": "Purchase-event validity counts include all browser purchase events. Orders/matches are qualifying Eye Gel website orders. Later samples are retrospective."
+    },
+    "source": "replay/evidence replay/data/health-2026-09-14-delay0.tsv + replay/data/health-2026-09-15-delay0.tsv",
+    "recorded": false
+  },
+  {
+    "args": {
+      "metric": "pageviews",
+      "window": {
+        "start": "2026-09-14T21:00:00-07:00",
+        "end": "2026-09-15T00:00:00-07:00"
+      }
+    },
+    "result": {
+      "buckets": [
+        {
+          "hour": "2026-09-14T21:00:00-07:00",
+          "value": 381
+        },
+        {
+          "hour": "2026-09-14T22:00:00-07:00",
+          "value": 255
+        },
+        {
+          "hour": "2026-09-14T23:00:00-07:00",
+          "value": 216
+        }
+      ],
+      "unit": "pageview events (unfiltered)",
+      "scope": "Hourly buckets clipped to the requested interval; missing groups are zero only after a complete aggregate read.",
+      "status": "ok"
+    },
+    "recorded": true,
+    "source": "live read-only API"
+  },
+  {
+    "args": {
+      "metric": "cart_adders",
+      "window": {
+        "start": "2026-09-14T21:00:00-07:00",
+        "end": "2026-09-15T00:00:00-07:00"
+      }
+    },
+    "result": {
+      "buckets": [
+        {
+          "hour": "2026-09-14T21:00:00-07:00",
+          "value": 26
+        },
+        {
+          "hour": "2026-09-14T22:00:00-07:00",
+          "value": 15
+        },
+        {
+          "hour": "2026-09-14T23:00:00-07:00",
+          "value": 15
+        }
+      ],
+      "unit": "distinct Eye Gel cart adders per bucket",
+      "scope": "Hourly buckets clipped to the requested interval; missing groups are zero only after a complete aggregate read.",
+      "status": "ok"
+    },
+    "recorded": true,
+    "source": "live read-only API"
+  },
+  {
+    "args": {
+      "metric": "purchases",
+      "window": {
+        "start": "2026-09-14T21:00:00-07:00",
+        "end": "2026-09-15T00:00:00-07:00"
+      }
+    },
+    "result": {
+      "buckets": [
+        {
+          "hour": "2026-09-14T21:00:00-07:00",
+          "value": 0
+        },
+        {
+          "hour": "2026-09-14T22:00:00-07:00",
+          "value": 0
+        },
+        {
+          "hour": "2026-09-14T23:00:00-07:00",
+          "value": 0
+        }
+      ],
+      "unit": "matched qualifying Eye Gel orders (warehouse history)",
+      "scope": "Hourly buckets clipped to the requested interval; missing groups are zero only after a complete aggregate read.",
+      "status": "ok"
+    },
+    "recorded": true,
+    "source": "live read-only API"
+  },
+  {
+    "args": {
+      "metric": "purchase_events_with_valid_order_id",
+      "window": {
+        "start": "2026-09-14T21:00:00-07:00",
+        "end": "2026-09-15T00:00:00-07:00"
+      }
+    },
+    "result": {
+      "buckets": [
+        {
+          "hour": "2026-09-14T21:00:00-07:00",
+          "value": 0
+        },
+        {
+          "hour": "2026-09-14T22:00:00-07:00",
+          "value": 0
+        },
+        {
+          "hour": "2026-09-14T23:00:00-07:00",
+          "value": 0
+        }
+      ],
+      "unit": "browser purchase events with syntactically valid order IDs (all products)",
+      "scope": "Hourly buckets clipped to the requested interval; missing groups are zero only after a complete aggregate read.",
+      "status": "ok"
+    },
+    "recorded": true,
+    "source": "live read-only API"
+  }
+]

@@ -1,0 +1,22 @@
+# Exclude root-only development data and docs; keep runtime directories, including monitor/queries/.
+/replay/
+/shopify/
+/evidence/
+/tests/
+/docs/
+/queries/
+/.claude/
+# Exclude caches and Markdown at any depth; the function reads no Markdown.
+__pycache__/
+*.pyc
+*.md
+# Local CLI credentials (vercel link writes .env.local).
+.env*
+/devtools/
+# Development-only type checkers and baseline.
+/pyrightconfig.json
+/mypy.ini
+/requirements-dev.txt
+/.basedpyright/
+/watchdog/
+/.githooks/

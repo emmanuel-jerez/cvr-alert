@@ -1,0 +1,163 @@
+[
+  {
+    "args": {
+      "metric": "pageviews",
+      "window": {
+        "start": "2026-09-22T10:00:00-07:00",
+        "end": "2026-09-22T19:00:00-07:00"
+      }
+    },
+    "result": {
+      "buckets": [
+        {
+          "hour": "2026-09-22T12:00:00-07:00",
+          "visitors": 2487,
+          "typical_weekday_visitors": 586,
+          "cvr_pct": 1.41,
+          "typical_weekday_cvr_pct": 4.21
+        },
+        {
+          "hour": "2026-09-22T16:00:00-07:00",
+          "visitors": 187,
+          "typical_weekday_visitors": 551
+        },
+        {
+          "hour": "2026-09-22T17:00:00-07:00",
+          "visitors": 141,
+          "typical_weekday_visitors": 517
+        },
+        {
+          "hour": "2026-09-22T18:00:00-07:00",
+          "visitors": 1142,
+          "typical_weekday_visitors": 564,
+          "cvr_pct": 1.93,
+          "typical_weekday_cvr_pct": 3.93
+        }
+      ],
+      "unit": "distinct hourly visitors, not pageview events",
+      "scope": "Four-page unfiltered hourly figures, any-purchase comparison; only saved hours returned. Later hours are retrospective. Missing hours are unavailable, not zero."
+    },
+    "source": "replay/evidence evidence/sep22-incident-2026-09-24.json",
+    "recorded": false
+  },
+  {
+    "args": {
+      "metric": "pageviews",
+      "window": {
+        "start": "2026-09-22T10:00:00-07:00",
+        "end": "2026-09-22T13:00:00-07:00"
+      }
+    },
+    "result": {
+      "buckets": [
+        {
+          "hour": "2026-09-22T10:00:00-07:00",
+          "value": 834
+        },
+        {
+          "hour": "2026-09-22T11:00:00-07:00",
+          "value": 951
+        },
+        {
+          "hour": "2026-09-22T12:00:00-07:00",
+          "value": 3156
+        }
+      ],
+      "unit": "pageview events (unfiltered)",
+      "scope": "Hourly buckets clipped to the requested interval; missing groups are zero only after a complete aggregate read.",
+      "status": "ok"
+    },
+    "recorded": true,
+    "source": "live read-only API"
+  },
+  {
+    "args": {
+      "metric": "cart_adders",
+      "window": {
+        "start": "2026-09-22T10:00:00-07:00",
+        "end": "2026-09-22T13:00:00-07:00"
+      }
+    },
+    "result": {
+      "buckets": [
+        {
+          "hour": "2026-09-22T10:00:00-07:00",
+          "value": 70
+        },
+        {
+          "hour": "2026-09-22T11:00:00-07:00",
+          "value": 98
+        },
+        {
+          "hour": "2026-09-22T12:00:00-07:00",
+          "value": 160
+        }
+      ],
+      "unit": "distinct Eye Gel cart adders per bucket",
+      "scope": "Hourly buckets clipped to the requested interval; missing groups are zero only after a complete aggregate read.",
+      "status": "ok"
+    },
+    "recorded": true,
+    "source": "live read-only API"
+  },
+  {
+    "args": {
+      "metric": "purchases",
+      "window": {
+        "start": "2026-09-22T10:00:00-07:00",
+        "end": "2026-09-22T13:00:00-07:00"
+      }
+    },
+    "result": {
+      "buckets": [
+        {
+          "hour": "2026-09-22T10:00:00-07:00",
+          "value": 14
+        },
+        {
+          "hour": "2026-09-22T11:00:00-07:00",
+          "value": 26
+        },
+        {
+          "hour": "2026-09-22T12:00:00-07:00",
+          "value": 25
+        }
+      ],
+      "unit": "matched qualifying Eye Gel orders (warehouse history)",
+      "scope": "Hourly buckets clipped to the requested interval; missing groups are zero only after a complete aggregate read.",
+      "status": "ok"
+    },
+    "recorded": true,
+    "source": "live read-only API"
+  },
+  {
+    "args": {
+      "metric": "purchase_events_with_valid_order_id",
+      "window": {
+        "start": "2026-09-22T10:00:00-07:00",
+        "end": "2026-09-22T13:00:00-07:00"
+      }
+    },
+    "result": {
+      "buckets": [
+        {
+          "hour": "2026-09-22T10:00:00-07:00",
+          "value": 21
+        },
+        {
+          "hour": "2026-09-22T11:00:00-07:00",
+          "value": 29
+        },
+        {
+          "hour": "2026-09-22T12:00:00-07:00",
+          "value": 34
+        }
+      ],
+      "unit": "browser purchase events with syntactically valid order IDs (all products)",
+      "scope": "Hourly buckets clipped to the requested interval; missing groups are zero only after a complete aggregate read.",
+      "status": "ok"
+    },
+    "recorded": true,
+    "source": "live read-only API"
+  }
+]
